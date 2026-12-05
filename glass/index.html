@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Is Glass a Liquid? Myth vs Facts + Window Flow Calculator · Easy Unfold</title>
+<meta name="description" content="Is glass a liquid? No: glass is an amorphous solid. The four tests that bust the old-window myth, a calculator for how long your window would need to flow, a window detective checklist and every source. Myth, Unfolded case 04 by Easy Unfold.">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0A0A0A;--paper:#F2F2EE;--volt:#D4FF00;--red:#FF5A4E;--card:#141414;--line:#2a2a2a;--mute:#b9bab0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink);color:var(--paper);font-family:Inter,system-ui,sans-serif;line-height:1.55}
+main{max-width:880px;margin:0 auto;padding:28px 16px 64px}
+a{color:var(--volt)}
+.top{display:flex;align-items:center;gap:10px;font:700 13px 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--volt);text-decoration:none}
+h1,h2{font-family:Archivo,sans-serif;font-weight:900;line-height:.98;letter-spacing:-.01em}
+h1{font-size:clamp(36px,8vw,64px);margin:22px 0 14px}
+h1 span,h2 span{color:var(--volt)}
+h2{font-size:clamp(28px,5vw,40px);margin:56px 0 14px}
+.lead{font-size:19px;color:#d9dad2;max-width:680px}
+.video{position:relative;padding-top:56.25%;margin:26px 0 8px;border-radius:14px;overflow:hidden;background:#111;border:1px solid var(--line)}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.toc a{font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;padding:8px 12px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--paper)}
+.answer{margin:30px 0 0;padding:22px 24px;border-left:4px solid var(--volt);background:var(--card);border-radius:0 14px 14px 0}
+.case{background:var(--paper);color:var(--ink);border-radius:14px;padding:18px 22px 22px;max-width:560px;margin-top:22px}
+.case .k{display:flex;justify-content:space-between;font:700 12px 'JetBrains Mono',monospace;letter-spacing:.14em}
+.case .k b{background:var(--ink);color:var(--volt);padding:2px 8px;border-radius:4px}
+.case h3{font:900 clamp(30px,7vw,48px)/1 Archivo,sans-serif;margin:14px 0 0;border-top:3px solid var(--ink);padding-top:12px}
+.stamp{display:inline-block;margin-top:16px;border:5px solid var(--red);color:var(--red);font:900 34px Archivo,sans-serif;padding:2px 14px;border-radius:8px;transform:rotate(-6deg)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+.tw{overflow-x:auto}
+td,th{text-align:left;padding:10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+.calc{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;margin-top:16px}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:12px}
+.row label{font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);flex:1 1 220px;min-width:0}
+.row input,.row select{flex:1 1 140px;min-width:0;font:700 20px Inter,sans-serif;background:#0d0d0d;color:var(--paper);border:1px solid #444;border-radius:10px;padding:10px 12px}
+.out{margin-top:16px;padding:16px;border-radius:12px;background:#0d0d0d;border:1px solid #333}
+.out b{color:var(--volt);font-size:22px}
+ol.check{list-style:none;padding:0;margin:16px 0 0}
+ol.check li{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:8px}
+ol.check label{display:flex;gap:14px;padding:14px 16px;cursor:pointer;align-items:flex-start}
+ol.check input{width:24px;height:24px;flex:0 0 24px;accent-color:var(--volt);margin-top:2px}
+ol.check input:checked+span b{color:var(--volt)}
+.ladder .bar{height:14px;background:var(--volt);border-radius:7px;min-width:4px}
+.mf{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:16px}
+.mf div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;min-width:0}
+.mf .m{font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;color:var(--red);text-transform:uppercase}
+.mf .f{margin:8px 0 0}
+button{font:700 13px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;background:transparent;color:var(--paper);border:1px solid #444;border-radius:999px;padding:10px 14px;cursor:pointer;margin:10px 6px 0 0}
+button:hover{border-color:var(--volt);color:var(--volt)}
+footer{margin-top:60px;color:var(--mute);font-size:14px}
+footer li{margin-bottom:6px;word-break:break-word}
+@media print{
+  body{background:#fff;color:#000} .video,.toc,button,.noprint{display:none!important}
+  .calc,ol.check li,.answer,.mf div{background:#fff;border-color:#999;color:#000} .lead{color:#333}
+  h1 span,h2 span,a{color:#000} .case{border:2px solid #000} .ladder .bar{background:#000}
+  .out{background:#fff;color:#000;border-color:#999} .out b{color:#000} .row input,.row select{background:#fff;color:#000}
+  h2{margin-top:28px} footer,footer a{color:#222!important} table,.mf div,ol.check li{page-break-inside:avoid}
+}
+</style>
+</head>
+<body><main>
+<a class="top" href="https://www.youtube.com/@EasyUnfold">Easy Unfold / Myth, Unfolded · Case 04</a>
+<h1>Is glass a <span>liquid?</span></h1>
+<p class="lead">No. Old windows aren't slowly dripping. Here are the four tests from the video, a calculator for how long your own window would need to flow, a checklist to read old glass like a detective, and every source.</p>
+<div class="video noprint" id="vid" hidden><iframe src="" title="Is Glass a Liquid? We Tested the Old Window Myth" allowfullscreen loading="lazy"></iframe></div>
+<nav class="toc noprint"><a href="#verdict">Verdict</a><a href="#tests">The 4 tests</a><a href="#calc">Flow calculator</a><a href="#detective">Window detective</a><a href="#ladder">How thick is "thick"?</a><a href="#myths">Myths vs facts</a><a href="#sources">Sources</a></nav>
+
+<div class="case" id="verdict"><div class="k"><span>MYTH, UNFOLDED</span><b>CASE 04</b></div><h3>“Glass is a slow-flowing liquid.”</h3><div class="stamp">BUSTED</div></div>
+<div class="answer"><b>The short answer:</b> glass is an <b>amorphous solid</b>. Its atoms are jumbled like a liquid, but locked in place. Old panes are uneven because of how they were made. Medieval window glass flows at most about 1 nanometer in a billion years: to sag by the width of one hair would take roughly 5,000 times the age of the universe.</div>
+
+<h2 id="tests">The <span>4 tests</span></h2>
+<div class="tw"><table>
+<tr><th>Test</th><th>What happened</th><th>What it shows</th></tr>
+<tr><td><b>1 · Measure the windows</b></td><td>If glass flowed down, every old pane would be thicker at the bottom. When old panes were checked, plenty were thicker at the top or at one side (Plumb, 1989).</td><td>Gravity can't explain the pattern. Glass doesn't flow up or sideways.</td></tr>
+<tr><td><b>2 · The workshop</b></td><td>Crown glass: a hot blob was spun on a rod until it opened into a flat disc, thick in the middle and thin at the edge, then cut into panes.</td><td>Every pane came out uneven. Builders often put the heavy edge at the bottom.</td></tr>
+<tr><td><b>3 · A real slow liquid</b></td><td>The pitch drop at the University of Queensland (set up 1927, funnel opened 1930): pitch looks solid and shatters under a hammer, yet nine drops fell by 2014.</td><td>A real slow liquid keeps dripping. Pitch is roughly 230 billion times thicker than water. Old windows never drip.</td></tr>
+<tr><td><b>4 · The atoms</b></td><td>In quartz crystal, silicon and oxygen atoms sit in neat rows. In glass, the same atoms are frozen in a jumble.</td><td>Messy like a liquid, stiff like a solid: an amorphous solid. Only above roughly 500 °C does window glass soften and really flow.</td></tr>
+</table></div>
+<p>Bonus evidence: Egyptian glass vessels from around 1400 BC haven't sagged, and old telescope lenses still focus.</p>
+
+<h2 id="calc">How long would <span>your window</span> need?</h2>
+<div class="calc">
+<p style="margin:0">Uses the fastest flow the scientists allowed for medieval cathedral glass: about <b>1 nanometer per billion years</b> (Gulbiten, Mauro and colleagues, 2018). Real flow is probably even slower.</p>
+<div class="row"><label for="mm">Thickness difference you see (mm)</label><input id="mm" type="number" inputmode="decimal" min="0" step="0.1" value="1"></div>
+<div class="row"><label for="age">Age of the window (years)</label><input id="age" type="number" inputmode="numeric" min="0" step="10" value="300"></div>
+<div class="out" id="calcout"></div>
+</div>
+
+<h2 id="detective">Window <span>detective</span></h2>
+<p>Next time you see an old window, tick what you spot. Your list is saved on this device.</p>
+<ol class="check" id="check">
+<li><label><input type="checkbox" data-i="0"><span><b>A round &quot;bullseye&quot; in the middle of a pane</b><br>That lump is where the glassblower&#x27;s rod was attached: crown glass. The pane around it will be uneven.</span></label></li>
+<li><label><input type="checkbox" data-i="1"><span><b>Faint curved lines or rings in the glass</b><br>Crown glass was spun, so its ripples run in arcs around the center of the original disc.</span></label></li>
+<li><label><input type="checkbox" data-i="2"><span><b>Long straight waves and stretched bubbles</b><br>Cylinder glass: blown into a long tube, cut open and flattened. Bubbles stretch along the length.</span></label></li>
+<li><label><input type="checkbox" data-i="3"><span><b>Tiny round bubbles (&quot;seeds&quot;)</b><br>Normal in hand-made glass. They are perfectly round, not stretched downward. Flowing glass would pull them long.</span></label></li>
+<li><label><input type="checkbox" data-i="4"><span><b>Thick edge at the bottom</b><br>Common, because builders liked the heavy edge down. Check the neighbors: some panes may be thick at the top or a side.</span></label></li>
+<li><label><input type="checkbox" data-i="5"><span><b>Perfectly flat, no waves at all</b><br>Modern float glass (since the late 1950s), poured onto molten tin. Even thickness everywhere.</span></label></li>
+</ol>
+<button id="reset" class="noprint">Clear my list</button>
+
+<h2 id="ladder">How thick is <span>"thick"?</span></h2>
+<p>Viscosity tells you how hard a material resists flowing. Each step is a jump of many zeros, so the bars use a log scale.</p>
+<div class="tw"><table class="ladder">
+<tr><th>Material</th><th>Viscosity (Pa·s)</th><th style="width:40%">Scale</th></tr>
+<tr><td>Water</td><td>0.001</td><td><div class="bar" style="width:3%"></div></td></tr>
+<tr><td>Honey</td><td>about 10</td><td><div class="bar" style="width:12%"></div></td></tr>
+<tr><td>Pitch (the pitch drop)</td><td>about 230,000,000</td><td><div class="bar" style="width:32%"></div></td></tr>
+<tr><td>Window glass, room temperature</td><td>far too high to measure: no visible flow in billions of years</td><td><div class="bar" style="width:100%"></div></td></tr>
+</table></div>
+
+<h2 id="myths">Glass myths vs <span>facts</span></h2>
+<div class="mf">
+<div><div class="m">Myth: glass is a liquid</div><p class="f">Glass is an amorphous solid: liquid-like disorder, solid-like stiffness.</p></div>
+<div><div class="m">Myth: old windows sag</div><p class="f">Uneven panes come from crown and cylinder glassmaking, and from how builders set them.</p></div>
+<div><div class="m">Myth: it just takes centuries</div><p class="f">Even at the fastest estimate, a visible sag would take far longer than the age of the universe.</p></div>
+<div><div class="m">Myth: "supercooled liquid" means it flows</div><p class="f">The old label describes how glass forms when it cools, not a liquid you can see move.</p></div>
+</div>
+
+<footer id="sources">
+<h2 style="font-size:28px">Sources</h2>
+<ul>
+<li>Gulbiten, Mauro, Guo &amp; Boratav (2018), Viscous flow of medieval cathedral glass, Journal of the American Ceramic Society: <a href="https://ceramics.org/news/glass-viscosity-calculations-definitively-debunk-the-myth-of-observable-flow-in-medieval-windows/">summary by the American Ceramic Society</a> · <a href="https://www.psu.edu/news/research/story/researcher-uses-westminster-abbey-windows-shine-light-glass-myth">Penn State</a></li>
+<li>Zanotto (1998), Do cathedral glasses flow?, American Journal of Physics 66, 392</li>
+<li>Plumb (1989), Antique windowpanes and the flow of supercooled liquids, Journal of Chemical Education 66, 994</li>
+<li>University of Queensland pitch drop: <a href="https://smp.uq.edu.au/node/12635">The laboratory experiment that will outlive us all</a> · <a href="https://news.uq.edu.au/2014-04-17-pitch-drop-touches-down-oh-so-gently">ninth drop, April 2014</a></li>
+<li>Scientific American, <a href="https://www.scientificamerican.com/article/fact-fiction-glass-liquid/">Fact or Fiction?: Glass Is a (Supercooled) Liquid</a> (Egyptian vessels, Corning Museum of Glass)</li>
+<li>Hair math: own calculation, 70,000 nm ÷ 1 nm per billion years = 70 trillion years ÷ 13.8 billion ≈ 5,000.</li>
+</ul>
+<p><b>Photos in the video:</b></p><ul>
+<li>&quot;AKMuseum5&quot; by böhringer friedrich, CC BY-SA 2.5 (<a href="https://creativecommons.org/licenses/by-sa/2.5">https://creativecommons.org/licenses/by-sa/2.5</a>), via Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:AKMuseum5.JPG">https://commons.wikimedia.org/wiki/File:AKMuseum5.JPG</a></li>
+<li>&quot;Egyptian - Glass Vessel with Handles - Walters 4731&quot;: Anonymous (Egypt)Unknown author, Public domain, via Wikimedia Commons</li>
+<li>&quot;Looking up at a stained glass window in Westminster Abbey - geograph.o&quot; by Robert Lamb, CC BY-SA 2.0 (<a href="https://creativecommons.org/licenses/by-sa/2.0">https://creativecommons.org/licenses/by-sa/2.0</a>), via Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Looking_up_at_a_stained_glass_window_in_Westminster_Abbey_-_geograph.org.uk_-_6914703.jpg">https://commons.wikimedia.org/wiki/File:Looking_up_at_a_stained_glass_window_in_Westminster_Abbey_-_geograph.org.uk_-_6914703.jpg</a></li>
+<li>&quot;Murano furnace and pipe&quot; by Wknight94, CC BY-SA 3.0 (<a href="http://creativecommons.org/licenses/by-sa/3.0/">http://creativecommons.org/licenses/by-sa/3.0/</a>), via Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Murano_furnace_and_pipe.jpg">https://commons.wikimedia.org/wiki/File:Murano_furnace_and_pipe.jpg</a></li>
+<li>&quot;Quartz, Tibet&quot; by JJ Harrison (<a href="https://www.jjharrison.com.au/">https://www.jjharrison.com.au/</a>), CC BY-SA 2.5 (<a href="https://creativecommons.org/licenses/by-sa/2.5">https://creativecommons.org/licenses/by-sa/2.5</a>), via Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Quartz,_Tibet.jpg">https://commons.wikimedia.org/wiki/File:Quartz,_Tibet.jpg</a></li>
+<li>&quot;The Greyfriars, Friar Street, Worcester - windows (3919916821)&quot; by Elliott Brown from Birmingham, United Kingdom, CC BY 2.0 (<a href="https://creativecommons.org/licenses/by/2.0">https://creativecommons.org/licenses/by/2.0</a>), via Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:The_Greyfriars,_Friar_Street,_Worcester_-_windows_(3919916821">https://commons.wikimedia.org/wiki/File:The_Greyfriars,_Friar_Street,_Worcester_-_windows_(3919916821</a>).jpg</li>
+<li>&quot;The Greyfriars, Friar Street, Worcester - windows (3919918351)&quot; by Elliott Brown from Birmingham, United Kingdom, CC BY 2.0 (<a href="https://creativecommons.org/licenses/by/2.0">https://creativecommons.org/licenses/by/2.0</a>), via Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:The_Greyfriars,_Friar_Street,_Worcester_-_windows_(3919918351">https://commons.wikimedia.org/wiki/File:The_Greyfriars,_Friar_Street,_Worcester_-_windows_(3919918351</a>).jpg</li>
+<li>&quot;University of Queensland Pitch drop experiment-white bg&quot; by University_of_Queensland_Pitch_drop_experiment.jpg: John Mainstone derivative wo, CC BY-SA 3.0 (<a href="http://creativecommons.org/licenses/by-sa/3.0/">http://creativecommons.org/licenses/by-sa/3.0/</a>), via Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:University_of_Queensland_Pitch_drop_experiment-white_bg.jpg">https://commons.wikimedia.org/wiki/File:University_of_Queensland_Pitch_drop_experiment-white_bg.jpg</a></li>
+</ul>
+<p>Checked 17 November 2026. Original illustrations and animation by Easy Unfold. <a href="https://www.youtube.com/@EasyUnfold?sub_confirmation=1">Subscribe to Easy Unfold</a>: anything, unfolded.</p>
+<p>Easy Unfold: anything, unfolded. · <a href="https://www.youtube.com/@EasyUnfold">youtube.com/@EasyUnfold</a> · <a href="/">all guides</a> · <a href="easy-unfold-glass-evidence-sheet.pdf">PDF</a></p>
+</footer>
+</main>
+<script>
+var VIDEO_ID='xxZZL5xcLjo';
+if(VIDEO_ID){var v=document.getElementById('vid');v.hidden=false;v.querySelector('iframe').src='https://www.youtube.com/embed/'+VIDEO_ID;}
+var UNI=13.8e9;
+function fmt(x){if(x>=1e12)return (x/1e12).toLocaleString('en-US',{maximumFractionDigits:1})+' trillion';if(x>=1e9)return (x/1e9).toLocaleString('en-US',{maximumFractionDigits:1})+' billion';if(x>=1e6)return (x/1e6).toLocaleString('en-US',{maximumFractionDigits:1})+' million';return Math.round(x).toLocaleString('en-US');}
+function calc(){var mm=parseFloat(document.getElementById('mm').value),age=parseFloat(document.getElementById('age').value),o=document.getElementById('calcout');
+ if(!(mm>0)){o.innerHTML='Enter a thickness difference above 0 mm.';return}
+ var nm=mm*1e6,yrs=nm*1e9,flowed=(age>0?age:0)/1e9;
+ o.innerHTML='To flow '+mm+' mm, glass would need at least <b>'+fmt(yrs)+' years</b>: about <b>'+fmt(yrs/UNI)+'×</b> the age of the universe.<br>In '+(age>0?Math.round(age).toLocaleString('en-US'):0)+' years your window could have flowed at most <b>'+(flowed===0?'0':flowed.toExponential(1))+' nm</b>, far smaller than a single atom (about 0.1 nm). The difference you see was there from the start.';}
+['mm','age'].forEach(function(i){document.getElementById(i).addEventListener('input',calc)});calc();
+var KEY='eu-glass-detective',data={};try{data=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
+var boxes=document.querySelectorAll('#check input');
+boxes.forEach(function(b){b.checked=!!data[b.dataset.i];b.addEventListener('change',function(){data[b.dataset.i]=b.checked;try{localStorage.setItem(KEY,JSON.stringify(data))}catch(e){}})});
+document.getElementById('reset').addEventListener('click',function(){data={};try{localStorage.setItem(KEY,'{}')}catch(e){}boxes.forEach(function(b){b.checked=false})});
+</script>
+</body></html>

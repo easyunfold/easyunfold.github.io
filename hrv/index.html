@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What Is a Good HRV? Free HRV Tracker + Breathing Timer · Easy Unfold</title>
+<meta name="description" content="Heart rate variability explained: log your morning HRV to see your own 7-day average and normal range, breathe with a 6-breaths-a-minute timer, check what lowers HRV, and see typical values by measure.">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0A0A0A;--paper:#F2F2EE;--volt:#D4FF00;--red:#FF5A4E;--card:#141414;--line:#2a2a2a;--mute:#b9bab0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink);color:var(--paper);font-family:Inter,system-ui,sans-serif;line-height:1.55}
+main{max-width:880px;margin:0 auto;padding:28px 16px 64px}
+a{color:var(--volt)}
+.top{display:flex;align-items:center;gap:10px;font:700 13px 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--volt);text-decoration:none}
+h1,h2{font-family:Archivo,sans-serif;font-weight:900;line-height:.98;letter-spacing:-.01em}
+h1{font-size:clamp(36px,8vw,64px);margin:22px 0 14px}
+h1 span,h2 span{color:var(--volt)}
+h2{font-size:clamp(28px,5vw,40px);margin:56px 0 14px}
+h3{font-family:Archivo,sans-serif;font-weight:900;font-size:24px;margin:0 0 8px;line-height:1.05}
+.lead{font-size:19px;color:#d9dad2;max-width:680px}
+.video{position:relative;padding-top:56.25%;margin:26px 0 8px;border-radius:14px;overflow:hidden;background:#111;border:1px solid var(--line)}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.toc a{font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;padding:8px 12px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--paper)}
+.answer{margin:30px 0 0;padding:22px 24px;border-left:4px solid var(--volt);background:var(--card);border-radius:0 14px 14px 0}
+.box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;margin-top:16px;min-width:0}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end}
+.row label{display:flex;flex-direction:column;gap:6px;font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);flex:1 1 150px;min-width:0}
+input[type=number],select{min-width:0;width:100%;font:600 18px Inter,sans-serif;padding:10px 12px;border-radius:10px;border:1px solid #444;background:#0d0d0d;color:var(--paper)}
+.out{margin-top:16px;padding:16px;border-radius:12px;background:#0d0d0d;border:1px solid #333;min-height:70px}
+.big{font:900 54px Archivo,sans-serif;color:var(--volt);line-height:1}
+.scale{position:relative;height:16px;border-radius:9px;background:#2a2f28;margin:26px 0 30px}
+.scale i{position:absolute;top:0;height:100%;border-radius:9px;background:var(--volt);opacity:.55}
+.scale b{position:absolute;top:-10px;width:4px;height:36px;background:var(--paper);border-radius:2px}
+.scale span{position:absolute;top:24px;font:700 11px 'JetBrains Mono',monospace;color:var(--mute);transform:translateX(-50%)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:16px}
+.grid .box{margin:0}
+.blocks{display:flex;align-items:flex-end;gap:4px;height:120px;margin-top:14px}
+.blocks div{border-radius:6px 6px 0 0;font:700 11px 'JetBrains Mono',monospace;color:var(--ink);display:flex;align-items:flex-start;justify-content:center;padding-top:4px;min-width:0}
+.weeks{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-top:14px}
+.weeks label{display:flex;gap:10px;align-items:center;background:#0d0d0d;border:1px solid var(--line);border-radius:10px;padding:10px 12px;cursor:pointer;font-size:15px}
+.weeks input{width:22px;height:22px;accent-color:var(--volt);flex:0 0 22px}
+.weeks input:checked+span{opacity:.5;text-decoration:line-through}
+.bar{height:8px;background:#222;border-radius:9px;margin-top:12px;overflow:hidden}.bar i{display:block;height:100%;background:var(--volt);width:0}
+button{font:700 13px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;background:transparent;color:var(--paper);border:1px solid #444;border-radius:999px;padding:10px 14px;cursor:pointer;margin:6px 6px 0 0}
+button:hover{border-color:var(--volt);color:var(--volt)}
+.warn{border:2px solid var(--red);border-radius:14px;padding:16px 18px;margin-top:16px;background:#1d0e0d}
+.warn b{color:var(--red)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+.tw{overflow-x:auto}
+td,th{text-align:left;padding:10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+svg.tr{width:100%;height:auto;margin-top:12px;border-radius:12px;background:#0d0d0d;border:1px solid #333}
+footer{margin-top:60px;color:var(--mute);font-size:14px}
+footer li{margin-bottom:6px;overflow-wrap:anywhere}
+@media print{
+  body{background:#fff;color:#000} .video,.toc,button,.noprint{display:none!important}
+  .box,.answer,.weeks label{background:#fff;border-color:#999;color:#000} .lead{color:#333}
+  h1 span,h2 span,a,.big{color:#000} .warn{background:#fff} .out{background:#fff;color:#000;border-color:#999}
+  input[type=number],select{background:#fff;color:#000} h2{margin-top:28px} .box{page-break-inside:avoid} footer,footer a{color:#222!important}
+  .blocks div{border:1px solid #000}
+}
+
+.pacer{display:flex;flex-direction:column;align-items:center;gap:10px;padding:10px 0}
+.pacer .ring{width:220px;height:220px;border-radius:50%;border:2px dashed #444;display:flex;align-items:center;justify-content:center}
+.pacer .dot{width:90px;height:90px;border-radius:50%;background:rgba(212,255,0,.18);border:6px solid var(--volt);display:flex;align-items:center;justify-content:center;font:900 30px Archivo,sans-serif;transition:width 5s ease-in-out,height 5s ease-in-out}
+.pacer .dot.big{width:206px;height:206px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.tags label{display:flex;gap:6px;align-items:center;font-size:14px;background:#0d0d0d;border:1px solid var(--line);border-radius:999px;padding:6px 12px;cursor:pointer}
+.tags input{accent-color:var(--volt)}
+input[type=date]{min-width:0;width:100%;font:600 18px Inter,sans-serif;padding:9px 12px;border-radius:10px;border:1px solid #444;background:#0d0d0d;color:var(--paper);color-scheme:dark}
+.mf{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:16px}
+.mf .box{margin:0}.mf .m{color:var(--red);font-weight:700}
+
+.printonly{display:none}
+@media print{.printonly{display:block!important} .printonly td{height:26px} #tracker+p+.box{display:none} .pacer{display:none} input[type=date]{background:#fff;color:#000}}
+</style>
+</head>
+<body>
+<main>
+<a class="top" href="https://www.youtube.com/@EasyUnfold"><svg width="26" height="26" viewBox="0 0 26 26"><rect x="2" y="2" width="8" height="22" fill="#F2F2EE"/><rect x="2" y="16" width="22" height="8" fill="#F2F2EE"/><path d="M14 13 L24 3 L24 11 Z" fill="#D4FF00"/></svg>Easy Unfold</a>
+<h1>HRV <span>Tracker</span> + Breathing Timer</h1>
+<p class="lead">Log your morning HRV and see your own 7-day average and normal range, breathe along at 6 breaths a minute, and find out what pulls the number down. Everything stays in your browser.</p>
+<div class="video" id="vid" hidden><iframe title="What Is HRV? Heart Rate Variability Explained (and How to Improve It)" allowfullscreen loading="lazy"></iframe></div>
+<nav class="toc noprint"><a href="#tracker">Tracker</a><a href="#breathe">Breathing timer</a><a href="#good">Good HRV?</a><a href="#down">What lowers it</a><a href="#myths">Myths</a><a href="#doctor">See a doctor</a><a href="#sources">Sources</a></nav>
+
+<div class="answer"><b>HRV in one sentence:</b> heart rate variability is how much the time between your heartbeats changes, in milliseconds. At rest, more variation usually means your body's brake (the vagus nerve) is active and you're recovered; stress, illness, short sleep, alcohol and hard training push it down. Compare it only with <b>your own</b> normal, measured the same way.</div>
+
+<h2 id="tracker">Your HRV <span>baseline</span> tracker</h2>
+<p>Use one device and one moment (the overnight value, or right after waking). Add a value each morning. After 7 days you get a 7-day average; after 14 days a personal normal range (your 30-day average ± one standard deviation).</p>
+<div class="box">
+ <div class="row">
+  <label>Date<input type="date" id="d"></label>
+  <label>HRV (ms)<input type="number" id="v" min="5" max="250" step="1" placeholder="e.g. 48"></label>
+ </div>
+ <div class="tags" id="tags">
+  <label><input type="checkbox" value="alcohol">alcohol last night</label>
+  <label><input type="checkbox" value="short sleep">short sleep</label>
+  <label><input type="checkbox" value="hard workout">hard workout</label>
+  <label><input type="checkbox" value="feeling sick">feeling sick</label>
+  <label><input type="checkbox" value="stress">stressful day</label>
+ </div>
+ <button id="add">Add value</button><button id="clear">Clear all</button><button id="demo">Show example data</button>
+ <div class="out" id="status">Add your first value to start.</div>
+ <svg class="tr" id="chart" viewBox="0 0 800 300" role="img" aria-label="HRV chart"></svg>
+ <div class="tw"><table id="tbl"><thead><tr><th>Date</th><th>HRV</th><th>7-day avg</th><th>Notes</th></tr></thead><tbody></tbody></table></div>
+</div>
+<div class="box printonly"><h3>Paper log: 3 weeks</h3><table><tr><th>Day</th><th>Date</th><th>HRV (ms)</th><th>7-day avg</th><th>Notes (alcohol, sleep, workout, sick, stress)</th></tr><tr><td>1</td><td></td><td></td><td></td><td></td></tr><tr><td>2</td><td></td><td></td><td></td><td></td></tr><tr><td>3</td><td></td><td></td><td></td><td></td></tr><tr><td>4</td><td></td><td></td><td></td><td></td></tr><tr><td>5</td><td></td><td></td><td></td><td></td></tr><tr><td>6</td><td></td><td></td><td></td><td></td></tr><tr><td>7</td><td></td><td></td><td></td><td></td></tr><tr><td>8</td><td></td><td></td><td></td><td></td></tr><tr><td>9</td><td></td><td></td><td></td><td></td></tr><tr><td>10</td><td></td><td></td><td></td><td></td></tr><tr><td>11</td><td></td><td></td><td></td><td></td></tr><tr><td>12</td><td></td><td></td><td></td><td></td></tr><tr><td>13</td><td></td><td></td><td></td><td></td></tr><tr><td>14</td><td></td><td></td><td></td><td></td></tr><tr><td>15</td><td></td><td></td><td></td><td></td></tr><tr><td>16</td><td></td><td></td><td></td><td></td></tr><tr><td>17</td><td></td><td></td><td></td><td></td></tr><tr><td>18</td><td></td><td></td><td></td><td></td></tr><tr><td>19</td><td></td><td></td><td></td><td></td></tr><tr><td>20</td><td></td><td></td><td></td><td></td></tr><tr><td>21</td><td></td><td></td><td></td><td></td></tr></table></div>
+
+<h2 id="breathe">Breathing <span>timer</span>: 6 breaths a minute</h2>
+<p>Breathe in for 5 seconds as the circle grows, out for 5 seconds as it shrinks. Slow breathing around 6 breaths a minute raises HRV while you do it (the basis of HRV biofeedback). Sit comfortably, breathe through your nose, don't force it. Stop if you feel dizzy.</p>
+<div class="box noprint">
+ <div class="pacer"><div class="ring"><div class="dot" id="dot">IN</div></div>
+ <div class="row" style="justify-content:center"><label style="flex:0 1 180px">Minutes<select id="mins"><option>2</option><option selected>5</option><option>10</option></select></label></div>
+ <div><button id="go">Start</button><button id="stop">Stop</button></div>
+ <div id="left" style="font:700 14px 'JetBrains Mono',monospace;color:var(--mute)">Ready.</div></div>
+</div>
+
+<h2 id="good">What's a <span>good</span> HRV?</h2>
+<p>There is no single good number. HRV depends on the measure, the device, the time of day, your age and your genes. These are typical short-term (5-minute, resting) values for healthy adults from a review of 44 studies:</p>
+<div class="box tw"><table>
+<tr><th>Measure</th><th>Average</th><th>Typical range</th><th>Who shows it</th></tr>
+<tr><td><b>RMSSD</b></td><td>≈ 42 ms (± 15)</td><td>≈ 19–75 ms</td><td>Most rings, straps and many watches (often overnight)</td></tr>
+<tr><td><b>SDNN</b></td><td>≈ 50 ms (± 16)</td><td>wide</td><td>Apple Health shows SDNN</td></tr>
+</table>
+<p style="margin-bottom:0">Overnight values from a ring or watch are often higher than these short daytime tests. HRV falls with age: in one study RMSSD dropped to roughly half of its young-adult level by the 60s. So two healthy people can be far apart, and the only fair comparison is with <b>your own</b> trend on the same device.</p></div>
+<div class="grid">
+ <div class="box"><h3>Low trend</h3>Several days below your normal range: sleep, stress, illness or training load. Take an easier day.</div>
+ <div class="box"><h3>Normal trend</h3>Inside your range: train as planned. Daily jumps are noise.</div>
+ <div class="box"><h3>Rising over weeks</h3>Often a sign of better fitness and recovery, as long as you feel well.</div>
+</div>
+
+<h2 id="down">What <span>lowers</span> HRV, what helps</h2>
+<div class="grid">
+ <div class="box"><h3>Pulls it down</h3>Alcohol (even 1–2 drinks lowered recovery during sleep in 4,098 people, more drinks more) · short or late sleep · getting sick, sometimes before you feel it · a hard workout (normal, for a day or so) · stress · a big late meal.</div>
+ <div class="box"><h3>Helps over weeks</h3>Regular easy cardio · a steady bedtime · less alcohol · slow breathing (5 s in, 5 s out) · enough recovery between hard days.</div>
+</div>
+
+<h2 id="myths">Myths vs <span>facts</span></h2>
+<div class="mf">
+ <div class="box"><p class="m">Myth: a steady, metronome heartbeat is healthiest.</p>At rest, a healthy heart speeds up a little when you breathe in and slows when you breathe out. Some wobble is a good sign.</div>
+ <div class="box"><p class="m">Myth: my friend's HRV is higher, so they're healthier.</p>HRV differs a lot between healthy people and between devices. Compare with your own normal.</div>
+ <div class="box"><p class="m">Myth: one low morning means something is wrong.</p>Day-to-day HRV is noisy. Look at the 7-day average and at several days in a row.</div>
+ <div class="box"><p class="m">Myth: higher is always better.</p>Mostly, yes, at rest. But irregular rhythms can make the number jump; a watch alert about an irregular rhythm is a reason to see a doctor, not a good score.</div>
+</div>
+
+<div class="warn" id="doctor"><b>See a doctor</b> if your watch flags an irregular rhythm, if you have a heart condition, or if you feel palpitations, chest pain, fainting or unusual breathlessness. HRV from a consumer device is a training and recovery signal, not a diagnosis. This page is general information, not medical advice.</div>
+
+<footer id="sources">
+<h2 style="font-size:28px">Sources</h2>
+<ul>
+<li>Nunan, Sandercock &amp; Brodie (2010), A quantitative systematic review of normal values for short-term heart rate variability in healthy adults, Pacing Clin Electrophysiol 33:1407-17: <a href="https://pubmed.ncbi.nlm.nih.gov/20663071/">PubMed</a></li>
+<li>Shaffer &amp; Ginsberg (2017), An Overview of Heart Rate Variability Metrics and Norms, Frontiers in Public Health (table of short-term norms from Nunan et al.): <a href="https://www.frontiersin.org/articles/10.3389/fpubh.2017.00258/full">Frontiers</a></li>
+<li>Umetani et al. (1998), Twenty-four hour time domain HRV and heart rate: relations to age and gender over nine decades, J Am Coll Cardiol: <a href="https://pubmed.ncbi.nlm.nih.gov/9502641/">PubMed</a></li>
+<li>Pietilä et al. (2018), Acute effect of alcohol intake on cardiovascular autonomic regulation during the first hours of sleep (4,098 Finnish employees), JMIR Mental Health: <a href="https://pubmed.ncbi.nlm.nih.gov/29549064/">PubMed</a></li>
+<li>Lehrer &amp; Gevirtz (2014), Heart rate variability biofeedback: how and why does it work?, Front Psychol: <a href="https://pubmed.ncbi.nlm.nih.gov/25101026/">PubMed</a></li>
+<li>Plews et al. (2013), Training adaptation and HRV in elite endurance athletes: opening the door to effective monitoring, Sports Med: <a href="https://pubmed.ncbi.nlm.nih.gov/23852425/">PubMed</a></li>
+<li>Tsuji et al. (1996), Impact of reduced HRV on risk for cardiac events, the Framingham Heart Study, Circulation: <a href="https://pubmed.ncbi.nlm.nih.gov/8941112/">PubMed</a></li>
+</ul>
+<p><b>Photos in the video:</b></p><ul><li>&quot;Bedroom @ night (3119861751)&quot; by Matt @ PEK from Taipei, Taiwan, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Bedroom_@_night_(3119861751).jpg</li><li>&quot;ECG sinus arrhythmia&quot; by Jmarchn, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:ECG_sinus_arrhythmia.jpg</li><li>&quot;Ekg normal bionerd&quot; by Bionerd, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Ekg_normal_bionerd.jpg</li><li>&quot;Gray806&quot;: Henry Vandyke Carter, Public domain, via Wikimedia Commons</li><li>&quot;Heart anterior normal anatomy&quot; by Patrick J. Lynch, medical illustrator, CC BY 2.5 (https://creativecommons.org/licenses/by/2.5), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Heart_anterior_normal_anatomy.jpg</li><li>&quot;Polar RS400 Heart Rate Monitor&quot;: Bill Ebbesen, aka Atomicbre at English Wikipedia, Public domain, via Wikimedia Commons</li><li>&quot;Trail Running Lago Orta&quot; by Julia Baykova, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Trail_Running_Lago_Orta.jpg</li></ul>
+<p>Checked 22 November 2026.</p>
+<p>Easy Unfold: anything, unfolded. · <a href="https://www.youtube.com/@EasyUnfold">youtube.com/@EasyUnfold</a> · <a href="/">all guides</a> · <a href="easy-unfold-hrv-tracker.pdf">PDF</a></p>
+</footer>
+</main>
+<script>
+var VIDEO_ID='HsnIMF0WvAI';
+if(VIDEO_ID){var v=document.getElementById('vid');v.hidden=false;v.querySelector('iframe').src='https://www.youtube.com/embed/'+VIDEO_ID;}
+var KEY='eu-hrv-log',log=[];try{log=JSON.parse(localStorage.getItem(KEY)||'[]')}catch(e){}
+var $=function(i){return document.getElementById(i)};
+$('d').value=new Date().toISOString().slice(0,10);
+function save(){try{localStorage.setItem(KEY,JSON.stringify(log))}catch(e){}}
+function mean(a){return a.reduce(function(s,x){return s+x},0)/a.length}
+function sd(a){var m=mean(a);return Math.sqrt(mean(a.map(function(x){return (x-m)*(x-m)})))}
+function avg7(i){var a=log.slice(Math.max(0,i-6),i+1).map(function(e){return e.v});return i>=6?mean(a):null}
+function render(){
+ log.sort(function(a,b){return a.d<b.d?-1:1});
+ var tb=document.querySelector('#tbl tbody');tb.innerHTML='';
+ log.slice().reverse().forEach(function(e,k){var i=log.length-1-k,a=avg7(i);var tr=document.createElement('tr');
+  tr.innerHTML='<td>'+e.d+'</td><td>'+e.v+' ms</td><td>'+(a?a.toFixed(0)+' ms':'–')+'</td><td>'+(e.t||[]).join(', ')+'</td>';tb.appendChild(tr);});
+ var st=$('status'),n=log.length;
+ if(!n){st.innerHTML='Add your first value to start.';drawChart(null);return}
+ if(n<7){st.innerHTML='<div class="big">'+n+'/7</div>days logged. Your 7-day average appears after 7 values.';drawChart(null);return}
+ var a=avg7(n-1),base=log.slice(-30).map(function(e){return e.v}),band=null;
+ if(n>=14){var m=mean(base),s=sd(base);band=[m-s,m+s]}
+ var msg='<div class="big">'+a.toFixed(0)+' ms</div>7-day average. ';
+ if(band){var low=0;for(var i=n-1;i>=0&&avg7(i)!==null&&avg7(i)<band[0];i--)low++;
+  if(a<band[0])msg+='<b style="color:var(--red)">Below your normal range</b> ('+band[0].toFixed(0)+'–'+band[1].toFixed(0)+' ms)'+(low>1?' for '+low+' days':'')+'. Take an easier day, sleep, and check again tomorrow.';
+  else if(a>band[1])msg+='Above your normal range ('+band[0].toFixed(0)+'–'+band[1].toFixed(0)+' ms). Usually fine if you feel good.';
+  else msg+='Inside your normal range ('+band[0].toFixed(0)+'–'+band[1].toFixed(0)+' ms). Train as planned.';}
+ else msg+='Your normal range appears after 14 values.';
+ st.innerHTML=msg;drawChart(band);
+}
+function drawChart(band){
+ var s=$('chart'),n=log.length;if(n<2){s.innerHTML='<text x="400" y="155" fill="#888" text-anchor="middle" font-family="monospace" font-size="16">your chart appears here</text>';return}
+ var vs=log.map(function(e){return e.v}),lo=Math.min.apply(null,vs)*.85,hi=Math.max.apply(null,vs)*1.1;
+ if(band){lo=Math.min(lo,band[0]*.95);hi=Math.max(hi,band[1]*1.05)}
+ var X=function(i){return 40+i*(740/Math.max(1,n-1))},Y=function(v){return 270-(v-lo)/(hi-lo)*240},o='';
+ if(band)o+='<rect x="40" y="'+Y(band[1])+'" width="740" height="'+(Y(band[0])-Y(band[1]))+'" fill="#D4FF00" opacity=".14"/>';
+ var p='';for(var i=0;i<n;i++){var a=avg7(i);if(a!==null)p+=(p?'L':'M')+X(i)+' '+Y(a)}
+ if(p)o+='<path d="'+p+'" stroke="#D4FF00" stroke-width="4" fill="none"/>';
+ log.forEach(function(e,i){o+='<circle cx="'+X(i)+'" cy="'+Y(e.v)+'" r="5" fill="'+(band&&e.v<band[0]?'#FF5A4E':'#9aa58f')+'"/>'});
+ o+='<text x="44" y="292" fill="#888" font-family="monospace" font-size="13">dots = daily HRV · line = 7-day average'+(band?' · band = your normal range':'')+'</text>';
+ s.innerHTML=o;
+}
+$('add').onclick=function(){var v=parseFloat($('v').value),d=$('d').value;if(!(v>0)||!d)return;
+ var t=[].slice.call(document.querySelectorAll('#tags input:checked')).map(function(x){return x.value});
+ log=log.filter(function(e){return e.d!==d});log.push({d:d,v:Math.round(v),t:t});save();render();
+ $('v').value='';document.querySelectorAll('#tags input').forEach(function(x){x.checked=false});};
+$('clear').onclick=function(){if(confirm('Delete all logged values?')){log=[];save();render()}};
+$('demo').onclick=function(){var b=[52,47,58,44,55,61,49,38,54,57,50,46,59,53,48,43,41,39,40,42,44],t0=new Date();t0.setDate(t0.getDate()-b.length+1);
+ log=b.map(function(v,i){var d=new Date(t0);d.setDate(t0.getDate()+i);return {d:d.toISOString().slice(0,10),v:v,t:i==7?['alcohol']:[]}});save();render()};
+render();
+var timer=null,tick=null;
+$('go').onclick=function(){clearInterval(timer);clearInterval(tick);var end=Date.now()+parseInt($('mins').value)*60000,dot=$('dot'),inh=true;
+ function step(){dot.classList.toggle('big',inh);dot.textContent=inh?'IN':'OUT';inh=!inh}step();timer=setInterval(step,5000);
+ tick=setInterval(function(){var l=Math.max(0,end-Date.now());$('left').textContent=Math.floor(l/60000)+':'+('0'+Math.floor(l%60000/1000)).slice(-2)+' left';if(!l){$('stop').onclick()}},250)};
+$('stop').onclick=function(){clearInterval(timer);clearInterval(tick);$('dot').classList.remove('big');$('dot').textContent='IN';$('left').textContent='Done. Nice.'};
+</script>
+</body>
+</html>

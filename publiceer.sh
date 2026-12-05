@@ -3,6 +3,7 @@
 # Gebruik: ./publiceer.sh   (links aanpassen in links.json)
 set -euo pipefail
 cd "$(dirname "$0")"
+node gidsen.mjs
 node bouw.mjs
 EIG=$(python3 -c 'import json;print(json.load(open("links.json"))["eigenaar"])')
 REPO=$(python3 -c 'import json;print(json.load(open("links.json"))["repo"])')

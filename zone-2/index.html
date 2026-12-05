@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zone 2 Heart Rate Calculator + Weekly Plan · Easy Unfold</title>
+<meta name="description" content="Find your zone 2 heart rate: free calculator with the 208 − 0.7 × age formula, % of max and heart rate reserve, all five zones, the talk test, a weekly minutes tracker toward 150 minutes and an 8-week zone 2 plan.">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0A0A0A;--paper:#F2F2EE;--volt:#D4FF00;--red:#FF5A4E;--card:#141414;--line:#2a2a2a;--mute:#b9bab0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink);color:var(--paper);font-family:Inter,system-ui,sans-serif;line-height:1.55}
+main{max-width:880px;margin:0 auto;padding:28px 16px 64px}
+a{color:var(--volt)}
+.top{display:flex;align-items:center;gap:10px;font:700 13px 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--volt);text-decoration:none}
+h1,h2{font-family:Archivo,sans-serif;font-weight:900;line-height:.98;letter-spacing:-.01em}
+h1{font-size:clamp(36px,8vw,64px);margin:22px 0 14px}
+h1 span,h2 span{color:var(--volt)}
+h2{font-size:clamp(28px,5vw,40px);margin:56px 0 14px}
+h3{font-family:Archivo,sans-serif;font-weight:900;font-size:24px;margin:0 0 8px;line-height:1.05}
+.lead{font-size:19px;color:#d9dad2;max-width:680px}
+.video{position:relative;padding-top:56.25%;margin:26px 0 8px;border-radius:14px;overflow:hidden;background:#111;border:1px solid var(--line)}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.toc a{font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;padding:8px 12px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--paper)}
+.answer{margin:30px 0 0;padding:22px 24px;border-left:4px solid var(--volt);background:var(--card);border-radius:0 14px 14px 0}
+.box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;margin-top:16px;min-width:0}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end}
+.row label{display:flex;flex-direction:column;gap:6px;font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);flex:1 1 150px;min-width:0}
+input[type=number],select{min-width:0;width:100%;font:600 18px Inter,sans-serif;padding:10px 12px;border-radius:10px;border:1px solid #444;background:#0d0d0d;color:var(--paper)}
+.out{margin-top:16px;padding:16px;border-radius:12px;background:#0d0d0d;border:1px solid #333;min-height:70px}
+.big{font:900 54px Archivo,sans-serif;color:var(--volt);line-height:1}
+.scale{position:relative;height:16px;border-radius:9px;background:#2a2f28;margin:26px 0 30px}
+.scale i{position:absolute;top:0;height:100%;border-radius:9px;background:var(--volt);opacity:.55}
+.scale b{position:absolute;top:-10px;width:4px;height:36px;background:var(--paper);border-radius:2px}
+.scale span{position:absolute;top:24px;font:700 11px 'JetBrains Mono',monospace;color:var(--mute);transform:translateX(-50%)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:16px}
+.grid .box{margin:0}
+.blocks{display:flex;align-items:flex-end;gap:4px;height:120px;margin-top:14px}
+.blocks div{border-radius:6px 6px 0 0;font:700 11px 'JetBrains Mono',monospace;color:var(--ink);display:flex;align-items:flex-start;justify-content:center;padding-top:4px;min-width:0}
+.weeks{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-top:14px}
+.weeks label{display:flex;gap:10px;align-items:center;background:#0d0d0d;border:1px solid var(--line);border-radius:10px;padding:10px 12px;cursor:pointer;font-size:15px}
+.weeks input{width:22px;height:22px;accent-color:var(--volt);flex:0 0 22px}
+.weeks input:checked+span{opacity:.5;text-decoration:line-through}
+.bar{height:8px;background:#222;border-radius:9px;margin-top:12px;overflow:hidden}.bar i{display:block;height:100%;background:var(--volt);width:0}
+button{font:700 13px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;background:transparent;color:var(--paper);border:1px solid #444;border-radius:999px;padding:10px 14px;cursor:pointer;margin:6px 6px 0 0}
+button:hover{border-color:var(--volt);color:var(--volt)}
+.warn{border:2px solid var(--red);border-radius:14px;padding:16px 18px;margin-top:16px;background:#1d0e0d}
+.warn b{color:var(--red)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+.tw{overflow-x:auto}
+td,th{text-align:left;padding:10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+svg.tr{width:100%;height:auto;margin-top:12px;border-radius:12px;background:#0d0d0d;border:1px solid #333}
+footer{margin-top:60px;color:var(--mute);font-size:14px}
+footer li{margin-bottom:6px;overflow-wrap:anywhere}
+@media print{
+  body{background:#fff;color:#000} .video,.toc,button,.noprint{display:none!important}
+  .box,.answer,.weeks label{background:#fff;border-color:#999;color:#000} .lead{color:#333}
+  h1 span,h2 span,a,.big{color:#000} .warn{background:#fff} .out{background:#fff;color:#000;border-color:#999}
+  input[type=number],select{background:#fff;color:#000} h2{margin-top:28px} .box{page-break-inside:avoid} footer,footer a{color:#222!important}
+  .blocks div{border:1px solid #000}
+}
+
+.row input{min-width:0;width:100%;box-sizing:border-box}
+.res .box,.talk .box,.grid .box,.mf .box{min-width:0}
+.zt td.z2{background:rgba(212,255,0,.14);font-weight:700}
+.zt td b{font-family:'JetBrains Mono',monospace}
+.res{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:14px}
+.res .box{margin:0}
+.res .big{font:900 44px Archivo,sans-serif;color:var(--volt);line-height:1.05}
+.talk{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.talk .box{margin:0}.talk .ok{border-color:var(--volt)}.talk .bad{border-color:var(--red)}
+.wk{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin-top:12px}
+.wk div{display:flex;flex-direction:column;gap:6px;min-width:0}
+.wk b{font:700 12px 'JetBrains Mono',monospace;color:var(--mute);text-align:center}
+.wk input,.wk select{min-width:0;width:100%;box-sizing:border-box;font:600 15px Inter,sans-serif;padding:7px 4px;border-radius:8px;border:1px solid #444;background:#0d0d0d;color:var(--paper);text-align:center}
+.meter{height:16px;border-radius:999px;background:#1d1d1d;overflow:hidden;margin-top:12px}
+.meter i{display:block;height:100%;background:var(--volt);width:0}
+.eight{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-top:12px}
+.eight label{display:flex;gap:8px;align-items:flex-start;background:#0d0d0d;border:1px solid var(--line);border-radius:12px;padding:10px;font-size:14px;cursor:pointer}
+.eight input{accent-color:var(--volt);margin-top:3px}
+.mf{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:16px}
+.mf .box{margin:0}.mf .m{color:var(--red);font-weight:700}
+.printonly{display:none}
+@media print{.printonly{display:block!important} .printonly td{height:26px} .wk input,.wk select{background:#fff;color:#000}}
+</style>
+</head>
+<body>
+<main>
+<a class="top" href="https://www.youtube.com/@EasyUnfold"><svg width="26" height="26" viewBox="0 0 26 26"><rect x="2" y="2" width="8" height="22" fill="#F2F2EE"/><rect x="2" y="16" width="22" height="8" fill="#F2F2EE"/><path d="M14 13 L24 3 L24 11 Z" fill="#D4FF00"/></svg>Easy Unfold</a>
+<h1>Zone 2 <span>Calculator</span> + Weekly Plan</h1>
+<p class="lead">Work out your zone 2 heart rate in two ways, check it with the talk test, log your weekly minutes and follow an 8-week plan. Everything stays in your browser.</p>
+<div class="video" id="vid" hidden><iframe title="What Is Zone 2 Training? How to Find Your Zone 2 Heart Rate" allowfullscreen loading="lazy"></iframe></div>
+<nav class="toc noprint"><a href="#calc">Calculator</a><a href="#zones">All 5 zones</a><a href="#talk">Talk test</a><a href="#week">Weekly minutes</a><a href="#plan">8-week plan</a><a href="#drift">Watch &amp; drift</a><a href="#myths">Myths</a><a href="#doctor">See a doctor</a><a href="#sources">Sources</a></nav>
+
+<div class="answer"><b>Zone 2 in one sentence:</b> an easy, steady effort where you can talk in full sentences but couldn't sing, for most people around 60–70% of max heart rate. Do a lot of it, add a little hard work on top, and check the number with the talk test.</div>
+
+<h2 id="calc">Your zone 2 <span>heart rate</span></h2>
+<p>Max heart rate is estimated with <b>208 − 0.7 × age</b> (Tanaka et al., 351 studies). It can be off by 10 beats or more, so if you know your real max from a test, enter it. With a resting heart rate (measured in the morning, before you get up) you also get the heart rate reserve version, which some watches use.</p>
+<div class="box">
+ <div class="row">
+  <label>Age<input type="number" id="age" min="12" max="95" step="1" value="40"></label>
+  <label>Resting HR (optional)<input type="number" id="rest" min="30" max="110" step="1" placeholder="e.g. 60"></label>
+  <label>Known max HR (optional)<input type="number" id="max" min="120" max="230" step="1" placeholder="from a test"></label>
+ </div>
+ <div class="res">
+  <div class="box"><h3>% of max (60–70%)</h3><div class="big" id="r1">108–126</div><span id="r1s">bpm · max ≈ 180</span></div>
+  <div class="box"><h3>Heart rate reserve (60–70%)</h3><div class="big" id="r2">–</div><span id="r2s">add a resting heart rate</span></div>
+ </div>
+ <p class="out" id="note" style="margin-bottom:0">Start low in the range. If you can't say a full sentence at that heart rate, slow down: the talk test wins.</p>
+</div>
+
+<h2 id="zones">All five <span>zones</span></h2>
+<p>A common five-zone model by % of max heart rate. Your watch may use other lines (some use heart rate reserve or a lab threshold), so the same effort can be called zone 2 on one device and zone 3 on another.</p>
+<div class="box tw"><table class="zt"><thead><tr><th>Zone</th><th>Feels like</th><th>% of max</th><th>Your bpm</th></tr></thead><tbody id="zt"></tbody></table></div>
+
+<h2 id="talk">The <span>talk test</span></h2>
+<p>Say a full sentence out loud while you move. In lab tests, the point where talking first gets hard lines up closely with the first breathing (ventilatory) threshold, the top edge of easy.</p>
+<div class="talk">
+ <div class="box ok"><h3>Full sentences, but you wouldn't sing</h3>You're in zone 2. Stay here.</div>
+ <div class="box"><h3>You could sing</h3>Zone 1, a gentle walk. Fine for recovery; go a little faster for zone 2.</div>
+ <div class="box bad"><h3>Only a few words at a time</h3>Too hard for zone 2. Slow down, even if your watch says zone 2.</div>
+</div>
+
+<h2 id="week">Weekly <span>minutes</span></h2>
+<p>Health guidelines (WHO) recommend at least 150–300 minutes of moderate activity a week; zone 2 counts. Enter your minutes per day and mark a harder session if you do one.</p>
+<div class="box">
+ <div class="wk" id="wk"></div>
+ <div class="meter"><i id="bar"></i></div>
+ <div class="out" id="wsum">0 / 150 minutes this week.</div>
+ <button id="wclear">Clear week</button>
+</div>
+
+<h2 id="plan">8-week <span>zone 2</span> plan</h2>
+<p>Build up slowly. Tick a week when you've done it. New to exercise? Zone 2 might mean brisk walking or walking uphill. That counts.</p>
+<div class="box"><div class="eight" id="eight"></div></div>
+<div class="box printonly"><h3>Paper log: 4 weeks</h3><table><tr><th>Week</th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th><th>Sun</th><th>Total</th></tr><tr><td>1</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>2</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>3</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>4</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr></table></div>
+
+<h2 id="drift">Your watch and <span>heart rate drift</span></h2>
+<div class="grid">
+ <div class="box"><h3>Zone lines differ</h3>Brands draw zones differently. Use the calculator above, or set custom zones in your watch app so zone 2 matches the talk test.</div>
+ <div class="box"><h3>Drift is normal</h3>On long or hot sessions your heart rate creeps up while your pace stays the same. Ease off a little to stay in zone 2.</div>
+ <div class="box"><h3>Wrist sensors lag</h3>Optical sensors can lag or jump at the start and on intervals. A chest strap is more exact. Judge by the trend, not one reading.</div>
+</div>
+
+<h2 id="myths">Myths vs <span>facts</span></h2>
+<div class="mf">
+ <div class="box"><p class="m">Myth: zone 2 is the only training that builds fitness.</p>A 2025 review found harder workouts also improve fitness and mitochondria, often in less time. Zone 2's strength is that you can do a lot of it and recover.</div>
+ <div class="box"><p class="m">Myth: 220 − age gives your exact max.</p>Every age formula is an average. Real max heart rates spread by 10 beats or more either way.</div>
+ <div class="box"><p class="m">Myth: slower is lazy.</p>Elite endurance athletes do about 80% of their sessions easy and about 1 in 5 hard, with very little in the middle.</div>
+ <div class="box"><p class="m">Myth: if the watch says zone 2, I'm in zone 2.</p>If you can only get out a few words, you're above it. The talk test wins.</div>
+</div>
+
+<div class="warn" id="doctor"><b>Talk to a doctor first</b> if you have a heart condition, take medicine that changes your heart rate (for example beta blockers: then heart rate zones don't apply, use the talk test), or if you feel chest pain, fainting, palpitations or unusual breathlessness during exercise. This page is general information, not medical advice.</div>
+
+<footer id="sources">
+<h2 style="font-size:28px">Sources</h2>
+<ul>
+<li>Tanaka, Monahan &amp; Seals (2001), Age-predicted maximal heart rate revisited, J Am Coll Cardiol 37:153-6 (meta-analysis of 351 studies, 18,712 people; 208 − 0.7 × age): <a href="https://pubmed.ncbi.nlm.nih.gov/11153730/">PubMed</a></li>
+<li>Seiler (2010), What is best practice for training intensity and duration distribution in endurance athletes?, Int J Sports Physiol Perform 5:276-91 (about 80% of sessions at low intensity): <a href="https://pubmed.ncbi.nlm.nih.gov/20861519/">PubMed</a></li>
+<li>Seiler &amp; Kjerland (2006), Quantifying training intensity distribution in elite endurance athletes, Scand J Med Sci Sports 16:49-56 (75% / 8% / 17%): <a href="https://pubmed.ncbi.nlm.nih.gov/16430681/">PubMed</a></li>
+<li>Persinger et al. (2004), Consistency of the talk test for exercise prescription, Med Sci Sports Exerc 36:1632-6: <a href="https://pubmed.ncbi.nlm.nih.gov/15354048/">PubMed</a></li>
+<li>Bull et al. (2020), World Health Organization 2020 guidelines on physical activity and sedentary behaviour, Br J Sports Med 54:1451-62: <a href="https://pubmed.ncbi.nlm.nih.gov/33239350/">PubMed</a></li>
+<li>Storoschuk et al. (2025), Much Ado About Zone 2: a narrative review of zone 2 training for mitochondrial capacity and fitness in the general population, Sports Med 55:1611-24: <a href="https://pubmed.ncbi.nlm.nih.gov/40560504/">PubMed</a></li>
+</ul>
+<p><b>Photos in the video:</b></p><ul><li>&quot;Cyclist from behind&quot; by John.Spragge, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Cyclist_from_behind.jpg</li><li>&quot;Exercise Treadmill Convey Motion&quot; by Larry D. Moore, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Exercise_Treadmill_Convey_Motion.jpg</li><li>&quot;Pirkka ski race in 1954 (JOKAUAS2 2303-6)&quot; by U. A. Saarinen, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Pirkka_ski_race_in_1954_(JOKAUAS2_2303-6).tif</li><li>&quot;Polar RS400 Heart Rate Monitor&quot;: Bill Ebbesen, aka Atomicbre at English Wikipedia, Public domain, via Wikimedia Commons</li><li>&quot;The Operation Jack Marathon? (5108837840)&quot; by jakerome from Manhattan Beach, California, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:The_Operation_Jack_Marathon%3F_(5108837840).jpg</li><li>&quot;Two hikers ascending a stone-stepped forest path&quot;: Krishna k. sahh, CC0, via Wikimedia Commons</li></ul>
+<p>Checked 22 November 2026.</p>
+<p>Easy Unfold: anything, unfolded. · <a href="https://www.youtube.com/@EasyUnfold">youtube.com/@EasyUnfold</a> · <a href="/">all guides</a> · <a href="easy-unfold-zone-2-calculator.pdf">PDF</a></p>
+</footer>
+</main>
+<script>
+var VIDEO_ID='W0c0R6g75dY';
+if(VIDEO_ID){var v=document.getElementById('vid');v.hidden=false;v.querySelector('iframe').src='https://www.youtube.com/embed/'+VIDEO_ID;}
+var $=function(i){return document.getElementById(i)};
+var ZONES=[['Z1','Gentle walk, you could sing',.5,.6],['Z2','Easy, steady: talk yes, sing no',.6,.7],['Z3','Moderate: short sentences',.7,.8],['Z4','Hard: a few words',.8,.9],['Z5','All-out sprint',.9,1]];
+var S='eu-zone2-calc';try{var c=JSON.parse(localStorage.getItem(S)||'{}');if(c.age)$('age').value=c.age;if(c.rest)$('rest').value=c.rest;if(c.max)$('max').value=c.max;}catch(e){}
+function calc(){
+ var age=parseFloat($('age').value),rest=parseFloat($('rest').value),known=parseFloat($('max').value);
+ try{localStorage.setItem(S,JSON.stringify({age:$('age').value,rest:$('rest').value,max:$('max').value}))}catch(e){}
+ var mx=known>0?known:(age>0?208-0.7*age:NaN);
+ if(!(mx>0)){$('r1').textContent='–';return}
+ $('r1').textContent=Math.round(mx*.6)+'–'+Math.round(mx*.7);
+ $('r1s').textContent='bpm · max '+(known>0?'= '+Math.round(mx)+' (your test)':'≈ '+Math.round(mx)+' (estimate, ± 10 or more)');
+ if(rest>0&&rest<mx){var r=mx-rest;$('r2').textContent=Math.round(rest+r*.6)+'–'+Math.round(rest+r*.7);$('r2s').textContent='bpm · resting '+Math.round(rest)+' + 60–70% of the reserve';}
+ else{$('r2').textContent='–';$('r2s').textContent='add a resting heart rate';}
+ $('zt').innerHTML=ZONES.map(function(z,i){return '<tr><td'+(i==1?' class="z2"':'')+'><b>'+z[0]+'</b></td><td'+(i==1?' class="z2"':'')+'>'+z[1]+'</td><td'+(i==1?' class="z2"':'')+'>'+Math.round(z[2]*100)+'–'+Math.round(z[3]*100)+'%</td><td'+(i==1?' class="z2"':'')+'>'+Math.round(mx*z[2])+'–'+Math.round(mx*z[3])+'</td></tr>'}).join('');
+}
+['age','rest','max'].forEach(function(i){$(i).addEventListener('input',calc)});calc();
+var DAYS=['MON','TUE','WED','THU','FRI','SAT','SUN'],W='eu-zone2-week',wk={};try{wk=JSON.parse(localStorage.getItem(W)||'{}')}catch(e){}
+$('wk').innerHTML=DAYS.map(function(d,i){return '<div><b>'+d+'</b><input type="number" min="0" max="300" step="5" placeholder="min" data-i="'+i+'"><select data-t="'+i+'"><option value="e">easy</option><option value="h">hard</option></select></div>'}).join('');
+document.querySelectorAll('#wk input').forEach(function(x){var i=x.dataset.i;if(wk['m'+i])x.value=wk['m'+i];x.addEventListener('input',wsum)});
+document.querySelectorAll('#wk select').forEach(function(x){var i=x.dataset.t;if(wk['t'+i])x.value=wk['t'+i];x.addEventListener('change',wsum)});
+function wsum(){var tot=0,easy=0,hard=0;document.querySelectorAll('#wk input').forEach(function(x){var i=x.dataset.i,m=parseFloat(x.value)||0,t=document.querySelector('#wk select[data-t="'+i+'"]').value;wk['m'+i]=x.value;wk['t'+i]=t;tot+=m;if(t=='h')hard+=m;else easy+=m;});
+ try{localStorage.setItem(W,JSON.stringify(wk))}catch(e){}
+ $('bar').style.width=Math.min(100,tot/1.5)+'%';
+ var pe=tot?Math.round(easy/tot*100):0;
+ $('wsum').innerHTML='<b>'+tot+' / 150</b> minutes this week'+(tot?' · '+pe+'% easy':'')+(tot>=150?' · <span style="color:var(--volt)">guideline reached</span>':'')+(tot&&pe<70?' · <span style="color:var(--red)">mostly hard: add easier days</span>':'')+'.';}
+wsum();
+$('wclear').onclick=function(){wk={};document.querySelectorAll('#wk input').forEach(function(x){x.value=''});document.querySelectorAll('#wk select').forEach(function(x){x.value='e'});wsum()};
+var PLAN=['Week 1: 3 × 20 min zone 2','Week 2: 3 × 25 min','Week 3: 4 × 25 min','Week 4: 3 × 25 min (easy week)','Week 5: 4 × 30 min','Week 6: 4 × 30 min + 1 longer (45 min)','Week 7: 5 × 30 min (150 min)','Week 8: 4 × 30 min + 1 harder session'];
+var P='eu-zone2-plan',pl=[];try{pl=JSON.parse(localStorage.getItem(P)||'[]')}catch(e){}
+$('eight').innerHTML=PLAN.map(function(p,i){return '<label><input type="checkbox" data-p="'+i+'"'+(pl[i]?' checked':'')+'>'+p+'</label>'}).join('');
+document.querySelectorAll('#eight input').forEach(function(x){x.addEventListener('change',function(){pl[x.dataset.p]=x.checked;try{localStorage.setItem(P,JSON.stringify(pl))}catch(e){}})});
+</script>
+</body>
+</html>

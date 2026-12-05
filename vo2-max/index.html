@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VO2 Max Calculator + 4x4 Workout Plan · What Is a Good VO2 Max? · Easy Unfold</title>
+<meta name="description" content="Estimate your VO2 max with the 12-minute run test, see what the number means, follow an 8-week 4x4 interval plan with tick boxes, and log your watch's VO2 max to see the trend.">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0A0A0A;--paper:#F2F2EE;--volt:#D4FF00;--red:#FF5A4E;--card:#141414;--line:#2a2a2a;--mute:#b9bab0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink);color:var(--paper);font-family:Inter,system-ui,sans-serif;line-height:1.55}
+main{max-width:880px;margin:0 auto;padding:28px 16px 64px}
+a{color:var(--volt)}
+.top{display:flex;align-items:center;gap:10px;font:700 13px 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--volt);text-decoration:none}
+h1,h2{font-family:Archivo,sans-serif;font-weight:900;line-height:.98;letter-spacing:-.01em}
+h1{font-size:clamp(36px,8vw,64px);margin:22px 0 14px}
+h1 span,h2 span{color:var(--volt)}
+h2{font-size:clamp(28px,5vw,40px);margin:56px 0 14px}
+h3{font-family:Archivo,sans-serif;font-weight:900;font-size:24px;margin:0 0 8px;line-height:1.05}
+.lead{font-size:19px;color:#d9dad2;max-width:680px}
+.video{position:relative;padding-top:56.25%;margin:26px 0 8px;border-radius:14px;overflow:hidden;background:#111;border:1px solid var(--line)}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.toc a{font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;padding:8px 12px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--paper)}
+.answer{margin:30px 0 0;padding:22px 24px;border-left:4px solid var(--volt);background:var(--card);border-radius:0 14px 14px 0}
+.box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;margin-top:16px;min-width:0}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end}
+.row label{display:flex;flex-direction:column;gap:6px;font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);flex:1 1 150px;min-width:0}
+input[type=number],select{min-width:0;width:100%;font:600 18px Inter,sans-serif;padding:10px 12px;border-radius:10px;border:1px solid #444;background:#0d0d0d;color:var(--paper)}
+.out{margin-top:16px;padding:16px;border-radius:12px;background:#0d0d0d;border:1px solid #333;min-height:70px}
+.big{font:900 54px Archivo,sans-serif;color:var(--volt);line-height:1}
+.scale{position:relative;height:16px;border-radius:9px;background:#2a2f28;margin:26px 0 30px}
+.scale i{position:absolute;top:0;height:100%;border-radius:9px;background:var(--volt);opacity:.55}
+.scale b{position:absolute;top:-10px;width:4px;height:36px;background:var(--paper);border-radius:2px}
+.scale span{position:absolute;top:24px;font:700 11px 'JetBrains Mono',monospace;color:var(--mute);transform:translateX(-50%)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:16px}
+.grid .box{margin:0}
+.blocks{display:flex;align-items:flex-end;gap:4px;height:120px;margin-top:14px}
+.blocks div{border-radius:6px 6px 0 0;font:700 11px 'JetBrains Mono',monospace;color:var(--ink);display:flex;align-items:flex-start;justify-content:center;padding-top:4px;min-width:0}
+.weeks{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-top:14px}
+.weeks label{display:flex;gap:10px;align-items:center;background:#0d0d0d;border:1px solid var(--line);border-radius:10px;padding:10px 12px;cursor:pointer;font-size:15px}
+.weeks input{width:22px;height:22px;accent-color:var(--volt);flex:0 0 22px}
+.weeks input:checked+span{opacity:.5;text-decoration:line-through}
+.bar{height:8px;background:#222;border-radius:9px;margin-top:12px;overflow:hidden}.bar i{display:block;height:100%;background:var(--volt);width:0}
+button{font:700 13px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;background:transparent;color:var(--paper);border:1px solid #444;border-radius:999px;padding:10px 14px;cursor:pointer;margin:6px 6px 0 0}
+button:hover{border-color:var(--volt);color:var(--volt)}
+.warn{border:2px solid var(--red);border-radius:14px;padding:16px 18px;margin-top:16px;background:#1d0e0d}
+.warn b{color:var(--red)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+.tw{overflow-x:auto}
+td,th{text-align:left;padding:10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+svg.tr{width:100%;height:auto;margin-top:12px;border-radius:12px;background:#0d0d0d;border:1px solid #333}
+footer{margin-top:60px;color:var(--mute);font-size:14px}
+footer li{margin-bottom:6px;overflow-wrap:anywhere}
+@media print{
+  body{background:#fff;color:#000} .video,.toc,button,.noprint{display:none!important}
+  .box,.answer,.weeks label{background:#fff;border-color:#999;color:#000} .lead{color:#333}
+  h1 span,h2 span,a,.big{color:#000} .warn{background:#fff} .out{background:#fff;color:#000;border-color:#999}
+  input[type=number],select{background:#fff;color:#000} h2{margin-top:28px} .box{page-break-inside:avoid} footer,footer a{color:#222!important}
+  .blocks div{border:1px solid #000}
+}
+</style>
+</head>
+<body>
+<main>
+<a class="top" href="https://www.youtube.com/@EasyUnfold"><svg width="26" height="26" viewBox="0 0 26 26"><rect x="2" y="2" width="8" height="22" fill="#F2F2EE"/><rect x="2" y="16" width="22" height="8" fill="#F2F2EE"/><path d="M14 13 L24 3 L24 11 Z" fill="#D4FF00"/></svg>Easy Unfold</a>
+<h1>VO2 Max <span>Calculator</span> + 4×4 Plan</h1>
+<p class="lead">Estimate your VO2 max with a 12-minute run, see what the number means, tick off an 8-week 4×4 interval plan and log your watch's number to see the real trend.</p>
+<div class="video" id="vid" hidden><iframe title="What Is VO2 Max? And How to Actually Raise It" allowfullscreen loading="lazy"></iframe></div>
+<nav class="toc noprint"><a href="#calc">Calculator</a><a href="#good">Good number?</a><a href="#plan">4×4 plan</a><a href="#week">Weekly template</a><a href="#log">Watch log</a><a href="#myths">Myths</a><a href="#sources">Sources</a></nav>
+
+<div class="answer"><b>VO2 max in one sentence:</b> the most oxygen your body can use per minute at full effort, in milliliters per kilo of body weight per minute (ml/kg/min). Oxygen goes lungs → heart → muscles; in most healthy people the heart (how much blood it pushes per beat) sets the ceiling.</div>
+
+<h2 id="calc">12-minute <span>test calculator</span></h2>
+<p>The Cooper test: after a good warm-up, run (or run-walk) as far as you can in exactly 12 minutes on a flat course or track, and measure the distance. Estimated VO2 max = (meters − 504.9) ÷ 44.73. It's an estimate, like your watch: a lab test with a mask is the only direct measurement.</p>
+<div class="box">
+  <div class="row">
+    <label>Distance in 12 min<input type="number" id="dist" value="2400" min="500" max="5000" step="10"></label>
+    <label>Unit<select id="unit"><option value="m">meters</option><option value="km">kilometers</option><option value="mi">miles</option></select></label>
+  </div>
+  <div class="out" id="out"></div>
+</div>
+<div class="warn"><b>Before a max test or hard intervals:</b> if you're new to exercise, have a heart condition, chest pain, dizziness or high blood pressure, talk to a doctor first. Stop if you feel unwell.</div>
+
+<h2 id="good">What is a <span>good VO2 max?</span></h2>
+<div class="tw"><table>
+<tr><th>Who</th><th>Typical VO2 max (ml/kg/min)</th></tr>
+<tr><td>Many untrained adults</td><td>30s (lower with age; women usually a few points lower than men)</td></tr>
+<tr><td>Fit recreational runners</td><td>50s</td></tr>
+<tr><td>Elite endurance athletes</td><td>70 to 90</td></tr>
+<tr><td>Highest widely reported</td><td>≈ 97.5 (Norwegian cyclist, age 18, 2012)</td></tr>
+</table></div>
+<p>Because the number depends on age and sex, compare yourself with your own group: most watch apps show an age- and sex-specific rating next to the number. After about 30, VO2 max falls a few percent per decade, and faster after 70. Training doesn't stop that slide, but it lifts the whole line.</p>
+
+<h2 id="plan">8-week <span>4×4 plan</span></h2>
+<p>Two sessions a week, on non-consecutive days. Running, cycling, rowing or uphill walking all work.</p>
+<div class="box">
+  <h3>One 4×4 session (≈ 40 min)</h3>
+  <div class="blocks" aria-hidden="true">
+    <div style="flex:10;height:35%;background:#4b5a3f;color:#F2F2EE">10</div>
+    <div style="flex:4;height:95%;background:#D4FF00">4</div><div style="flex:3;height:40%;background:#33402c;color:#F2F2EE">3</div>
+    <div style="flex:4;height:95%;background:#D4FF00">4</div><div style="flex:3;height:40%;background:#33402c;color:#F2F2EE">3</div>
+    <div style="flex:4;height:95%;background:#D4FF00">4</div><div style="flex:3;height:40%;background:#33402c;color:#F2F2EE">3</div>
+    <div style="flex:4;height:95%;background:#D4FF00">4</div><div style="flex:5;height:30%;background:#4b5a3f;color:#F2F2EE">5</div>
+  </div>
+  <p><b>Warm up 10 min</b> easy → <b>4 min hard</b> (breathing heavy, you can only say a few words; roughly 85-95% of max heart rate) → <b>3 min easy</b>, keep moving → repeat until you've done <b>four</b> hard parts → cool down 5 min.</p>
+  <div class="weeks" id="weeks"></div>
+  <div class="bar"><i id="pbar"></i></div>
+  <p id="ptxt" style="color:var(--mute);margin:8px 0 0"></p>
+  <button class="noprint" id="reset">Reset plan</button>
+</div>
+<p>In one 8-week trial (Helgerud 2007), this workout raised VO2 max by about 7%, while steady training with the same total work did not. Gains differ a lot between people: in a 20-week study (HERITAGE) some barely changed and some improved a lot.</p>
+
+<h2 id="week">Weekly <span>template</span></h2>
+<div class="grid">
+  <div class="box"><h3>Mon · Easy</h3><p>30-45 min at a pace where you can still talk.</p></div>
+  <div class="box"><h3>Tue · 4×4</h3><p>The session above.</p></div>
+  <div class="box"><h3>Wed · Easy</h3><p>30-45 min easy, or rest.</p></div>
+  <div class="box"><h3>Thu · Easy</h3><p>30-60 min easy.</p></div>
+  <div class="box"><h3>Fri · 4×4</h3><p>Or skip if you're still tired.</p></div>
+  <div class="box"><h3>Sat · Long easy</h3><p>Longest session, still conversational.</p></div>
+  <div class="box"><h3>Sun · Rest</h3><p>Recovery is where you adapt.</p></div>
+</div>
+<p><b>The biggest mistake:</b> medium effort every day. Too tired to go truly hard, too fast to recover. Hard days hard, easy days easy.</p>
+
+<h2 id="log">Watch <span>VO2 max log</span></h2>
+<p>Watch estimates are often off by 5 to 15% and jump around day to day. Log one number per week (same day, similar workout) and look at the 4-week average instead of single readings. Saved only in this browser.</p>
+<div class="box">
+  <div class="row"><label>This week's watch value<input type="number" id="lv" min="10" max="99" step="1" placeholder="e.g. 42"></label><button id="ladd">Add</button><button class="noprint" id="lclr">Clear log</button></div>
+  <svg class="tr" id="lsvg" viewBox="0 0 600 200"></svg>
+  <p id="ltxt" style="color:var(--mute);margin:8px 0 0"></p>
+</div>
+
+<h2 id="myths">Myths <span>vs facts</span></h2>
+<div class="tw"><table>
+<tr><th>Myth</th><th>Fact</th></tr>
+<tr><td>VO2 max is all genetics.</td><td>Genes explain a big part of how high you start and how much you respond, but training raises it in most people.</td></tr>
+<tr><td>Your lungs are the limit.</td><td>In most healthy people the heart's output (blood per beat) is the main limit, not the lungs.</td></tr>
+<tr><td>My watch dropped 1 point, I'm losing fitness.</td><td>Single readings vary. Look at the trend over weeks.</td></tr>
+<tr><td>Harder every day = faster gains.</td><td>One or two hard sessions a week plus lots of easy training works better than medium effort daily.</td></tr>
+<tr><td>A high VO2 max guarantees a long life.</td><td>Higher fitness is strongly linked with lower risk of dying early (≈5× gap between least and most fit in a 122,007-person study), but that's an association, not a guarantee.</td></tr>
+</table></div>
+
+<footer>
+<h2 id="sources" style="font-size:28px">Sources</h2>
+<ul>
+<li>Mandsager K. et al. (2018). Association of cardiorespiratory fitness with long-term mortality among adults undergoing exercise treadmill testing. JAMA Network Open. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6324439/">PMC6324439</a></li>
+<li>Helgerud J. et al. (2007). Aerobic high-intensity intervals improve VO2max more than moderate training. Med Sci Sports Exerc 39(4). <a href="https://pubmed.ncbi.nlm.nih.gov/17414804/">PubMed 17414804</a></li>
+<li>Bouchard C. &amp; Rankinen T. (2001). Individual differences in response to regular physical activity (HERITAGE). Med Sci Sports Exerc. <a href="https://pubmed.ncbi.nlm.nih.gov/11427769/">PubMed 11427769</a></li>
+<li>Fleg J.L. et al. (2005). Accelerated longitudinal decline of aerobic capacity in healthy older adults. Circulation. <a href="https://pubmed.ncbi.nlm.nih.gov/16043637/">PubMed 16043637</a></li>
+<li>Apple Watch Series 7 VO2max validation (JMIR Biomed Eng, 2024). <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11325102/">PMC11325102</a></li>
+<li>Cooper K.H. (1968). A means of assessing maximal oxygen intake. JAMA 203(3).</li>
+<li>Cleveland Clinic: What is VO2 max? <a href="https://health.clevelandclinic.org/what-is-vo2-max-and-how-to-calculate-it">health.clevelandclinic.org</a></li>
+</ul>
+<p>Video photos: CC0/public domain and CC BY/BY-SA images via Wikimedia Commons (full credits in the video description). General information, not medical advice. Checked 22 November 2026.</p>
+<p>Easy Unfold: anything, unfolded. · <a href="https://www.youtube.com/@EasyUnfold">youtube.com/@EasyUnfold</a> · <a href="/">all guides</a> · <a href="easy-unfold-vo2-max-guide.pdf">PDF</a></p>
+</footer>
+</main>
+<script>
+var VIDEO_ID='CVD-kAqJe-0';
+if(VIDEO_ID){var v=document.getElementById('vid');v.hidden=false;v.querySelector('iframe').src='https://www.youtube.com/embed/'+VIDEO_ID;}
+function calc(){var d=parseFloat(document.getElementById('dist').value)||0,u=document.getElementById('unit').value;var m=u==='km'?d*1000:u==='mi'?d*1609.34:d;var vo=(m-504.9)/44.73;var o=document.getElementById('out');
+ if(!(m>700&&m<6000)){o.innerHTML='Enter the distance you covered in 12 minutes.';return;}
+ var band=vo<30?'below the range of many untrained adults':vo<40?'in the 30s, like many untrained adults':vo<50?'in the 40s, above many untrained adults':vo<60?'in the 50s, like fit recreational runners':vo<70?'in the 60s, very fit':'70+, elite endurance territory';
+ var pos=Math.max(0,Math.min(100,(vo-20)/80*100));
+ o.innerHTML='<div class="big">≈ '+vo.toFixed(1)+'</div><div>ml/kg/min · '+band+'</div><div class="scale"><i style="left:12.5%;width:12.5%"></i><i style="left:37.5%;width:12.5%"></i><i style="left:62.5%;width:25%"></i><b style="left:calc('+pos+'% - 2px)"></b>'+[20,40,60,80,100].map(function(x){return '<span style="left:'+((x-20)/80*100)+'%">'+x+'</span>'}).join('')+'</div><div style="color:var(--mute);font-size:14px">Bands: many untrained adults 30s · fit runners 50s · elite 70-90. Compare with your own age and sex.</div>';}
+['dist','unit'].forEach(function(i){document.getElementById(i).addEventListener('input',calc)});calc();
+var K='eu-vo2-plan',st=JSON.parse(localStorage.getItem(K)||'{}'),W=document.getElementById('weeks');
+for(var w=1;w<=8;w++)for(var s=1;s<=2;s++){var id='w'+w+'s'+s;W.insertAdjacentHTML('beforeend','<label><input type="checkbox" data-id="'+id+'"'+(st[id]?' checked':'')+'><span>Week '+w+' · 4×4 #'+s+'</span></label>');}
+function prog(){var n=Object.keys(st).filter(function(k){return st[k]}).length;document.getElementById('pbar').style.width=(n/16*100)+'%';document.getElementById('ptxt').textContent=n+' of 16 sessions done'+(n===16?' · retest with the 12-minute run!':'');}
+W.addEventListener('change',function(e){var c=e.target;if(c.dataset.id){st[c.dataset.id]=c.checked;localStorage.setItem(K,JSON.stringify(st));prog();}});
+document.getElementById('reset').onclick=function(){st={};localStorage.removeItem(K);W.querySelectorAll('input').forEach(function(c){c.checked=false});prog();};prog();
+var LK='eu-vo2-log',lg=JSON.parse(localStorage.getItem(LK)||'[]');
+function draw(){var s=document.getElementById('lsvg'),t=document.getElementById('ltxt');if(!lg.length){s.innerHTML='<text x="300" y="105" fill="#888" text-anchor="middle" font-family="monospace" font-size="14">NO VALUES YET</text>';t.textContent='';return;}
+ var mn=Math.min.apply(null,lg)-3,mx=Math.max.apply(null,lg)+3,X=function(i){return lg.length<2?300:30+i*(540/(lg.length-1))},Y=function(v){return 180-(v-mn)/(mx-mn)*160};
+ var pts=lg.map(function(v,i){return X(i)+','+Y(v)}).join(' '),avg=lg.map(function(v,i){var a=lg.slice(Math.max(0,i-3),i+1);return X(i)+','+Y(a.reduce(function(p,c){return p+c},0)/a.length)}).join(' ');
+ s.innerHTML='<polyline points="'+pts+'" fill="none" stroke="#777" stroke-width="2"/>'+lg.map(function(v,i){return '<circle cx="'+X(i)+'" cy="'+Y(v)+'" r="4" fill="#F2F2EE"/>'}).join('')+'<polyline points="'+avg+'" fill="none" stroke="#D4FF00" stroke-width="4"/>';
+ var a4=lg.slice(-4),av=a4.reduce(function(p,c){return p+c},0)/a4.length;t.textContent=lg.length+' weeks logged · 4-week average '+av.toFixed(1)+' (green line)';}
+document.getElementById('ladd').onclick=function(){var v=parseFloat(document.getElementById('lv').value);if(v>=10&&v<=99){lg.push(v);localStorage.setItem(LK,JSON.stringify(lg));document.getElementById('lv').value='';draw();}};
+document.getElementById('lclr').onclick=function(){lg=[];localStorage.removeItem(LK);draw();};draw();
+</script>
+</body>
+</html>

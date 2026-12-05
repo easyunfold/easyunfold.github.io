@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Am I Left-Handed? Handedness Test + Why Some People Are Left-Handed · Easy Unfold</title>
+<meta name="description" content="Free handedness test (4 questions, score from -100 to +100), the chance a child is left-handed for every pair of parents, and the science of why about 1 in 10 people are left-handed: genes, the womb, chance and history.">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0A0A0A;--paper:#F2F2EE;--volt:#D4FF00;--red:#FF5A4E;--card:#141414;--line:#2a2a2a;--mute:#b9bab0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink);color:var(--paper);font-family:Inter,system-ui,sans-serif;line-height:1.55}
+main{max-width:880px;margin:0 auto;padding:28px 16px 64px}
+a{color:var(--volt)}
+.top{display:flex;align-items:center;gap:10px;font:700 13px 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--volt);text-decoration:none}
+h1,h2{font-family:Archivo,sans-serif;font-weight:900;line-height:.98;letter-spacing:-.01em}
+h1{font-size:clamp(36px,8vw,64px);margin:22px 0 14px}
+h1 span,h2 span{color:var(--volt)}
+h2{font-size:clamp(28px,5vw,40px);margin:56px 0 14px}
+h3{font-family:Archivo,sans-serif;font-weight:900;font-size:24px;margin:0 0 8px;line-height:1.05}
+.lead{font-size:19px;color:#d9dad2;max-width:680px}
+.video{position:relative;padding-top:56.25%;margin:26px 0 8px;border-radius:14px;overflow:hidden;background:#111;border:1px solid var(--line)}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.toc a{font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;padding:8px 12px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--paper)}
+.answer{margin:30px 0 0;padding:22px 24px;border-left:4px solid var(--volt);background:var(--card);border-radius:0 14px 14px 0}
+.box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;margin-top:16px;min-width:0}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end}
+.row label{display:flex;flex-direction:column;gap:6px;font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);flex:1 1 150px;min-width:0}
+input[type=number],select{min-width:0;width:100%;font:600 18px Inter,sans-serif;padding:10px 12px;border-radius:10px;border:1px solid #444;background:#0d0d0d;color:var(--paper)}
+.out{margin-top:16px;padding:16px;border-radius:12px;background:#0d0d0d;border:1px solid #333;min-height:70px}
+.big{font:900 54px Archivo,sans-serif;color:var(--volt);line-height:1}
+.scale{position:relative;height:16px;border-radius:9px;background:#2a2f28;margin:26px 0 30px}
+.scale i{position:absolute;top:0;height:100%;border-radius:9px;background:var(--volt);opacity:.55}
+.scale b{position:absolute;top:-10px;width:4px;height:36px;background:var(--paper);border-radius:2px}
+.scale span{position:absolute;top:24px;font:700 11px 'JetBrains Mono',monospace;color:var(--mute);transform:translateX(-50%)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:16px}
+.grid .box{margin:0}
+.blocks{display:flex;align-items:flex-end;gap:4px;height:120px;margin-top:14px}
+.blocks div{border-radius:6px 6px 0 0;font:700 11px 'JetBrains Mono',monospace;color:var(--ink);display:flex;align-items:flex-start;justify-content:center;padding-top:4px;min-width:0}
+.weeks{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-top:14px}
+.weeks label{display:flex;gap:10px;align-items:center;background:#0d0d0d;border:1px solid var(--line);border-radius:10px;padding:10px 12px;cursor:pointer;font-size:15px}
+.weeks input{width:22px;height:22px;accent-color:var(--volt);flex:0 0 22px}
+.weeks input:checked+span{opacity:.5;text-decoration:line-through}
+.bar{height:8px;background:#222;border-radius:9px;margin-top:12px;overflow:hidden}.bar i{display:block;height:100%;background:var(--volt);width:0}
+button{font:700 13px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;background:transparent;color:var(--paper);border:1px solid #444;border-radius:999px;padding:10px 14px;cursor:pointer;margin:6px 6px 0 0}
+button:hover{border-color:var(--volt);color:var(--volt)}
+.warn{border:2px solid var(--red);border-radius:14px;padding:16px 18px;margin-top:16px;background:#1d0e0d}
+.warn b{color:var(--red)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+.tw{overflow-x:auto}
+td,th{text-align:left;padding:10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+svg.tr{width:100%;height:auto;margin-top:12px;border-radius:12px;background:#0d0d0d;border:1px solid #333}
+footer{margin-top:60px;color:var(--mute);font-size:14px}
+footer li{margin-bottom:6px;overflow-wrap:anywhere}
+@media print{
+  body{background:#fff;color:#000} .video,.toc,button,.noprint{display:none!important}
+  .box,.answer,.weeks label{background:#fff;border-color:#999;color:#000} .lead{color:#333}
+  h1 span,h2 span,a,.big{color:#000} .warn{background:#fff} .out{background:#fff;color:#000;border-color:#999}
+  input[type=number],select{background:#fff;color:#000} h2{margin-top:28px} .box{page-break-inside:avoid} footer,footer a{color:#222!important}
+  .blocks div{border:1px solid #000}
+}
+
+.t{border:1px solid #3c4a36;border-radius:12px;padding:12px 14px;margin:10px 0}.t b{display:block;margin-bottom:8px}
+.o{display:flex;flex-wrap:wrap;gap:8px}.o label{border:1px solid #3c4a36;border-radius:999px;padding:6px 12px;font-size:14px;white-space:nowrap}
+.big{font:900 56px Archivo,sans-serif;color:var(--volt);line-height:1}
+.scale{position:relative;height:22px;border-radius:11px;background:linear-gradient(90deg,#D4FF00,#555 50%,#F2F2EE);margin:26px 0 10px}
+.scale i{position:absolute;top:-8px;width:34px;height:34px;margin-left:-17px;border-radius:50%;background:#0A0A0A;border:5px solid #D4FF00}
+.mf{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:16px}.mf .box{margin:0;min-width:0}.mf .m{color:var(--red);font-weight:700}
+.row select{min-width:0;width:100%}
+@media print{.noprint,.video{display:none!important}.box,.t{break-inside:avoid}.big{color:#222!important}}
+</style></head><body><main>
+<a class="top" href="https://www.youtube.com/@EasyUnfold"><svg width="26" height="26" viewBox="0 0 26 26"><rect x="2" y="2" width="8" height="22" fill="#F2F2EE"/><rect x="2" y="16" width="22" height="8" fill="#F2F2EE"/><path d="M14 13 L24 3 L24 11 Z" fill="#D4FF00"/></svg>Easy Unfold</a>
+<h1>Am I Left-Handed? <span>Handedness Test</span></h1>
+<p class="lead">Four questions, one score from -100 (strong lefty) to +100 (strong righty). Plus the odds for your kids, and the science of why only about 1 in 10 people are left-handed.</p>
+<div class="video" id="vid" hidden><iframe title="Why Are Some People Left-Handed? (And Why Only 1 in 10)" allowfullscreen loading="lazy"></iframe></div>
+<nav class="toc noprint"><a href="#test">Test</a><a href="#odds">Your kids</a><a href="#why">Where it comes from</a><a href="#myths">Myths</a><a href="#sources">Sources</a></nav>
+<div class="answer"><b>In short:</b> about 10% of people are left-handed. Genes explain only about a quarter; handedness already shows in the womb, chance does part of the rest, and a century of switching lefties at school hid many of them.</div>
+<h2 id="test">Handedness <span>test</span></h2>
+<p>Which hand do you use for each task? This is the short form of the Edinburgh Handedness Inventory that scientists use (Veale, 2014).</p>
+<div class="box"><div class="t"><b>Writing</b><div class="o"><label><input type="radio" name="q0" value="-100"> Always left</label><label><input type="radio" name="q0" value="-50"> Usually left</label><label><input type="radio" name="q0" value="0"> Both equally</label><label><input type="radio" name="q0" value="50"> Usually right</label><label><input type="radio" name="q0" value="100" checked> Always right</label></div></div><div class="t"><b>Throwing</b><div class="o"><label><input type="radio" name="q1" value="-100"> Always left</label><label><input type="radio" name="q1" value="-50"> Usually left</label><label><input type="radio" name="q1" value="0"> Both equally</label><label><input type="radio" name="q1" value="50"> Usually right</label><label><input type="radio" name="q1" value="100" checked> Always right</label></div></div><div class="t"><b>Toothbrush</b><div class="o"><label><input type="radio" name="q2" value="-100"> Always left</label><label><input type="radio" name="q2" value="-50"> Usually left</label><label><input type="radio" name="q2" value="0"> Both equally</label><label><input type="radio" name="q2" value="50"> Usually right</label><label><input type="radio" name="q2" value="100" checked> Always right</label></div></div><div class="t"><b>Spoon</b><div class="o"><label><input type="radio" name="q3" value="-100"> Always left</label><label><input type="radio" name="q3" value="-50"> Usually left</label><label><input type="radio" name="q3" value="0"> Both equally</label><label><input type="radio" name="q3" value="50"> Usually right</label><label><input type="radio" name="q3" value="100" checked> Always right</label></div></div>
+<div class="scale"><i id="mk"></i></div><div style="display:flex;justify-content:space-between;font:700 12px 'JetBrains Mono',monospace;color:#8E9B88"><span>STRONG LEFTY</span><span>IN BETWEEN</span><span>STRONG RIGHTY</span></div>
+<p style="margin-top:14px"><span class="big" id="sc">+100</span></p><div class="out" id="sv"></div></div>
+<h2 id="odds">The odds for <span>your kids</span></h2>
+<p>From family studies summarised by Chris McManus. Averages: every family is different.</p>
+<div class="box"><div class="row"><label>Parent 1<select id="p1"><option value="R">Right-handed</option><option value="L">Left-handed</option></select></label><label>Parent 2<select id="p2"><option value="R">Right-handed</option><option value="L">Left-handed</option></select></label></div>
+<p style="margin-top:14px"><span class="big" id="od">≈ 9.5%</span></p><div class="out" id="ov"></div></div>
+<h2 id="why">Where it <span>comes from</span></h2>
+<div class="mf">
+<div class="box"><b>Genes: about a quarter</b><br>25,732 twin families: additive genetic effects explain about 24% of the differences. Dozens of DNA spots, each with a tiny effect.</div>
+<div class="box"><b>The womb</b><br>All 60 babies seen sucking their right thumb grew up right-handed; 10 of the 15 left-thumb suckers became lefties (Hepper, 2005).</div>
+<div class="box"><b>The spinal cord</b><br>Fetal spinal cord genes already work differently left and right, before the brain's movement area is linked up (Ocklenburg, 2017).</div>
+<div class="box"><b>Chance</b><br>Tiny random differences while the body wires itself tip the balance. That's why identical twins can differ.</div>
+<div class="box"><b>Crossed wiring</b><br>The left half of the brain moves the right hand. Language: left half in about 96% of strong righties, right half in about 27% of strong lefties (Knecht, 2000).</div>
+<div class="box"><b>History</b><br>Switching lefties at school hid many of them: people born around 1900 report a few percent, people born after 1950 about 10%.</div>
+</div>
+<h2 id="myths">Myths <span>vs facts</span></h2>
+<div class="mf">
+<div class="box"><div class="m">Lefties die younger.</div>The famous "9 years" came from older people who had been switched to the right. A 6-year study of 3,774 older adults found no difference (Salive, 1993).</div>
+<div class="box"><div class="m">Lefties are right-brained.</div>Both halves work together in everyone. The left brain / right brain personality idea is a myth.</div>
+<div class="box"><div class="m">Lefties are more creative.</div>No solid evidence.</div>
+<div class="box"><div class="m">Two lefty parents = lefty kids.</div>Only about 1 in 4 of their children is left-handed.</div>
+</div>
+<footer><h2 id="sources">Sources</h2><ul>
+<li>Papadatou-Pastou et al. (2020), Human handedness: a meta-analysis (10.6%; 9.3-18.1%): <a href="https://doi.org/10.1037/bul0000229">doi.org/10.1037/bul0000229</a></li>
+<li>Papadatou-Pastou et al. (2008), Sex differences in left-handedness (odds ratio 1.23): <a href="https://doi.org/10.1037/a0012814">doi.org/10.1037/a0012814</a></li>
+<li>Medland et al. (2009), 25,732 Australian and Dutch twin families (23.6% additive genetic): <a href="https://doi.org/10.1016/j.neuropsychologia.2008.09.005">doi</a></li>
+<li>Knecht et al. (2000), Handedness and hemispheric language dominance (4% / 15% / 27%): <a href="https://pubmed.ncbi.nlm.nih.gov/11099452/">pubmed</a></li>
+<li>Hepper, Wells & Lynch (2005), Prenatal thumb sucking is related to postnatal handedness: <a href="https://doi.org/10.1016/j.neuropsychologia.2004.08.009">doi</a></li>
+<li>Ocklenburg et al. (2017), Epigenetic regulation of lateralized fetal spinal gene expression: <a href="https://doi.org/10.7554/eLife.22784">eLife</a></li>
+<li>Salive, Guralnik & Glynn (1993), Left-handedness and mortality, Am J Public Health.</li>
+<li>McManus, Right Hand, Left Hand (2002); Veale (2014), Edinburgh Handedness Inventory short form, Laterality.</li>
+</ul><p><b>Photos in the video:</b></p><ul><li>"Albert Anker Schreibunterricht 1865": Albert Anker, Public domain, via Wikimedia Commons</li><li>"Left hand holding pen" by Magioladitis, CC BY-SA 4.0 (<a href=\"\1\">\1</a>), via Wikimedia Commons: <a href=\"\1\">\1</a></li><li>"Linkshänderscheere 7025" by Bin im Garten, CC BY-SA 3.0 (<a href=\"\1\">\1</a>), via Wikimedia Commons: <a href=\"\1\">\1</a></li><li>"MandibuleNeanderthal": Roquex, CC0, via Wikimedia Commons</li><li>"Young tennis player - DPLA - 94b67fb8726019dfb9e3bced2eb256b8": David E. Lucas, Public domain, via Wikimedia Commons</li></ul>
+<p>3D brain, hands, DNA and illustrations: original animation. Checked 24 November 2026.</p>
+<p>Easy Unfold: anything, unfolded. · <a href="https://www.youtube.com/@EasyUnfold">youtube.com/@EasyUnfold</a> · <a href="/">all guides</a> · <a href="easy-unfold-left-handed-test.pdf">PDF</a></p></footer>
+</main><script>
+var VIDEO_ID='';
+if(VIDEO_ID){var v=document.getElementById('vid');v.hidden=false;v.querySelector('iframe').src='https://www.youtube.com/embed/'+VIDEO_ID;}
+var $=function(i){return document.getElementById(i)};
+function sc(){var s=0;for(var i=0;i<4;i++){var c=document.querySelector('input[name=q'+i+']:checked');s+=+c.value}s=Math.round(s/4);
+ $('sc').textContent=(s>0?'+':'')+s;$('mk').style.left=((s+100)/2)+'%';
+ $('sv').textContent=s<=-61?'Strong lefty: like about 1 in 10 people.':s<=60?'In between (mixed-handed): somewhere on the middle of the scale.':'Strong righty: like most people.';}
+document.querySelectorAll('.t input').forEach(function(r){r.onchange=sc});sc();
+var OD={RR:[9.5,'about 1 child in 10'],RL:[19.5,'about 1 child in 5'],LL:[26.1,'about 1 child in 4']};
+function od(){var k=[$('p1').value,$('p2').value].sort().reverse().join('');k=k==='LR'?'RL':k;var o=OD[k];$('od').textContent='≈ '+o[0]+'%';$('ov').textContent='Chance a child is left-handed: '+o[1]+'. More likely with lefty parents, never certain.';}
+$('p1').onchange=od;$('p2').onchange=od;od();
+</script></body></html>

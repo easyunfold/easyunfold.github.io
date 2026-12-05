@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Resting Heart Rate Calculator + Tracker: What Is a Good Resting Heart Rate? · Easy Unfold</title>
+<meta name="description" content="What is a good resting heart rate? Count your pulse with a 15-second timer, see where you stand (normal 60-100 bpm, trained athletes 40-60), track your morning resting heart rate with a 7-day average, and a plan to lower it. Free, in your browser.">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0A0A0A;--paper:#F2F2EE;--volt:#D4FF00;--red:#FF5A4E;--card:#141414;--line:#2a2a2a;--mute:#b9bab0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink);color:var(--paper);font-family:Inter,system-ui,sans-serif;line-height:1.55}
+main{max-width:880px;margin:0 auto;padding:28px 16px 64px}
+a{color:var(--volt)}
+.top{display:flex;align-items:center;gap:10px;font:700 13px 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--volt);text-decoration:none}
+h1,h2{font-family:Archivo,sans-serif;font-weight:900;line-height:.98;letter-spacing:-.01em}
+h1{font-size:clamp(36px,8vw,64px);margin:22px 0 14px}
+h1 span,h2 span{color:var(--volt)}
+h2{font-size:clamp(28px,5vw,40px);margin:56px 0 14px}
+h3{font-family:Archivo,sans-serif;font-weight:900;font-size:24px;margin:0 0 8px;line-height:1.05}
+.lead{font-size:19px;color:#d9dad2;max-width:680px}
+.video{position:relative;padding-top:56.25%;margin:26px 0 8px;border-radius:14px;overflow:hidden;background:#111;border:1px solid var(--line)}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.toc a{font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;padding:8px 12px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--paper)}
+.answer{margin:30px 0 0;padding:22px 24px;border-left:4px solid var(--volt);background:var(--card);border-radius:0 14px 14px 0}
+.box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;margin-top:16px;min-width:0}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end}
+.row label{display:flex;flex-direction:column;gap:6px;font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);flex:1 1 150px;min-width:0}
+input[type=number],select{min-width:0;width:100%;font:600 18px Inter,sans-serif;padding:10px 12px;border-radius:10px;border:1px solid #444;background:#0d0d0d;color:var(--paper)}
+.out{margin-top:16px;padding:16px;border-radius:12px;background:#0d0d0d;border:1px solid #333;min-height:70px}
+.big{font:900 54px Archivo,sans-serif;color:var(--volt);line-height:1}
+.scale{position:relative;height:16px;border-radius:9px;background:#2a2f28;margin:26px 0 30px}
+.scale i{position:absolute;top:0;height:100%;border-radius:9px;background:var(--volt);opacity:.55}
+.scale b{position:absolute;top:-10px;width:4px;height:36px;background:var(--paper);border-radius:2px}
+.scale span{position:absolute;top:24px;font:700 11px 'JetBrains Mono',monospace;color:var(--mute);transform:translateX(-50%)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:16px}
+.grid .box{margin:0}
+.blocks{display:flex;align-items:flex-end;gap:4px;height:120px;margin-top:14px}
+.blocks div{border-radius:6px 6px 0 0;font:700 11px 'JetBrains Mono',monospace;color:var(--ink);display:flex;align-items:flex-start;justify-content:center;padding-top:4px;min-width:0}
+.weeks{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-top:14px}
+.weeks label{display:flex;gap:10px;align-items:center;background:#0d0d0d;border:1px solid var(--line);border-radius:10px;padding:10px 12px;cursor:pointer;font-size:15px}
+.weeks input{width:22px;height:22px;accent-color:var(--volt);flex:0 0 22px}
+.weeks input:checked+span{opacity:.5;text-decoration:line-through}
+.bar{height:8px;background:#222;border-radius:9px;margin-top:12px;overflow:hidden}.bar i{display:block;height:100%;background:var(--volt);width:0}
+button{font:700 13px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;background:transparent;color:var(--paper);border:1px solid #444;border-radius:999px;padding:10px 14px;cursor:pointer;margin:6px 6px 0 0}
+button:hover{border-color:var(--volt);color:var(--volt)}
+.warn{border:2px solid var(--red);border-radius:14px;padding:16px 18px;margin-top:16px;background:#1d0e0d}
+.warn b{color:var(--red)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+.tw{overflow-x:auto}
+td,th{text-align:left;padding:10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+svg.tr{width:100%;height:auto;margin-top:12px;border-radius:12px;background:#0d0d0d;border:1px solid #333}
+footer{margin-top:60px;color:var(--mute);font-size:14px}
+footer li{margin-bottom:6px;overflow-wrap:anywhere}
+@media print{
+  body{background:#fff;color:#000} .video,.toc,button,.noprint{display:none!important}
+  .box,.answer,.weeks label{background:#fff;border-color:#999;color:#000} .lead{color:#333}
+  h1 span,h2 span,a,.big{color:#000} .warn{background:#fff} .out{background:#fff;color:#000;border-color:#999}
+  input[type=number],select{background:#fff;color:#000} h2{margin-top:28px} .box{page-break-inside:avoid} footer,footer a{color:#222!important}
+  .blocks div{border:1px solid #000}
+}
+
+.row input,.row select{min-width:0;width:100%;box-sizing:border-box}
+.grid .box,.mf .box{min-width:0}
+.big{font:900 64px Archivo,sans-serif;color:var(--volt);line-height:1}
+.bar{position:relative;height:26px;border-radius:13px;background:#26301f;margin:46px 0 34px}
+.bar .z{position:absolute;top:0;bottom:0;border-radius:13px}
+.bar .lab{position:absolute;top:-30px;font:700 13px 'JetBrains Mono',monospace;transform:translateX(-50%);white-space:nowrap}
+.bar .tick{position:absolute;top:32px;font:700 12px 'JetBrains Mono',monospace;color:#8E9B88;transform:translateX(-50%)}
+.bar .you{position:absolute;top:-8px;width:6px;height:42px;background:var(--paper);border-radius:3px;transform:translateX(-50%);display:none}
+.tap{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.tap button{min-width:120px}
+#tapbtn{font-size:22px;padding:22px 30px}
+.log td input,.log td select{min-width:0;width:100%;box-sizing:border-box}
+.log td:nth-child(2){width:78px}.log input[type=number]{min-width:66px;font-size:16px}.log input[type=date]{max-width:150px}
+.tags label{display:inline-flex;gap:4px;align-items:center;font-size:13px;margin-right:8px;white-space:nowrap}
+.chart{width:100%;height:auto;display:block;margin-top:12px}
+.mf{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:16px}
+.mf .box{margin:0}.mf .m{color:var(--red);font-weight:700}
+.plan li{list-style:none;margin:8px 0}.plan input{margin-right:10px;transform:scale(1.3)}
+.printonly{display:none}
+@media print{#count,#count+p,#count+p+.box,#tracker+p,#tracker+p+.box{display:none!important} .bar .lab{color:#222!important} .bar{background:#ddd!important} #where+.box{break-inside:avoid!important} .printonly{display:block!important} .printonly td{height:24px} .tap,#tracker+p+.box,.noprint{display:none!important} .box{break-inside:auto!important;page-break-inside:auto!important} tr,.grid,.printonly,.mf .box{break-inside:avoid!important}}
+</style>
+</head>
+<body>
+<main>
+<a class="top" href="https://www.youtube.com/@EasyUnfold"><svg width="26" height="26" viewBox="0 0 26 26"><rect x="2" y="2" width="8" height="22" fill="#F2F2EE"/><rect x="2" y="16" width="22" height="8" fill="#F2F2EE"/><path d="M14 13 L24 3 L24 11 Z" fill="#D4FF00"/></svg>Easy Unfold</a>
+<h1>Resting Heart Rate <span>Calculator</span> + Tracker</h1>
+<p class="lead">Count your pulse with a 15-second timer, see where your number sits, and track your mornings so you see the trend instead of one noisy reading. Everything stays in your browser.</p>
+<div class="video" id="vid" hidden><iframe title="What Is a Good Resting Heart Rate? (And How to Lower It)" allowfullscreen loading="lazy"></iframe></div>
+<nav class="toc noprint"><a href="#measure">Measure</a><a href="#count">Pulse counter</a><a href="#where">Where you stand</a><a href="#ranges">Normal ranges</a><a href="#tracker">Morning tracker</a><a href="#raise">What raises it</a><a href="#lower">Lower it</a><a href="#myths">Myths</a><a href="#doctor">See a doctor</a><a href="#sources">Sources</a></nav>
+
+<div class="answer"><b>Short answer:</b> a normal resting heart rate for adults is 60 to 100 beats per minute. Well-trained athletes often sit between 40 and 60. Within the normal range, a lower and stable number tends to go with better long-term health in big studies (a link, not proof). Watch your own trend, measured the same way each morning.</div>
+
+<h2 id="measure">How to measure it <span>right</span></h2>
+<div class="grid">
+ <div class="box"><h3>1 · When</h3>In the morning, just after you wake up and before you get out of bed. Otherwise: sit still for five quiet minutes first. Not right after coffee, a walk or a stressful email.</div>
+ <div class="box"><h3>2 · Where</h3>Two fingers (index and middle) on the thumb side of your wrist, just below the thumb, or on the side of your neck. Not your thumb: it has its own pulse. Press the neck gently, one side only.</div>
+ <div class="box"><h3>3 · Count</h3>Count the beats for 15 seconds and multiply by 4, or 30 seconds × 2. A full minute is the most accurate, and best if your pulse feels irregular.</div>
+ <div class="box"><h3>4 · Repeat</h3>Do it on a few mornings and take the average. One reading means little.</div>
+</div>
+
+<h2 id="count">Pulse <span>counter</span></h2>
+<p>Press <b>Start</b>, then tap the big button on every beat you feel (or just count in your head). After the time is up you get beats per minute. Or type your count below.</p>
+<div class="box">
+ <div class="row"><label>Count for<select id="secs"><option value="15" selected>15 seconds (× 4)</option><option value="30">30 seconds (× 2)</option><option value="60">60 seconds (× 1)</option></select></label>
+ <label>Or type your beats<input id="beats" type="number" min="0" max="200" placeholder="e.g. 18"></label></div>
+ <div class="tap" style="margin-top:14px"><button id="start">Start</button><button id="tapbtn" disabled>Tap on each beat</button><span class="out" id="clock">ready</span></div>
+ <p style="margin-top:14px">Your resting heart rate: <span class="big" id="bpm">–</span> <b>bpm</b></p>
+ <div class="out" id="verdict">Count your pulse, or type your beats, to see what it means.</div>
+ <button id="usebpm" class="noprint" style="margin-top:10px">Add to today's tracker row</button>
+</div>
+
+<h2 id="where">Where you <span>stand</span></h2>
+<div class="box">
+ <div class="bar" id="bar">
+  <div class="z" style="left:10%;width:20%;background:rgba(242,242,238,.25)"></div>
+  <div class="z" style="left:30%;width:40%;background:rgba(212,255,0,.45)"></div>
+  <div class="z" style="left:70%;width:30%;background:rgba(255,90,78,.35)"></div>
+  <span class="lab" style="left:20%;color:#F2F2EE">ATHLETES 40-60</span><span class="lab" style="left:50%;color:#D4FF00">NORMAL 60-100</span><span class="lab" style="left:85%;color:#FF5A4E">ABOVE 100</span>
+  <span class="tick" style="left:0">30</span><span class="tick" style="left:10%">40</span><span class="tick" style="left:30%">60</span><span class="tick" style="left:50%">80</span><span class="tick" style="left:70%">100</span><span class="tick" style="left:100%">130</span>
+  <div class="you" id="you"></div>
+ </div>
+<p class="printonly"><b>Scale (bpm at rest):</b> 40-60 well-trained athletes · 60-100 normal for adults · above 100 too fast at rest.</p>
+ <p>Below 60 is usually fine if you're fit and feel well. Below 60 <b>without</b> training plus dizziness, fainting or shortness of breath, or a resting rate that keeps sitting above 100: see a doctor.</p>
+</div>
+
+<h2 id="ranges">Normal resting heart rate <span>by age</span></h2>
+<div class="box tw"><table><thead><tr><th>Who</th><th>Normal at rest (bpm)</th></tr></thead><tbody>
+<tr><td>Babies up to 1 year</td><td>100-160</td></tr>
+<tr><td>Children 1-10</td><td>70-120</td></tr>
+<tr><td>Children 11-17</td><td>60-100</td></tr>
+<tr><td><b>Adults</b></td><td><b>60-100</b></td></tr>
+<tr><td>Well-trained athletes</td><td>40-60</td></tr>
+</tbody></table><p style="margin-top:10px">Ranges from HealthLink BC; the adult range matches the American Heart Association and Cleveland Clinic. Medicines such as beta blockers lower your heart rate; then compare only with yourself.</p></div>
+
+<h2 id="tracker" class="noprint">Morning <span>tracker</span></h2>
+<p>One row per morning. The 7-day average is the number to watch; a single high morning (red dot) usually has a reason, so tick what happened. Saved on this device only.</p>
+<div class="box tw">
+ <svg class="chart" id="chart" viewBox="0 0 640 220" role="img" aria-label="Resting heart rate per morning with 7-day average"></svg>
+ <div class="out" id="tsum"></div>
+ <table class="log"><thead><tr><th>Date</th><th>BPM</th><th>What happened?</th></tr></thead><tbody id="log"></tbody></table>
+ <button id="add">Add a morning</button> <button id="demo">Show example data</button> <button id="tclear">Clear</button>
+</div>
+
+<h2 id="raise">What pushes it <span>up</span></h2>
+<div class="mf">
+ <div class="box"><h3>Short night</h3>Poor sleep raises your resting rate the next morning.</div>
+ <div class="box"><h3>Alcohol</h3>Raises your heart rate, and the next morning's number.</div>
+ <div class="box"><h3>Caffeine</h3>Coffee, energy drinks, pre-workout.</div>
+ <div class="box"><h3>Stress and emotions</h3>Anxiety, pain, excitement.</div>
+ <div class="box"><h3>Too little water</h3>Less blood volume: your heart beats faster to keep blood moving.</div>
+ <div class="box"><h3>Heat, fever, getting sick</h3>A higher body temperature pushes it up.</div>
+</div>
+
+<h2 id="lower">How to <span>lower it</span>: your plan</h2>
+<p>Give it weeks, not days. Tick what you did this week (saved on this device).</p>
+<div class="box"><ul class="plan" id="plan">
+ <li><label><input type="checkbox" data-k="z2">3 × easy, steady cardio where you can still talk (zone 2). <a href="/zone-2/">Find your zone 2 heart rate</a></label></li>
+ <li><label><input type="checkbox" data-k="z2b">Reached 150 minutes of moderate activity this week</label></li>
+ <li><label><input type="checkbox" data-k="sleep">Slept 7+ hours on most nights, same wake-up time</label></li>
+ <li><label><input type="checkbox" data-k="alc">No more than a few alcoholic drinks, none on most evenings</label></li>
+ <li><label><input type="checkbox" data-k="breath">5 minutes of slow breathing with a long breath out. <a href="/vagus-nerve/">Breathing timer</a></label></li>
+ <li><label><input type="checkbox" data-k="caff">No caffeine before measuring</label></li>
+</ul><div class="out" id="psum"></div><button id="preset">New week</button></div>
+<p>Why it works: endurance training (and yoga) lowered resting heart rate in a review of 191 exercise trials, and a trained heart pumps more blood with every beat, so it needs fewer beats. Slow breathing presses the vagus nerve brake and slows your heart while you do it.</p>
+
+<h2 id="myths">Myths vs <span>facts</span></h2>
+<div class="mf">
+ <div class="box"><p class="m">Myth: anything from 60 to 100 is the same.</p>All of it is normal, but in big studies every 10 extra beats at rest went with about 9% higher risk of dying early. It's a link, not proof; your trend matters more than one number.</div>
+ <div class="box"><p class="m">Myth: below 60 is always a problem.</p>Many fit people rest in the 50s or even the 40s. It matters when it comes with dizziness, fainting or shortness of breath.</div>
+ <div class="box"><p class="m">Myth: one high reading means something is wrong.</p>Sleep, coffee, stress, heat and illness move it day to day. Look at the 7-day average.</div>
+ <div class="box"><p class="m">Myth: your watch is always exact.</p>Wrist sensors can be off, especially when the band is loose. Check against a manual count now and then.</div>
+</div>
+
+<div class="warn" id="doctor"><b>See a doctor</b> if your resting heart rate keeps sitting above 100, if your pulse feels irregular or skips, or if it's low without training and you feel dizzy, faint or short of breath. <b>Call emergency services</b> if a very fast or very slow heart rate comes with chest pain, shortness of breath or fainting. This page is general information, not medical advice.</div>
+
+<div class="box printonly"><h3>Paper log: 4 weeks of morning resting heart rate</h3><table><tr><th>Date</th><th>BPM</th><th>Slept (h)</th><th>Alcohol / caffeine / stress / sick</th><th>7-day avg</th></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr></table></div>
+
+<footer id="sources">
+<h2 style="font-size:28px">Sources</h2>
+<ul>
+<li>American Heart Association, All About Heart Rate (Pulse): normal 60-100, athletes lower, factors, when to call: <a href="https://www.heart.org/en/health-topics/high-blood-pressure/the-facts-about-high-blood-pressure/all-about-heart-rate-pulse">heart.org</a></li>
+<li>Cleveland Clinic, Pulse &amp; Heart Rate (60-100, athletes sometimes in the 40s; caffeine, alcohol, stress, poor sleep): <a href="https://my.clevelandclinic.org/health/diagnostics/17402-pulse--heart-rate">clevelandclinic.org</a> · How to Take Your Pulse (30 s × 2): <a href="https://my.clevelandclinic.org/health/articles/23918-how-to-take-your-pulse">clevelandclinic.org</a></li>
+<li>HealthLink BC, Pulse Measurement (ranges by age, athletes 40-60, 15 s × 4, morning before getting out of bed, not with your thumb): <a href="https://www.healthlinkbc.ca/healthwise/pulse-measurement">healthlinkbc.ca</a></li>
+<li>Zhang, Shen &amp; Qi (2016), Resting heart rate and all-cause and cardiovascular mortality in the general population: a meta-analysis, CMAJ 188:E53-63 (46 studies, 1.25 million people; RR 1.09 per 10 bpm): <a href="https://pubmed.ncbi.nlm.nih.gov/26598376/">PubMed</a></li>
+<li>Nauman et al. (2011), Temporal changes in resting heart rate and deaths from ischemic heart disease, JAMA 306:2579-87 (HUNT; under 70 → over 85 in ~10 years: HR 1.9): <a href="https://pubmed.ncbi.nlm.nih.gov/22187277/">PubMed</a></li>
+<li>Reimers, Knapp &amp; Reimers (2018), Effects of exercise on the resting heart rate: a systematic review and meta-analysis of interventional studies, J Clin Med 7:503: <a href="https://pubmed.ncbi.nlm.nih.gov/30513777/">PubMed</a></li>
+<li>Mayo Clinic Q&amp;A, How does dehydration affect the heart: <a href="https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-qa-how-does-dehydration-affect-the-heart/">Mayo Clinic News Network</a></li>
+</ul>
+<p><b>In the video:</b></p><ul><li>3D heart model: Biology Notes Online via NIH 3D (public domain): <a href="https://3d.nih.gov/entries/22787">3d.nih.gov</a></li><li>Video footage: Mixkit (Mixkit Stock Video Free License)</li></ul>
+<p>Related guides: <a href="/zone-2/">Zone 2 calculator</a> · <a href="/vagus-nerve/">Vagus nerve + breathing timer</a> · <a href="/hrv/">HRV tracker</a> · <a href="/vo2-max/">VO2 max</a></p>
+<p>Checked 23 November 2026.</p>
+<p>Easy Unfold: anything, unfolded. · <a href="https://www.youtube.com/@EasyUnfold">youtube.com/@EasyUnfold</a> · <a href="/">all guides</a> · <a href="easy-unfold-resting-heart-rate-tracker.pdf">PDF</a></p>
+</footer>
+</main>
+<script>
+var VIDEO_ID='';
+if(VIDEO_ID){var v=document.getElementById('vid');v.hidden=false;v.querySelector('iframe').src='https://www.youtube.com/embed/'+VIDEO_ID;}
+var $=function(i){return document.getElementById(i)};
+function today(){return new Date().toISOString().slice(0,10)}
+var cur=null;
+function show(b){cur=b;$('bpm').textContent=b?b:'–';var y=$('you');if(!b){y.style.display='none';return}
+ y.style.display='block';y.style.left=Math.max(0,Math.min(100,(b-30))) + '%';
+ var t=b<40?'Below 40: fine for some very fit people, but get it checked if you are not, or if you feel dizzy or faint.':b<60?'Below 60: common if you train and feel fine. Without training plus dizziness or fainting: see a doctor.':b<=100?'Normal (60-100). Within this range, lower and steady tends to be better. Track the trend.':'Above 100 at rest. Re-check after 5 quiet minutes; if it keeps sitting above 100, see a doctor.';
+ $('verdict').textContent=t;}
+var tm=null,taps=0,t0=0;
+$('start').onclick=function(){var S=+$('secs').value;taps=0;t0=Date.now();$('tapbtn').disabled=false;$('tapbtn').textContent='Tap on each beat (0)';if(tm)clearInterval(tm);
+ tm=setInterval(function(){var left=S-(Date.now()-t0)/1000;if(left<=0){clearInterval(tm);tm=null;$('tapbtn').disabled=true;$('clock').textContent='done';if(taps)show(Math.round(taps*60/S));else $('clock').textContent='done: type how many beats you counted';return}$('clock').textContent=left.toFixed(1)+' s';},100);};
+$('tapbtn').onclick=function(){taps++;$('tapbtn').textContent='Tap on each beat ('+taps+')';};
+$('beats').oninput=function(){var n=+$('beats').value;show(n?Math.round(n*60/+$('secs').value):null);};
+$('secs').onchange=function(){$('beats').oninput();};
+var K='eu-rhr-log',rows=[];try{rows=JSON.parse(localStorage.getItem(K)||'[]')}catch(e){}
+if(!rows.length)rows=[{d:today(),b:'',t:''}];
+function save(){try{localStorage.setItem(K,JSON.stringify(rows))}catch(e){}}
+var TAGS=['short night','alcohol','caffeine','stress','sick','hot','hard training'];
+function avg7(vals,i){var a=vals.slice(Math.max(0,i-6),i+1).filter(function(x){return x>0});return a.length?a.reduce(function(s,x){return s+x},0)/a.length:null}
+function chart(){var v=rows.map(function(r){return +r.b||0}),pts=v.filter(function(x){return x>0});var s=$('chart');if(pts.length<2){s.innerHTML='<text x="320" y="110" text-anchor="middle" fill="#8E9B88" font-family="JetBrains Mono" font-size="14">Add 2+ mornings to see your chart</text>';$('tsum').textContent='';return}
+ var lo=Math.min.apply(0,pts)-5,hi=Math.max.apply(0,pts)+5,n=v.length,X=function(i){return 30+(n<2?0:i*(590/(n-1)))},Y=function(b){return 200-(b-lo)/(hi-lo)*180};
+ var h='';[lo+5,hi-5].forEach(function(g){h+='<line x1="30" x2="620" y1="'+Y(g)+'" y2="'+Y(g)+'" stroke="#3c4a36" stroke-dasharray="4 6"/><text x="24" y="'+(Y(g)+4)+'" text-anchor="end" fill="#8E9B88" font-size="11" font-family="JetBrains Mono">'+Math.round(g)+'</text>'});
+ var line=[];v.forEach(function(b,i){var a=avg7(v,i);if(a)line.push(X(i)+','+Y(a));});h+='<polyline points="'+line.join(' ')+'" fill="none" stroke="#D4FF00" stroke-width="4"/>';
+ v.forEach(function(b,i){if(!b)return;var a=avg7(v,i-1),high=a&&b>=a+5;h+='<circle cx="'+X(i)+'" cy="'+Y(b)+'" r="'+(high?7:5)+'" fill="'+(high?'#FF5A4E':'#F2F2EE')+'"/>'});s.innerHTML=h;
+ var last=avg7(v,v.length-1),first=avg7(v,Math.min(6,v.length-1));$('tsum').textContent='7-day average: '+last.toFixed(1)+' bpm'+(v.length>=14?' · change since week 1: '+(last-first>0?'+':'')+(last-first).toFixed(1)+' bpm':'')+'. Red = 5+ beats above your recent average.';}
+function draw(){$('log').innerHTML=rows.map(function(r,i){return '<tr><td><input type="date" data-i="'+i+'" data-k="d" value="'+r.d+'"></td><td><input type="number" min="30" max="200" data-i="'+i+'" data-k="b" value="'+r.b+'" placeholder="bpm"></td><td class="tags">'+TAGS.map(function(t){return '<label><input type="checkbox" data-i="'+i+'" data-t="'+t+'"'+((r.t||'').split('|').indexOf(t)>=0?' checked':'')+'>'+t+'</label>'}).join('')+'</td></tr>'}).join('');
+ document.querySelectorAll('#log input').forEach(function(x){x.addEventListener('change',function(){var r=rows[x.dataset.i];if(x.dataset.t){var a=(r.t||'').split('|').filter(Boolean);if(x.checked)a.push(x.dataset.t);else a=a.filter(function(y){return y!==x.dataset.t});r.t=a.join('|')}else r[x.dataset.k]=x.value;save();chart();})});chart();}
+$('add').onclick=function(){rows.push({d:today(),b:'',t:''});save();draw();};
+$('tclear').onclick=function(){rows=[{d:today(),b:'',t:''}];save();draw();};
+$('demo').onclick=function(){var D=[64,63,65,62,71,64,63,62,64,61,63,62,60,61,62,59,61,60,58,59,58],t0=Date.now()-20*864e5;rows=D.map(function(b,i){return {d:new Date(t0+i*864e5).toISOString().slice(0,10),b:b,t:i===4?'alcohol|short night':''}});save();draw();};
+$('usebpm').onclick=function(){if(!cur)return;var r=rows.find(function(x){return x.d===today()});if(!r){r={d:today(),b:'',t:''};rows.push(r)}r.b=cur;save();draw();location.hash='tracker';};
+var PK='eu-rhr-plan',plan={};try{plan=JSON.parse(localStorage.getItem(PK)||'{}')}catch(e){}
+function pdraw(){var bs=document.querySelectorAll('#plan input');var n=0;bs.forEach(function(b){b.checked=!!plan[b.dataset.k];if(b.checked)n++;});$('psum').textContent=n+' of '+bs.length+' this week.';}
+document.querySelectorAll('#plan input').forEach(function(b){b.addEventListener('change',function(){plan[b.dataset.k]=b.checked;try{localStorage.setItem(PK,JSON.stringify(plan))}catch(e){}pdraw();})});
+$('preset').onclick=function(){plan={};try{localStorage.setItem(PK,'{}')}catch(e){}pdraw();};
+draw();pdraw();
+</script>
+</body>
+</html>

@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How to Reset a Tripped Breaker: Checklist + Circuit Load Calculator · Easy Unfold</title>
+<meta name="description" content="How to reset a tripped breaker safely: a checklist you can tick off at the panel, a circuit load calculator (15 or 20 amps at 120 volts), why breakers trip, how to find and reset a GFCI outlet, and when to call an electrician. Free and printable.">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0A0A0A;--paper:#F2F2EE;--volt:#D4FF00;--red:#FF5A4E;--card:#141414;--line:#2a2a2a;--mute:#b9bab0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink);color:var(--paper);font-family:Inter,system-ui,sans-serif;line-height:1.55}
+main{max-width:880px;margin:0 auto;padding:28px 16px 64px}
+a{color:var(--volt)}
+.top{display:flex;align-items:center;gap:10px;font:700 13px 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--volt);text-decoration:none}
+h1,h2{font-family:Archivo,sans-serif;font-weight:900;line-height:.98;letter-spacing:-.01em}
+h1{font-size:clamp(36px,8vw,64px);margin:22px 0 14px}
+h1 span,h2 span{color:var(--volt)}
+h2{font-size:clamp(28px,5vw,40px);margin:56px 0 14px}
+h3{font-family:Archivo,sans-serif;font-weight:900;font-size:24px;margin:0 0 8px;line-height:1.05}
+.lead{font-size:19px;color:#d9dad2;max-width:680px}
+.video{position:relative;padding-top:56.25%;margin:26px 0 8px;border-radius:14px;overflow:hidden;background:#111;border:1px solid var(--line)}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.toc a{font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;padding:8px 12px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--paper)}
+.answer{margin:30px 0 0;padding:22px 24px;border-left:4px solid var(--volt);background:var(--card);border-radius:0 14px 14px 0}
+.box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;margin-top:16px;min-width:0}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end}
+.row label{display:flex;flex-direction:column;gap:6px;font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);flex:1 1 150px;min-width:0}
+input[type=number],select{min-width:0;width:100%;font:600 18px Inter,sans-serif;padding:10px 12px;border-radius:10px;border:1px solid #444;background:#0d0d0d;color:var(--paper)}
+.out{margin-top:16px;padding:16px;border-radius:12px;background:#0d0d0d;border:1px solid #333;min-height:70px}
+.big{font:900 54px Archivo,sans-serif;color:var(--volt);line-height:1}
+.scale{position:relative;height:16px;border-radius:9px;background:#2a2f28;margin:26px 0 30px}
+.scale i{position:absolute;top:0;height:100%;border-radius:9px;background:var(--volt);opacity:.55}
+.scale b{position:absolute;top:-10px;width:4px;height:36px;background:var(--paper);border-radius:2px}
+.scale span{position:absolute;top:24px;font:700 11px 'JetBrains Mono',monospace;color:var(--mute);transform:translateX(-50%)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:16px}
+.grid .box{margin:0}
+.blocks{display:flex;align-items:flex-end;gap:4px;height:120px;margin-top:14px}
+.blocks div{border-radius:6px 6px 0 0;font:700 11px 'JetBrains Mono',monospace;color:var(--ink);display:flex;align-items:flex-start;justify-content:center;padding-top:4px;min-width:0}
+.weeks{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-top:14px}
+.weeks label{display:flex;gap:10px;align-items:center;background:#0d0d0d;border:1px solid var(--line);border-radius:10px;padding:10px 12px;cursor:pointer;font-size:15px}
+.weeks input{width:22px;height:22px;accent-color:var(--volt);flex:0 0 22px}
+.weeks input:checked+span{opacity:.5;text-decoration:line-through}
+.bar{height:8px;background:#222;border-radius:9px;margin-top:12px;overflow:hidden}.bar i{display:block;height:100%;background:var(--volt);width:0}
+button{font:700 13px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;background:transparent;color:var(--paper);border:1px solid #444;border-radius:999px;padding:10px 14px;cursor:pointer;margin:6px 6px 0 0}
+button:hover{border-color:var(--volt);color:var(--volt)}
+.warn{border:2px solid var(--red);border-radius:14px;padding:16px 18px;margin-top:16px;background:#1d0e0d}
+.warn b{color:var(--red)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+.tw{overflow-x:auto}
+td,th{text-align:left;padding:10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+svg.tr{width:100%;height:auto;margin-top:12px;border-radius:12px;background:#0d0d0d;border:1px solid #333}
+footer{margin-top:60px;color:var(--mute);font-size:14px}
+footer li{margin-bottom:6px;overflow-wrap:anywhere}
+@media print{
+  body{background:#fff;color:#000} .video,.toc,button,.noprint{display:none!important}
+  .box,.answer,.weeks label{background:#fff;border-color:#999;color:#000} .lead{color:#333}
+  h1 span,h2 span,a,.big{color:#000} .warn{background:#fff} .out{background:#fff;color:#000;border-color:#999}
+  input[type=number],select{background:#fff;color:#000} h2{margin-top:28px} .box{page-break-inside:avoid} footer,footer a{color:#222!important}
+  .blocks div{border:1px solid #000}
+}
+
+.row input,.row select{min-width:0;width:100%;box-sizing:border-box}
+.grid .box,.mf .box{min-width:0}
+.big{font:900 56px Archivo,sans-serif;color:var(--volt);line-height:1}
+.steps{padding-left:0}
+.steps li{list-style:none;margin:10px 0;display:flex;gap:12px;align-items:flex-start}
+.steps input{transform:scale(1.4);margin-top:5px;flex:0 0 auto}
+.steps b{color:var(--volt)}
+.steps .done{opacity:.55;text-decoration:line-through}
+.mf{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:16px}
+.mf .box{margin:0}.mf .m{color:var(--red);font-weight:700}
+.starwrap{display:flex;gap:20px;flex-wrap:wrap;align-items:center}
+.starwrap svg{width:260px;max-width:100%;height:auto}
+.card{border:2px dashed #8E9B88;border-radius:14px;padding:18px;margin-top:16px}
+.card ol{margin:8px 0 0 18px;padding:0}.card li{margin:4px 0}
+.printonly{display:none}
+@media print{.noprint,.video{display:none!important}.printonly{display:block!important}.card{border-color:#444;break-inside:avoid}.box{break-inside:avoid}.steps input{transform:none}.big{color:#222!important}}
+
+.aps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:8px;margin-top:10px}
+.ap{display:flex;gap:10px;align-items:center;border:1px solid #3c4a36;border-radius:10px;padding:10px 12px;min-width:0}
+.ap i{margin-left:auto;font-style:normal;color:#8E9B88;font-family:'JetBrains Mono',monospace;font-size:12px;white-space:nowrap}
+.bar{height:26px;border-radius:8px;background:#141a12;border:1px solid #3c4a36;position:relative;overflow:hidden;margin-top:14px}
+.bar b{position:absolute;left:0;top:0;bottom:0;background:var(--volt)}
+.bar s{position:absolute;top:-4px;bottom:-4px;width:3px;background:#F2F2EE}
+.q{margin:10px 0}.q button{margin:4px 6px 4px 0}
+@media print{.bar b{background:#888!important}}
+</style>
+</head>
+<body>
+<main>
+<a class="top" href="https://www.youtube.com/@EasyUnfold"><svg width="26" height="26" viewBox="0 0 26 26"><rect x="2" y="2" width="8" height="22" fill="#F2F2EE"/><rect x="2" y="16" width="22" height="8" fill="#F2F2EE"/><path d="M14 13 L24 3 L24 11 Z" fill="#D4FF00"/></svg>Easy Unfold</a>
+<h1>How to Reset a Tripped Breaker: <span>Checklist</span></h1>
+<p class="lead">Tick it off at the panel, step by step. Plus a circuit load calculator for your own appliances, a "why did it trip?" helper, the GFCI hunt, and a card to print and tape inside the panel door. Your ticks stay in your browser.</p>
+<div class="video" id="vid" hidden><iframe title="How to Reset a Tripped Breaker (The Move Most People Skip)" allowfullscreen loading="lazy"></iframe></div>
+<nav class="toc noprint"><a href="#checklist">Checklist</a><a href="#load">Load calculator</a><a href="#why">Why it tripped</a><a href="#gfci">Dead outlet? GFCI</a><a href="#stop">When to stop</a><a href="#mistakes">Mistakes</a><a href="#card">Panel card</a><a href="#sources">Sources</a></nav>
+
+<div class="answer"><b>The one move:</b> a tripped breaker stops in the <b>middle</b>. Push it firmly <b>all the way to OFF</b> until it clicks, <b>then</b> to ON. Straight from the middle to ON won't stay. And unplug what was running first, or it trips again.</div>
+
+<h2 id="checklist">At the panel: <span>checklist</span></h2>
+<div class="box">
+ <ul class="steps" id="steps"><li><input type="checkbox" data-k="s0"><span><b>1. Dry hands, dry floor.</b> Standing water near the panel, a wet floor, or a burning smell from the box? Stop here and call an electrician.</span></li><li><input type="checkbox" data-k="s1"><span><b>2. Find the panel.</b> Usually a gray metal box in the garage, basement, utility room or a hallway closet. Bring a flashlight.</span></li><li><input type="checkbox" data-k="s2"><span><b>3. Open the door only.</b> Open the small door. Never remove the metal cover (dead front) behind it: that exposes live parts.</span></li><li><input type="checkbox" data-k="s3"><span><b>4. Read the circuit list.</b> Inside the door there is often a list of what each breaker controls.</span></li><li><input type="checkbox" data-k="s4"><span><b>5. Spot the tripped one.</b> It sits in the middle, between ON and OFF: the one handle that is not lined up. Some show a red or orange flag. A tripped one feels loose.</span></li><li><input type="checkbox" data-k="s5"><span><b>6. Whole house dark?</b> Check the big main breaker at the top. Neighbors dark too? It is a power cut: nothing to reset, call your utility.</span></li><li><input type="checkbox" data-k="s6"><span><b>7. Unplug the big users.</b> Lights off in that room. Switch off and unplug heaters, hair dryers, kettles, microwaves, space heaters on that circuit.</span></li><li><input type="checkbox" data-k="s7"><span><b>8. Firmly to OFF (click).</b> Stand to the side of the panel, one hand. Push the handle all the way to OFF until you feel a click. That re-arms it.</span></li><li><input type="checkbox" data-k="s8"><span><b>9. Then to ON.</b> Push it firmly back to ON until it lines up with the others. From the middle straight to ON does not latch.</span></li><li><input type="checkbox" data-k="s9"><span><b>10. Power back, slowly.</b> Lights first, then one device at a time with a few seconds in between.</span></li><li><input type="checkbox" data-k="s10"><span><b>11. Trips on one device?</b> That device may be the problem. Try it on another circuit or have it checked.</span></li><li><input type="checkbox" data-k="s11"><span><b>12. Trips with several?</b> Overload. Move the heater or kettle to an outlet on a different circuit.</span></li><li><input type="checkbox" data-k="s12"><span><b>13. Trips instantly again?</b> With everything unplugged: stop. Leave it off and call a licensed electrician.</span></li></ul>
+ <p class="noprint"><span class="out" id="prog">0 of 13 done</span> <button id="reset">Start over</button></p>
+</div>
+
+<h2 id="load">Circuit load <span>calculator</span></h2>
+<p>Amps × volts = watts. A common 15-amp circuit at 120 volts carries about <b>1,800 W</b>; a 20-amp circuit about <b>2,400 W</b>. For things that run for hours (heaters), stay under about 80%. Tick what was running on the circuit that tripped. Wattages are typical; the label on your appliance wins.</p>
+<div class="box">
+ <div class="row"><label>Breaker size<select id="amp"><option value="15" selected>15 A</option><option value="20">20 A</option></select></label>
+ <label>Voltage<select id="volt"><option value="120" selected>120 V (US, Canada)</option><option value="230">230 V (UK, Europe)</option></select></label></div>
+ <div class="aps"><label class="ap"><input type="checkbox" data-w="1500"> Space heater <i>≈ 1,500 W</i></label><label class="ap"><input type="checkbox" data-w="1800"> Hair dryer <i>≈ 1,800 W</i></label><label class="ap"><input type="checkbox" data-w="1500"> Electric kettle <i>≈ 1,500 W</i></label><label class="ap"><input type="checkbox" data-w="1100"> Microwave <i>≈ 1,100 W</i></label><label class="ap"><input type="checkbox" data-w="900"> Toaster <i>≈ 900 W</i></label><label class="ap"><input type="checkbox" data-w="1000"> Coffee maker <i>≈ 1,000 W</i></label><label class="ap"><input type="checkbox" data-w="1200"> Iron <i>≈ 1,200 W</i></label><label class="ap"><input type="checkbox" data-w="1000"> Vacuum cleaner <i>≈ 1,000 W</i></label><label class="ap"><input type="checkbox" data-w="900"> Window AC <i>≈ 900 W</i></label><label class="ap"><input type="checkbox" data-w="120"> TV <i>≈ 120 W</i></label><label class="ap"><input type="checkbox" data-w="65"> Laptop charger <i>≈ 65 W</i></label><label class="ap"><input type="checkbox" data-w="100"> LED lights (10 bulbs) <i>≈ 100 W</i></label></div>
+ <div class="bar"><b id="lb"></b><s id="lm"></s></div>
+ <p style="margin-top:14px"><span class="big" id="lw" style="font-size:40px">0 W</span></p>
+ <div class="out" id="lv">Tick the appliances that were on.</div>
+</div>
+
+<h2 id="why">Why did it <span>trip?</span></h2>
+<p>Answer one question and get the likely reason.</p>
+<div class="box"><div class="q"><b>When did it trip?</b><br>
+ <button data-a="o">After a few minutes, with a heater or several appliances on</button>
+ <button data-a="d">The moment I plugged in or switched on one device</button>
+ <button data-a="i">Instantly when I reset it, with everything unplugged</button>
+ <button data-a="w">A bathroom, kitchen or outdoor outlet is dead, breakers look fine</button></div>
+ <div class="out" id="wa">Pick the answer that fits.</div></div>
+
+<h2 id="gfci">Dead outlet, breakers fine? <span>Find the GFCI</span></h2>
+<p>A GFCI outlet has <b>TEST</b> and <b>RESET</b> buttons. It trips when about <b>5 milliamps</b> leak away (UL 943: between 4 and 6 mA), far less than a phone charger draws from the wall. One GFCI can protect other outlets further down the line, so the button can be in another room. Check these, then press RESET firmly until it clicks:</p>
+<div class="box"><ul class="steps" id="gf">
+ <li><input type="checkbox" data-k="g0"><span><b>Bathrooms</b>: every bathroom, not only the one that's dead.</span></li>
+ <li><input type="checkbox" data-k="g1"><span><b>Kitchen</b>: outlets near the sink and along the counter.</span></li>
+ <li><input type="checkbox" data-k="g2"><span><b>Garage</b>: often protects outside outlets too.</span></li>
+ <li><input type="checkbox" data-k="g3"><span><b>Outside</b>: patio, porch and deck outlets.</span></li>
+ <li><input type="checkbox" data-k="g4"><span><b>Basement / laundry</b>: unfinished areas and near the washer.</span></li>
+ <li><input type="checkbox" data-k="g5"><span><b>The panel</b>: some breakers have their own TEST button (GFCI or AFCI breaker). Reset like any breaker: off, then on.</span></li>
+</ul><p>Reset won't stay in? Unplug everything on that outlet and try once more. Still tripping: something is leaking current; have it checked.</p></div>
+
+<h2 id="stop">When to <span>stop</span></h2>
+<div class="mf">
+ <div class="box"><div class="m">Trips instantly</div>Again the moment you reset it, with everything unplugged: likely a short or a wiring fault.</div>
+ <div class="box"><div class="m">Hot to the touch</div>A breaker or the panel cover that feels warm or hot.</div>
+ <div class="box"><div class="m">Burning smell</div>Or any smoke, melted plastic or a fishy smell.</div>
+ <div class="box"><div class="m">Buzzing</div>A breaker that buzzes, crackles or sparks.</div>
+ <div class="box"><div class="m">Scorch marks</div>Brown or black marks on the breaker, cover or an outlet.</div>
+ <div class="box"><div class="m">Week after week</div>The same breaker keeps tripping without a clear overload.</div>
+</div>
+<p>In all of these cases: leave it off and call a licensed electrician. Resetting is fine once. Forcing it is not.</p>
+
+<h2 id="mistakes">Mistakes <span>vs facts</span></h2>
+<div class="mf">
+ <div class="box"><div class="m">Middle straight to ON.</div>It won't latch. Push it firmly to OFF first (click), then to ON.</div>
+ <div class="box"><div class="m">Reset with everything still on.</div>It trips again right away. Unplug the big users first.</div>
+ <div class="box"><div class="m">Hold it or tape it on.</div>Never. You'd switch off the only thing protecting that wire.</div>
+ <div class="box"><div class="m">Take the cover off to look.</div>Only open the small door. The metal cover behind it hides live parts.</div>
+ <div class="box"><div class="m">A trip means a broken breaker.</div>Usually it's the breaker doing its job: too much load, a short or a ground fault.</div>
+ <div class="box"><div class="m">Dead outlet = dead breaker.</div>Check for a GFCI outlet first, maybe in another room.</div>
+</div>
+
+<h2 id="card">Panel door <span>card</span></h2>
+<p class="noprint">Print this page; cut out the card and tape it inside your breaker panel door.</p>
+<div class="card"><b>TRIPPED BREAKER · EASY UNFOLD</b> · Off first. Then on.<ol><li><b>Dry hands, dry floor</b></li><li><b>Find the panel</b></li><li><b>Open the door only</b></li><li><b>Read the circuit list</b></li><li><b>Spot the tripped one</b></li><li><b>Whole house dark?</b></li><li><b>Unplug the big users</b></li><li><b>Firmly to OFF (click)</b></li><li><b>Then to ON</b></li><li><b>Power back, slowly</b></li><li><b>Trips on one device?</b></li><li><b>Trips with several?</b></li><li><b>Trips instantly again?</b></li></ol>
+<p>15 A × 120 V ≈ 1,800 W · 20 A ≈ 2,400 W · GFCI: TEST/RESET buttons, maybe in another room · When in doubt, call a licensed electrician.</p></div>
+
+<footer>
+<h2 id="sources">Sources</h2>
+<ul>
+<li>Electrical Safety Foundation International (ESFI), home electrical safety, circuit breakers, GFCIs and AFCIs: <a href="https://www.esfi.org/">esfi.org</a></li>
+<li>U.S. Consumer Product Safety Commission, GFCI fact sheet (how a GFCI works, where they belong, test monthly): <a href="https://www.cpsc.gov/s3fs-public/099.pdf">cpsc.gov</a></li>
+<li>UL 943, Standard for Ground-Fault Circuit-Interrupters (Class A: trips between 4 and 6 mA).</li>
+<li>NFPA 70, National Electrical Code, 210.8 (GFCI protection in bathrooms, kitchens, garages, outdoors and more) and 210.19/210.20 (continuous loads, 80% rule): <a href="https://www.nfpa.org/">nfpa.org</a></li>
+<li>Square D (Schneider Electric) and Eaton breaker guidance: a tripped breaker rests in the middle; reset by moving the handle fully to OFF, then to ON.</li>
+<li>Physics: watts = volts × amps (15 A × 120 V = 1,800 W). Appliance wattages are typical label values.</li>
+</ul>
+<p><b>Photos in the video:</b></p><ul><li>"Eaton circuit breaker panel closed" by BrokenSphere, CC BY-SA 3.0 (<a href=\"\1\">\1</a>), via Wikimedia Commons: <a href=\"\1\">\1</a></li><li>"Eaton circuit breaker panel open" by BrokenSphere, CC BY-SA 3.0 (<a href=\"\1\">\1</a>), via Wikimedia Commons: <a href=\"\1\">\1</a></li><li>"Flashlight" by KMJ at German Wikipedia, CC BY-SA 3.0 (<a href=\"\1\">\1</a>), via Wikimedia Commons: <a href=\"\1\">\1</a></li><li>"NEMA 5-20RA GFCI Tamper Resistant Receptacle" by Wtshymanski, CC BY-SA 3.0 (<a href=\"\1\">\1</a>), via Wikimedia Commons: <a href=\"\1\">\1</a></li><li>"Power outage at night in Tuntorp" by W.carter, CC BY-SA 4.0 (<a href=\"\1\">\1</a>), via Wikimedia Commons: <a href=\"\1\">\1</a></li><li>"Space heater": Hardyplants, CC0, via Wikimedia Commons</li><li>"Stab-Lok circuit breaker panel interior " by Repeater-reclaim, CC BY-SA 4.0 (<a href=\"\1\">\1</a>), via Wikimedia Commons: <a href=\"\1\">\1</a></li></ul>
+<p>3D breaker panel, GFCI outlet and illustrations: original animation. Related guides: <a href="/wall-light/">Install a wall light</a> · <a href="/change-a-tire/">Change a tire</a> · <a href="/jump-start/">Jump start a car</a></p>
+<p>Checked 24 November 2026. US panels shown; in the UK and Europe the box is a consumer unit and a tripped switch usually drops all the way down: unplug, then push it back up. General information; follow local rules and call a licensed electrician when in doubt.</p>
+<p>Easy Unfold: anything, unfolded. · <a href="https://www.youtube.com/@EasyUnfold">youtube.com/@EasyUnfold</a> · <a href="/">all guides</a> · <a href="easy-unfold-tripped-breaker-checklist.pdf">PDF</a></p>
+</footer>
+</main>
+<script>
+var VIDEO_ID='';
+if(VIDEO_ID){var v=document.getElementById('vid');v.hidden=false;v.querySelector('iframe').src='https://www.youtube.com/embed/'+VIDEO_ID;}
+var $=function(i){return document.getElementById(i)};
+var KEY='eu-breaker-v1', st={};
+try{st=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}}
+document.querySelectorAll('.steps input').forEach(function(b){b.checked=!!st[b.dataset.k];b.parentNode.classList.toggle('done',b.checked);b.addEventListener('change',function(){st[b.dataset.k]=b.checked;b.parentNode.classList.toggle('done',b.checked);save();prog();});});
+function prog(){var n=0;document.querySelectorAll('#steps input').forEach(function(b){if(b.checked)n++});$('prog').textContent=n+' of 13 done';}
+$('reset').onclick=function(){document.querySelectorAll('#steps input').forEach(function(b){b.checked=false;st[b.dataset.k]=false;b.parentNode.classList.remove('done')});save();prog();};
+prog();
+function load(){var a=+$('amp').value,v=+$('volt').value,max=a*v,w=0;document.querySelectorAll('.ap input').forEach(function(b){if(b.checked)w+=+b.dataset.w});
+ var sc=Math.max(max*1.6,w);$('lb').style.width=Math.min(100,w/sc*100)+'%';$('lb').style.background=w>max?'#FF5A4E':w>max*.8?'#ffb347':'#D4FF00';$('lm').style.left=(max/sc*100)+'%';
+ $('lw').textContent=w.toLocaleString('en-US')+' W of '+max.toLocaleString('en-US')+' W';
+ $('lv').textContent=w===0?'Tick the appliances that were on.':w>max?'Over the limit: this is an overload. Move the biggest user to an outlet on a different circuit, then reset (off, then on).':w>max*.8?'Close to the limit (over 80%). Fine for a moment; a heater running for hours can still trip it.':'Under the limit. If it still trips, one device may be faulty, or it is a different problem (see below).';}
+document.querySelectorAll('.ap input').forEach(function(b){b.onchange=load});$('amp').onchange=load;$('volt').onchange=load;load();
+var WA={o:'Overload. Too much on one circuit: the metal strip inside heated up and tripped the breaker. Unplug the big users, reset (off, then on), and spread heaters and kettles over different circuits.',
+ d:'Likely that device. Try it on another circuit; if it trips there too, have the device checked or replaced.',
+ i:'Stop. With nothing plugged in, an instant trip points to a short circuit or a wiring fault. Leave it off and call a licensed electrician.',
+ w:'Look for a GFCI outlet with TEST and RESET buttons, also in other bathrooms, the garage and outside, and press RESET until it clicks.'};
+document.querySelectorAll('.q button').forEach(function(b){b.onclick=function(){$('wa').textContent=WA[b.dataset.a];}});
+</script>
+</body>
+</html>

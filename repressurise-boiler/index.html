@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How to Repressurise a Boiler: Checklist + Pressure Helper · Easy Unfold</title>
+<meta name="description" content="How to repressurise a boiler safely, whatever filling system you have: filling loop, filling key, built-in valve, European fill valve with hose or automatic. A tick-off checklist, a pressure helper, and why the pressure keeps dropping. Free and printable.">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0A0A0A;--paper:#F2F2EE;--volt:#D4FF00;--red:#FF5A4E;--card:#141414;--line:#2a2a2a;--mute:#b9bab0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink);color:var(--paper);font-family:Inter,system-ui,sans-serif;line-height:1.55}
+main{max-width:880px;margin:0 auto;padding:28px 16px 64px}
+a{color:var(--volt)}
+.top{display:flex;align-items:center;gap:10px;font:700 13px 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--volt);text-decoration:none}
+h1,h2{font-family:Archivo,sans-serif;font-weight:900;line-height:.98;letter-spacing:-.01em}
+h1{font-size:clamp(36px,8vw,64px);margin:22px 0 14px}
+h1 span,h2 span{color:var(--volt)}
+h2{font-size:clamp(28px,5vw,40px);margin:56px 0 14px}
+h3{font-family:Archivo,sans-serif;font-weight:900;font-size:24px;margin:0 0 8px;line-height:1.05}
+.lead{font-size:19px;color:#d9dad2;max-width:680px}
+.video{position:relative;padding-top:56.25%;margin:26px 0 8px;border-radius:14px;overflow:hidden;background:#111;border:1px solid var(--line)}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.toc a{font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;padding:8px 12px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--paper)}
+.answer{margin:30px 0 0;padding:22px 24px;border-left:4px solid var(--volt);background:var(--card);border-radius:0 14px 14px 0}
+.box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;margin-top:16px;min-width:0}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end}
+.row label{display:flex;flex-direction:column;gap:6px;font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);flex:1 1 150px;min-width:0}
+input[type=number],select{min-width:0;width:100%;font:600 18px Inter,sans-serif;padding:10px 12px;border-radius:10px;border:1px solid #444;background:#0d0d0d;color:var(--paper)}
+.out{margin-top:16px;padding:16px;border-radius:12px;background:#0d0d0d;border:1px solid #333;min-height:70px}
+.big{font:900 54px Archivo,sans-serif;color:var(--volt);line-height:1}
+.scale{position:relative;height:16px;border-radius:9px;background:#2a2f28;margin:26px 0 30px}
+.scale i{position:absolute;top:0;height:100%;border-radius:9px;background:var(--volt);opacity:.55}
+.scale b{position:absolute;top:-10px;width:4px;height:36px;background:var(--paper);border-radius:2px}
+.scale span{position:absolute;top:24px;font:700 11px 'JetBrains Mono',monospace;color:var(--mute);transform:translateX(-50%)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:16px}
+.grid .box{margin:0}
+.blocks{display:flex;align-items:flex-end;gap:4px;height:120px;margin-top:14px}
+.blocks div{border-radius:6px 6px 0 0;font:700 11px 'JetBrains Mono',monospace;color:var(--ink);display:flex;align-items:flex-start;justify-content:center;padding-top:4px;min-width:0}
+.weeks{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-top:14px}
+.weeks label{display:flex;gap:10px;align-items:center;background:#0d0d0d;border:1px solid var(--line);border-radius:10px;padding:10px 12px;cursor:pointer;font-size:15px}
+.weeks input{width:22px;height:22px;accent-color:var(--volt);flex:0 0 22px}
+.weeks input:checked+span{opacity:.5;text-decoration:line-through}
+.bar{height:8px;background:#222;border-radius:9px;margin-top:12px;overflow:hidden}.bar i{display:block;height:100%;background:var(--volt);width:0}
+button{font:700 13px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;background:transparent;color:var(--paper);border:1px solid #444;border-radius:999px;padding:10px 14px;cursor:pointer;margin:6px 6px 0 0}
+button:hover{border-color:var(--volt);color:var(--volt)}
+.warn{border:2px solid var(--red);border-radius:14px;padding:16px 18px;margin-top:16px;background:#1d0e0d}
+.warn b{color:var(--red)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+.tw{overflow-x:auto}
+td,th{text-align:left;padding:10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+svg.tr{width:100%;height:auto;margin-top:12px;border-radius:12px;background:#0d0d0d;border:1px solid #333}
+footer{margin-top:60px;color:var(--mute);font-size:14px}
+footer li{margin-bottom:6px;overflow-wrap:anywhere}
+@media print{
+  body{background:#fff;color:#000} .video,.toc,button,.noprint{display:none!important}
+  .box,.answer,.weeks label{background:#fff;border-color:#999;color:#000} .lead{color:#333}
+  h1 span,h2 span,a,.big{color:#000} .warn{background:#fff} .out{background:#fff;color:#000;border-color:#999}
+  input[type=number],select{background:#fff;color:#000} h2{margin-top:28px} .box{page-break-inside:avoid} footer,footer a{color:#222!important}
+  .blocks div{border:1px solid #000}
+}
+
+.row input,.row select{min-width:0;width:100%;box-sizing:border-box}
+.grid .box,.mf .box{min-width:0}
+.big{font:900 56px Archivo,sans-serif;color:var(--volt);line-height:1}
+.steps{padding-left:0}
+.steps li{list-style:none;margin:10px 0;display:flex;gap:12px;align-items:flex-start}
+.steps input{transform:scale(1.4);margin-top:5px;flex:0 0 auto}
+.steps b{color:var(--volt)}
+.steps .done{opacity:.55;text-decoration:line-through}
+.mf{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:16px}
+.mf .box{margin:0}.mf .m{color:var(--red);font-weight:700}
+.starwrap{display:flex;gap:20px;flex-wrap:wrap;align-items:center}
+.starwrap svg{width:260px;max-width:100%;height:auto}
+.card{border:2px dashed #8E9B88;border-radius:14px;padding:18px;margin-top:16px}
+.card ol{margin:8px 0 0 18px;padding:0}.card li{margin:4px 0}
+.printonly{display:none}
+@media print{.noprint,.video{display:none!important}.printonly{display:block!important}.card{border-color:#444;break-inside:avoid}.box{break-inside:avoid}.steps input{transform:none}.big{color:#222!important}}
+
+.aps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:8px;margin-top:10px}
+.ap{display:flex;gap:10px;align-items:center;border:1px solid #3c4a36;border-radius:10px;padding:10px 12px;min-width:0}
+.ap i{margin-left:auto;font-style:normal;color:#8E9B88;font-family:'JetBrains Mono',monospace;font-size:12px;white-space:nowrap}
+.bar{height:26px;border-radius:8px;background:#141a12;border:1px solid #3c4a36;position:relative;overflow:hidden;margin-top:14px}
+.bar b{position:absolute;left:0;top:0;bottom:0;background:var(--volt)}
+.bar s{position:absolute;top:-4px;bottom:-4px;width:3px;background:#F2F2EE}
+.q{margin:10px 0}.q button{margin:4px 6px 4px 0}
+@media print{.bar b{background:#888!important}}
+
+.ck{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.ck input{width:22px;height:22px;accent-color:#D4FF00;flex:0 0 auto;margin-top:2px}
+table{width:100%;border-collapse:collapse} td{padding:10px;border-bottom:1px solid var(--line);vertical-align:top}
+.tw{overflow-x:auto}
+@media print{body{background:#fff;color:#000} .box,.answer,.out{background:#fff;color:#000;border-color:#999} a{color:#000} .video,.toc,button{display:none} h1 span,h2 span,.big{color:#000}}
+</style>
+</head>
+<body><main>
+<a class="top" href="https://www.youtube.com/@EasyUnfold">EASY UNFOLD · EVERYDAY PROBLEMS EXPLAINED #1</a>
+<h1>How to Repressurise a Boiler: <span>Checklist + Pressure Helper</span></h1>
+<p class="lead">Low boiler pressure, but your boiler looks different from the tutorials? Find your filling system, refill it slowly and safely, and find out why the pressure keeps dropping.</p>
+
+<div class="toc"><a href="#check">Checklist</a><a href="#helper">Pressure helper</a><a href="#systems">Which system?</a><a href="#drops">Keeps dropping</a><a href="#myths">Myths</a></div>
+<div class="answer"><b>The short answer:</b> with the heating off and cold, read the gauge. Below about 1 bar, top up to the number in your manual (UK makers usually say 1-1.5 bar, many European makers 1.5-2 bar). Open the filling valve slowly, watch the gauge, close it at your target, and close everything you opened. Overshot? Bleed a radiator.</div>
+
+<h2 id="check">Top-up <span>checklist</span></h2>
+<div class="box"><label class="ck"><input type="checkbox" data-i="0"> <span>Heating off, system cold (wait for it to cool).</span></label><label class="ck"><input type="checkbox" data-i="1"> <span>Read the gauge cold and look up your target in the manual (UK makers: usually 1-1.5 bar; many European makers: 1.5-2 bar).</span></label><label class="ck"><input type="checkbox" data-i="2"> <span>Find your filling system (see below). Only touch controls you can clearly identify.</span></label><label class="ck"><input type="checkbox" data-i="3"> <span>Never touch the gas pipe or a valve with a yellow handle. Never remove the casing.</span></label><label class="ck"><input type="checkbox" data-i="4"> <span>Loose hose: connect both ends hand tight, then let water run through it into a bowl until no air is left.</span></label><label class="ck"><input type="checkbox" data-i="5"> <span>Open slowly, a quarter turn at a time. Watch the gauge, not the valve.</span></label><label class="ck"><input type="checkbox" data-i="6"> <span>At your target: close the valve. Hose: heating side first, then the tap. Disconnect over a bowl.</span></label><label class="ck"><input type="checkbox" data-i="7"> <span>UK filling loop: disconnect and remove the hose after use.</span></label><label class="ck"><input type="checkbox" data-i="8"> <span>Switch the boiler on. After a pressure fault it may need a reset.</span></label><label class="ck"><input type="checkbox" data-i="9"> <span>Overshot? Bleed a radiator (towel underneath) until the gauge is back at your target.</span></label><label class="ck"><input type="checkbox" data-i="10"> <span>Write down the date. Needed again within weeks? Call an engineer.</span></label><p style="margin-top:12px"><button onclick="localStorage.removeItem('eu-boiler');document.querySelectorAll('.ck input').forEach(x=>x.checked=false)">Reset checklist</button></p></div>
+
+<h2 id="helper">Pressure <span>helper</span></h2>
+<div class="box">
+<div class="row"><label>Gauge reading (bar, heating cold)<input id="bar" type="number" step="0.1" min="0" max="4" value="0.6"></label>
+<label>Your target<select id="tg"><option value="1,1.5">UK maker: 1-1.5 bar</option><option value="1.5,2">European maker: 1.5-2 bar</option><option value="1,2">Not sure: green zone 1-2 bar</option></select></label>
+<label>Heating right now<select id="hot"><option value="0">Off and cold</option><option value="1">On / warm</option></select></label></div>
+<div class="out" id="out"></div></div>
+
+<h2 id="systems">Which filling system <span>do you have?</span></h2>
+<p>Look at the underside of the boiler and the pipes just below it. Only use controls you can clearly identify. A yellow pipe or a valve with a yellow handle is gas: never touch it. Never remove the casing.</p>
+<div class="grid"><div class="box"><h3>1. Filling loop (UK)</h3><p><b>Looks like:</b> A silver braided hose between two pipes under the boiler, with a valve at each end (lever or screwdriver slot).</p><p><b>What you do:</b> Make sure both ends are secure. Open one valve, then open the other slowly. Watch the gauge. Close both. The hose should come off after use.</p></div><div class="box"><h3>2. Filling key</h3><p><b>Looks like:</b> No hose. A small plastic key clipped to the boiler or stored on a flap underneath, and a port underneath it fits into.</p><p><b>What you do:</b> Push the key into the port and turn it as your manual shows. On some boilers the key itself lets water in; on others it unlocks a valve next to it. Turn back and remove the key when done.</p></div><div class="box"><h3>3. Built-in filling valve</h3><p><b>Looks like:</b> A lever, tap or knob on the underside of the boiler, often blue.</p><p><b>What you do:</b> Open slowly, watch the gauge, close at your target.</p></div><div class="box"><h3>4. Fill valve + loose hose (common in Europe)</h3><p><b>Looks like:</b> A small brass valve with a hose thread, often under a cap; a lever, or a square spindle that needs a small key or spanner. Fill hose from a cold tap.</p><p><b>What you do:</b> Cap off. Fill the hose with water first. Connect, open the tap, then open the fill valve slowly. Close in reverse order. A proper fill set has a non-return valve.</p></div><div class="box"><h3>5. Automatic / semi-automatic</h3><p><b>Looks like:</b> The boiler or heat pump shows a fill symbol or asks you to confirm on the screen.</p><p><b>What you do:</b> Follow the screen. Do not add water by hand. If it keeps asking, call an installer.</p></div><div class="box"><h3>6. Newer home: underfloor heating or heat pump</h3><p><b>Looks like:</b> The fill point may not be at the boiler: check the underfloor manifold (fill/drain valves at the end) or the heat pump&#x27;s indoor unit.</p><p><b>What you do:</b> Use the installer&#x27;s documents. Many of these systems want 1.5-2 bar.</p></div></div>
+
+<h2 id="drops">Pressure keeps <span>dropping?</span></h2>
+<div class="grid"><div class="box" style="border-color:#2a2a2a"><h3>Needed once or twice a year</h3><p>Normal. Small amounts escape, for example when you bleed radiators.</p></div><div class="box" style="border-color:#FF5A4E"><h3>Needed every few weeks</h3><p>Not normal: look for drips under the boiler, at radiator valves and along visible pipes.</p></div><div class="box" style="border-color:#FF5A4E"><h3>Small pipe outside near the boiler drips or a wet patch below it</h3><p>The pressure relief (safety) valve is letting water go. Engineer job.</p></div><div class="box" style="border-color:#FF5A4E"><h3>Pressure jumps a lot when hot, then falls again</h3><p>The expansion vessel has probably lost its air cushion. Engineer job.</p></div><div class="box" style="border-color:#FF5A4E"><h3>Fault code keeps coming back after topping up</h3><p>Stop topping up. Get it checked.</p></div></div>
+<p>In the UK, anything inside the boiler is a job for a Gas Safe registered engineer; elsewhere, a qualified heating installer.</p>
+
+<h2 id="myths">Myths vs <span>facts</span></h2>
+<div class="box tw"><table><tr><td>Low pressure means the boiler is broken.</td><td>Usually it is just missing water. Refilling puts it back.</td></tr><tr><td>Every boiler has a filling loop underneath.</td><td>There are several systems: loop, key, built-in valve, fill valve with hose, automatic.</td></tr><tr><td>More pressure is better.</td><td>Too high is a problem too: at about 3 bar the safety valve opens.</td></tr><tr><td>Top up first, then bleed the radiators.</td><td>Bleed first: bleeding lowers the pressure. Then top up.</td></tr></table></div>
+
+<h2>Sources</h2><ul><li><a href="https://www.worcester-bosch.co.uk/heating-advice/boiler-pressure">Worcester Bosch: boiler pressure and filling methods</a></li><li><a href="https://www.worcester-bosch.co.uk/support/troubleshooting/faqs/home-heating-faqs/how-often-should-i-need-to-top-up-the-pressure-in-the-heating-system">Worcester Bosch: how often should I top up?</a></li><li><a href="https://www.vaillant.co.uk/advice/understanding-heating-technology/boilers/how-to-repressurise-a-boiler/">Vaillant: how to repressurise a boiler</a></li><li><a href="https://idealheating.com/tips-and-advice/topping-up-boiler-pressure">Ideal Heating: topping up boiler pressure</a></li><li><a href="https://www.baxi.co.uk/help-and-advice/how-to-guides/how-to-repressurise-your-boiler-with-digital-pressure-gauge">Baxi: repressurise with a digital pressure gauge</a></li><li><a href="https://documentation.remeha.nl/wp-content/uploads/sites/68/2025/12/Calenta-Ace-Gebruikershandleiding-NL-V8.pdf">Remeha Calenta Ace user manual (NL)</a></li><li><a href="https://www.waterregsuk.co.uk/topics/all-faqs/when-can-a-filling-loop-be-used1/">Water Regs UK: when can a filling loop be used?</a></li></ul>
+<p>Layouts and target pressures vary by model: your manufacturer's manual always wins. General information, not a substitute for a qualified engineer.</p>
+<h2>Photos</h2><ul><li>&quot;Central heating Straight Braided Filling Loop 2021-06-28 20.45.50&quot; by Springnuts, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Central_heating_Straight_Braided_Filling_Loop_2021-06-28_20.45.50.jpg</li><li>&quot;Heizkreisverteiler&quot; by Tetris L, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Heizkreisverteiler.jpg</li><li>&quot;Radiator sleutel&quot; by Sil10napel, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Radiator_sleutel.jpg</li><li>&quot;Wall mounted boiler in kitchen&quot; by Turbojet, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Wall_mounted_boiler_in_kitchen.jpg</li></ul>
+<p>3D boiler and illustrations in the video: original animation by Easy Unfold. <a href="https://www.youtube.com/@EasyUnfold">More explainers on YouTube</a>.</p>
+</main>
+<script>
+const K='eu-boiler', st=JSON.parse(localStorage.getItem(K)||'{}');
+document.querySelectorAll('.ck input').forEach(x=>{x.checked=!!st[x.dataset.i];x.onchange=()=>{st[x.dataset.i]=x.checked;localStorage.setItem(K,JSON.stringify(st))}});
+function calc(){const b=parseFloat(document.getElementById('bar').value),[lo,hi]=document.getElementById('tg').value.split(',').map(Number),hot=document.getElementById('hot').value==='1';let m;
+if(isNaN(b))m='Enter your gauge reading.';else if(hot)m='Let the system cool first: hot water expands, so a warm reading is higher than the real cold pressure. A rise of up to about half a bar when hot is normal.';
+else if(b>=2.75)m='<span class="big">Too high</span><br>Bleed a radiator (towel underneath) until the gauge is back at '+lo+'-'+hi+' bar. If it keeps rising on its own, call an engineer.';
+else if(b>hi+0.3)m='<span class="big">A bit high</span><br>Bleed a radiator a little until you are back near '+hi+' bar.';
+else if(b>=lo)m='<span class="big">Fine</span><br>No need to top up. Check it again cold in a few weeks.';
+else if(b>=0.5)m='<span class="big">Top up</span><br>Add about '+(hi-b).toFixed(1)+' bar: open the filling valve slowly and close it at '+hi+' bar.';
+else m='<span class="big">Very low</span><br>Top up to '+hi+' bar, then reset the boiler if it shows a fault. Very low again soon? Look for leaks and call an engineer.';
+document.getElementById('out').innerHTML=m;}
+['bar','tg','hot'].forEach(i=>document.getElementById(i).oninput=calc);calc();
+</script>
+</body></html>

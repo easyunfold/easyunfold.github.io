@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How Does a Heat Pump Work? Guide + Running Cost Calculator · Easy Unfold</title>
+<meta name="description" content="How a heat pump works in 4 steps, a free running cost calculator (gas boiler vs heat pump), how well heat pumps work in winter, a home readiness checklist and the myths, with sources.">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0A0A0A;--paper:#F2F2EE;--volt:#D4FF00;--red:#FF5A4E;--ice:#7FD3FF;--hot:#FF8A3D;--card:#141414;--line:#2a2a2a;--mute:#b9bab0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink);color:var(--paper);font-family:Inter,system-ui,sans-serif;line-height:1.55}
+main{max-width:880px;margin:0 auto;padding:28px 16px 64px}
+a{color:var(--volt)}
+.top{display:flex;align-items:center;gap:10px;font:700 13px 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--volt);text-decoration:none}
+h1,h2{font-family:Archivo,sans-serif;font-weight:900;line-height:.98;letter-spacing:-.01em}
+h1{font-size:clamp(38px,8vw,68px);margin:22px 0 14px}
+h1 span,h2 span{color:var(--volt)}
+h2{font-size:clamp(28px,5vw,40px);margin:56px 0 14px}
+.lead{font-size:19px;color:#d9dad2;max-width:680px}
+.kicker{font:700 12px 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.video{position:relative;padding-top:56.25%;margin:26px 0 8px;border-radius:14px;overflow:hidden;background:#111;border:1px solid var(--line)}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.toc a{font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;padding:8px 12px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--paper)}
+.toc a:hover{border-color:var(--volt)}
+.answer{margin:30px 0 0;padding:22px 24px;border-left:4px solid var(--volt);background:var(--card);border-radius:0 14px 14px 0}
+.answer b{color:var(--volt)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin-top:18px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.step .n{font:700 13px 'JetBrains Mono',monospace;letter-spacing:.12em}
+.step h3{font-family:Archivo,sans-serif;font-weight:900;font-size:22px;margin:8px 0 6px;line-height:1.05}
+.step p{margin:0;color:var(--mute);font-size:15px}
+svg.loop{width:100%;height:auto;margin-top:18px;border-radius:14px;border:1px solid var(--line)}
+/* calculator */
+.calc{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;margin-top:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.grid>div,.out>div{min-width:0}
+label{display:block;font-weight:600;font-size:14px;margin-bottom:6px}
+label small{display:block;font-weight:400;color:var(--mute)}
+input,select{width:100%;min-width:0;font:600 17px Inter,sans-serif;color:var(--paper);background:#0d0d0d;border:1px solid #333;border-radius:10px;padding:11px 12px}
+input:focus,select:focus{outline:2px solid var(--volt);border-color:transparent}
+.row{display:flex;gap:8px}
+.row select{width:40%}
+input[type=range]{padding:0;accent-color:var(--volt);height:34px;border:0;background:transparent}
+.out{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:22px}
+.box{border-radius:14px;padding:16px 18px;background:#0d0d0d;border:1px solid #2c2c2c}
+.box .v{font-family:Archivo,sans-serif;font-weight:900;font-size:38px;line-height:1;margin-top:8px}
+.box.win{border-color:var(--volt)} .box.win .v{color:var(--volt)}
+.box.lose{border-color:var(--red)} .box.lose .v{color:var(--red)}
+.bars{margin-top:18px}
+.bar{display:flex;align-items:center;gap:10px;margin:8px 0;font-size:14px}
+.bar span{width:120px;color:var(--mute)}
+.bar div{height:22px;border-radius:6px;transition:width .3s}
+.verdict{margin-top:16px;font-size:16px}
+.note{font-size:13px;color:var(--mute);margin-top:12px}
+/* table */
+table{width:100%;border-collapse:collapse;margin-top:14px;font-size:15px}
+.tw{overflow-x:auto}
+@media (max-width:560px){table{font-size:13px}th,td{padding:9px 6px}.box .v{font-size:32px}.grid,.out,.steps,.myths{grid-template-columns:1fr}}
+th,td{text-align:left;padding:11px 10px;border-bottom:1px solid var(--line)}
+th{font:700 12px 'JetBrains Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+td b{color:var(--volt)}
+/* checklist */
+.check li{list-style:none;margin:0 0 10px;padding:14px 16px;background:var(--card);border:1px solid var(--line);border-radius:12px;display:flex;gap:14px;align-items:flex-start;cursor:pointer}
+.check{padding:0;margin-top:14px}
+.check input{width:22px;height:22px;margin-top:2px;accent-color:var(--volt);flex:none}
+.check li.on{border-color:var(--volt)}
+.check small{display:block;color:var(--mute)}
+.score{font-family:Archivo,sans-serif;font-weight:900;font-size:26px;margin-top:6px}
+.myths{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px;margin-top:14px}
+.myth{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.myth .m{color:var(--red);font-weight:700}
+.myth .f{margin-top:8px}
+dl{margin:14px 0 0}
+dt{font-family:Archivo,sans-serif;font-weight:900;font-size:20px;margin-top:16px}
+dd{margin:4px 0 0;color:#d9dad2}
+.sources li{margin-bottom:6px;font-size:14px;color:var(--mute)}
+footer{margin-top:60px;padding-top:20px;border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
+.btn{display:inline-block;margin-top:14px;padding:12px 18px;background:var(--volt);color:var(--ink);border-radius:999px;font-weight:700;text-decoration:none}
+@media print{
+  body{background:#fff;color:#111} main{padding:0} .video,.toc,.btn,.noprint{display:none}
+  .calc,.step,.myth,.check li,.box,.answer{background:#fff;border-color:#bbb;color:#111}
+  input,select{background:#fff;color:#111;border-color:#bbb}
+  h1 span,h2 span,.box.win .v,td b,.answer b{color:#111} a{color:#111}
+  .step p,.note,.check small,.kicker,th{color:#444} h2{break-after:avoid;margin-top:28px} .step,.myth,.check li,.box,tr,dt,dd{break-inside:avoid}
+  .lead,p,dd,td,.f{color:#222} .top{color:#111} .top path:first-child{fill:#111} .bar span{color:#444} svg.loop{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<main>
+<a class="top" href="/"><svg width="30" height="25" viewBox="-2 -2 128 104"><path d="M0 0H36V64H64V46H100V100H0Z" fill="#F2F2EE"/><path d="M64 42H100L123.5 1.5H87.5Z" fill="#D4FF00"/></svg>Easy Unfold · free guides</a>
+
+<h1>How Does a Heat Pump Work? <span>Guide + Cost Calculator</span></h1>
+<p class="lead">A heat pump doesn't make heat. It moves it, even out of freezing air. Here's the whole idea on one page, plus a calculator that shows what one would cost to run in <em>your</em> home.</p>
+
+<div class="video noprint"><iframe src="https://www.youtube-nocookie.com/embed/PIEg8ss4FZg" title="How Does a Heat Pump Work? It Heats Your Home With Freezing Air" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+<p class="note noprint">Prefer to watch? The 5-minute video: <a href="https://youtu.be/PIEg8ss4FZg">How Does a Heat Pump Work?</a> on <a href="https://www.youtube.com/@EasyUnfold">@EasyUnfold</a></p>
+
+<nav class="toc noprint"><a href="#how">How it works</a><a href="#calc">Cost calculator</a><a href="#winter">Winter</a><a href="#ready">Is my home ready?</a><a href="#myths">Myths</a><a href="#words">Glossary</a></nav>
+
+<div class="answer"><b>The short answer:</b> a heat pump uses a refrigerant that boils at about −50&nbsp;°C. To that liquid, −10&nbsp;°C outdoor air is warm, so heat flows into it. A compressor squeezes the gas until it's hotter than your home, the heat flows indoors, and the loop starts again. Electricity only runs the pump, so you typically get <b>about 3 units of heat for every unit of electricity</b>.</div>
+
+<section id="how">
+<h2>The loop in <span>4 steps</span></h2>
+<svg class="loop" viewBox="0 0 880 400" role="img" aria-label="Heat pump loop: outdoor coil, compressor, indoor coil, expansion valve">
+  <rect width="440" height="400" fill="#0f1a24"/><rect x="440" width="440" height="400" fill="#24180f"/>
+  <rect x="432" y="10" width="16" height="380" fill="#C9C2B4"/>
+  <text x="22" y="34" fill="#7FD3FF" font-family="JetBrains Mono,monospace" font-weight="700" font-size="14">OUTSIDE · −10 °C</text>
+  <text x="858" y="34" text-anchor="end" fill="#FFC86B" font-family="JetBrains Mono,monospace" font-weight="700" font-size="14">INSIDE · 21 °C</text>
+  <path d="M170 300 V90 H700 V300 V340 H170 Z" fill="none" stroke="#3a4148" stroke-width="16" stroke-linejoin="round"/>
+  <path d="M170 300 V90 H360" fill="none" stroke="#7FD3FF" stroke-width="6"/><path d="M360 90 H700 V300" fill="none" stroke="#FF8A3D" stroke-width="6"/>
+  <path d="M700 300 V340 H360" fill="none" stroke="#FFC86B" stroke-width="6"/><path d="M360 340 H170 V300" fill="none" stroke="#2F7CFF" stroke-width="6"/>
+  <rect x="110" y="140" width="120" height="150" rx="12" fill="#1c2a36" stroke="#7FD3FF" stroke-width="3"/><text x="170" y="222" text-anchor="middle" fill="#F2F2EE" font-family="Archivo,sans-serif" font-weight="900" font-size="34">1</text>
+  <rect x="320" y="58" width="80" height="64" rx="18" fill="#2b3036" stroke="#FF8A3D" stroke-width="3"/><text x="360" y="102" text-anchor="middle" fill="#F2F2EE" font-family="Archivo,sans-serif" font-weight="900" font-size="34">2</text>
+  <rect x="640" y="140" width="120" height="150" rx="12" fill="#2e2016" stroke="#FFC86B" stroke-width="3"/><text x="700" y="222" text-anchor="middle" fill="#F2F2EE" font-family="Archivo,sans-serif" font-weight="900" font-size="34">3</text>
+  <path d="M330 322 L360 340 L330 358 Z M390 322 L360 340 L390 358 Z" fill="#2b3036" stroke="#8fc0ff" stroke-width="3"/><text x="360" y="390" text-anchor="middle" fill="#F2F2EE" font-family="Archivo,sans-serif" font-weight="900" font-size="26">4</text>
+  <g stroke="#FFC86B" stroke-width="3" fill="none"><path d="M30 170 q10 -8 20 0 t20 0"/><path d="M30 215 q10 -8 20 0 t20 0"/><path d="M30 260 q10 -8 20 0 t20 0"/></g>
+  <g stroke="#FF8A3D" stroke-width="3" fill="none"><path d="M790 170 q10 -8 20 0 t20 0"/><path d="M790 215 q10 -8 20 0 t20 0"/><path d="M790 260 q10 -8 20 0 t20 0"/></g>
+</svg>
+<div class="steps">
+  <div class="step"><div class="n" style="color:var(--ice)">01 · OUTDOOR COIL</div><h3>Boil it outside</h3><p>The refrigerant boils at about −50 °C, so even −10 °C air is 40 degrees warmer. Heat flows in and it becomes a cold gas.</p></div>
+  <div class="step"><div class="n" style="color:var(--hot)">02 · COMPRESSOR</div><h3>Squeeze it</h3><p>This is where the electricity goes. Squeezing the gas makes it hot, often around 70 °C, like a bike pump warming up.</p></div>
+  <div class="step"><div class="n" style="color:#FFC86B">03 · INDOOR COIL</div><h3>Let it warm your home</h3><p>Hot gas, cooler room: heat flows into your home and the gas turns back into a liquid.</p></div>
+  <div class="step"><div class="n" style="color:#8fc0ff">04 · EXPANSION VALVE</div><h3>Drop the pressure</h3><p>Through a tiny opening, the pressure drops and the liquid turns ice cold again, ready for another lap.</p></div>
+</div>
+<p class="note">Same machine as your fridge, turned around: the outdoors is the inside of the fridge, your living room is the warm back. Run the loop backwards and it's an air conditioner; a reversing valve swaps which coil gets hot.</p>
+</section>
+
+<section id="calc">
+<h2>Running cost <span>calculator</span></h2>
+<p>Gas boiler or heat pump: what would heating your home cost per year? Fill in your own numbers from your energy bill. Everything is calculated in your browser.</p>
+<div class="calc">
+  <div class="grid">
+    <div><label>Currency</label><select id="cur"><option value="€">€ Euro</option><option value="£">£ Pound</option><option value="$">$ Dollar</option></select></div>
+    <div><label>Gas used for heating per year<small>From your bill (heating + hot water)</small></label><div class="row"><input id="use" type="number" min="0" step="any" value="1200"><select id="unit"><option value="m3">m³</option><option value="kwh">kWh</option><option value="therm">therms</option></select></div></div>
+    <div><label>Gas price <small id="gpl">per m³</small></label><input id="gp" type="number" min="0" step="any" value="1.30"></div>
+    <div><label>Electricity price<small>per kWh</small></label><input id="ep" type="number" min="0" step="any" value="0.27"></div>
+    <div><label>Boiler efficiency: <b id="effv">90%</b><small>Modern condensing boiler ≈ 85–92%</small></label><input id="eff" type="range" min="60" max="98" value="90"></div>
+    <div><label>Heat pump average (SCOP): <b id="scopv">3.2</b><small>Season average. Well-designed systems ≈ 3–4</small></label><input id="scop" type="range" min="2" max="5" step="0.1" value="3.2"></div>
+  </div>
+  <div class="out">
+    <div class="box" id="b1"><div class="kicker">Gas boiler / year</div><div class="v" id="cg">–</div></div>
+    <div class="box" id="b2"><div class="kicker">Heat pump / year</div><div class="v" id="ch">–</div></div>
+    <div class="box" id="b3"><div class="kicker" id="dl">Difference</div><div class="v" id="cd">–</div></div>
+  </div>
+  <div class="bars"><div class="bar"><span>Gas boiler</span><div id="bg" style="background:var(--red)"></div></div><div class="bar"><span>Heat pump</span><div id="bh" style="background:var(--volt)"></div></div></div>
+  <p class="verdict" id="verdict"></p>
+  <p class="note">Heat delivered = gas × boiler efficiency (1 m³ ≈ 10 kWh, 1 therm ≈ 29.3 kWh). Heat pump electricity = heat ÷ SCOP. Running costs only: no standing charges, installation, subsidies or maintenance. An illustration, not financial advice.</p>
+</div>
+</section>
+
+<section id="winter">
+<h2>Does it work <span>in winter?</span></h2>
+<p>Yes, but it works harder. The colder the outdoor air, the more the compressor has to squeeze, so each unit of electricity brings in less heat. It stays above 1 (an electric heater) in normal winters.</p>
+<div class="tw"><table>
+  <tr><th>Outside</th><th>Heat per unit of electricity</th><th>What it means</th></tr>
+  <tr><td>Mild (+7 °C)</td><td><b>about 3–4×</b></td><td>Best efficiency, most of the season</td></tr>
+  <tr><td>Around freezing to −10 °C</td><td><b>about 2.7× on average</b></td><td>Still far ahead of electric heating (research review, Gibb et al. 2023)</td></tr>
+  <tr><td>Deep frost (−15 °C)</td><td><b>at least 1.75×</b></td><td>The minimum for ENERGY STAR's cold-climate label</td></tr>
+  <tr><td>Electric heater</td><td>1×</td><td>Always one unit of heat per unit of electricity</td></tr>
+</table></div>
+<p class="note">Proof it works in the cold: Norway, about 6 in 10 households have a heat pump (Carbon Brief). Steam from the outdoor unit in winter is normal: it's the defrost cycle melting ice off the coil for a few minutes.</p>
+</section>
+
+<section id="ready">
+<h2>Is my home <span>ready?</span></h2>
+<p>Tick what's true for your home. The more ticks, the better a heat pump will work.</p>
+<ul class="check" id="check">
+  <li><input type="checkbox"><div><b>Reasonable insulation</b><small>Loft/roof and walls insulated, decent windows. Less heat lost = a smaller, cheaper heat pump.</small></div></li>
+  <li><input type="checkbox"><div><b>Radiators or floor heating that work at lower temperatures</b><small>Heat pumps are most efficient at a low "flow temperature" (around 35–50 °C). Bigger radiators or floor heating help.</small></div></li>
+  <li><input type="checkbox"><div><b>Space outside for the unit</b><small>A spot with airflow, not boxed in, away from a neighbour's bedroom window.</small></div></li>
+  <li><input type="checkbox"><div><b>Room for a hot water cylinder</b><small>Most systems heat water in a tank instead of on demand like a combi boiler.</small></div></li>
+  <li><input type="checkbox"><div><b>Fair electricity price compared with gas</b><small>Check the calculator above: below the break-even price, a heat pump costs less to run.</small></div></li>
+  <li><input type="checkbox"><div><b>A proper heat loss calculation by the installer</b><small>Room-by-room, not a guess. Oversized or undersized units both waste money.</small></div></li>
+</ul>
+<div class="score" id="score">0 / 6 ready</div>
+</section>
+
+<section id="myths">
+<h2>Myths vs <span>facts</span></h2>
+<div class="myths">
+  <div class="myth"><div class="m">✕ "There's no heat in freezing air."</div><div class="f">−10 °C is 263 degrees above absolute zero. To a refrigerant boiling at −50 °C, that air is warm.</div></div>
+  <div class="myth"><div class="m">✕ "It makes heat from electricity."</div><div class="f">It moves heat. Electricity only runs the pump, which is why you get more heat out than electricity in.</div></div>
+  <div class="myth"><div class="m">✕ "Turn it down at night to save money."</div><div class="f">Heat pumps work best low and steady. A morning "blast" forces a hotter, less efficient run.</div></div>
+  <div class="myth"><div class="m">✕ "Steam means it's broken."</div><div class="f">That's defrost: the loop briefly runs backwards to melt ice off the outdoor coil.</div></div>
+  <div class="myth"><div class="m">✕ "A heat pump and an AC are different things."</div><div class="f">Same loop. A heat pump is an air conditioner with a reversing valve, so it also cools in summer.</div></div>
+  <div class="myth"><div class="m">✕ "No boiler can match it, so it's always cheaper."</div><div class="f">More efficient, yes. Cheaper depends on your electricity and gas prices: use the calculator.</div></div>
+</div>
+</section>
+
+<section id="words">
+<h2>Glossary</h2>
+<dl>
+  <dt>COP (coefficient of performance)</dt><dd>Heat out ÷ electricity in, at one moment. COP 3 = three units of heat for one unit of electricity.</dd>
+  <dt>SCOP (seasonal COP)</dt><dd>The average COP over a whole heating season, including cold days. The best number for estimating running costs.</dd>
+  <dt>HSPF</dt><dd>The US seasonal rating (BTU of heat per watt-hour). Divide HSPF by 3.41 for a rough seasonal COP.</dd>
+  <dt>Refrigerant</dt><dd>The fluid that runs around the loop, boiling and condensing to carry heat. Common ones (R-32, R-290 propane) boil at about −42 to −52 °C.</dd>
+  <dt>Flow temperature</dt><dd>How hot the water going to your radiators is. Lower = more efficient heat pump.</dd>
+  <dt>Defrost cycle</dt><dd>A few minutes of running backwards to melt ice off the outdoor coil. The steam is normal.</dd>
+</dl>
+</section>
+
+<section>
+<h2>Sources</h2>
+<ul class="sources">
+  <li>Refrigerant boiling points: Engineering ToolBox, refrigerants physical properties · engineeringtoolbox.com/refrigerants-d_902.html</li>
+  <li>Cold-climate performance: Gibb et al., "Coming in from the cold: Heat pump efficiency at low temperatures", Joule (2023), via pv-magazine.com</li>
+  <li>ENERGY STAR cold-climate air-source heat pump criteria (COP ≥ 1.75 at 5 °F / −15 °C) · energystar.gov</li>
+  <li>Heat pumps in Norway and the Nordics: Carbon Brief, "How heat pumps became a Nordic success story" · carbonbrief.org</li>
+  <li>IEA, The Future of Heat Pumps (2022) · iea.org/reports/the-future-of-heat-pumps</li>
+  <li>Photo: "Ecodan outdoor unit in the snow" by PeterEastern, CC BY-SA 4.0, via Wikimedia Commons. Video footage: Motionwell and AntonioMorenilla on Pixabay; photo by matuska on Pixabay; "Bike pump" and "Window condensation" (public domain, Wikimedia Commons). Illustrations on this page: Easy Unfold.</li>
+</ul>
+<a class="btn noprint" href="easy-unfold-heat-pump-guide.pdf">Download the printable PDF</a>
+</section>
+
+<footer>Facts checked 12 November 2026. Easy Unfold: anything, unfolded. New explainers every week · <a href="https://www.youtube.com/@EasyUnfold">YouTube @EasyUnfold</a> · <a href="/">all free guides</a></footer>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const F={m3:10,kwh:1,therm:29.3}, U={m3:'per m³',kwh:'per kWh',therm:'per therm'};
+const D={'€':{use:1200,unit:'m3',gp:1.30,ep:.27},'£':{use:12000,unit:'kwh',gp:.06,ep:.25},'$':{use:600,unit:'therm',gp:1.50,ep:.17}};
+const fmt=(c,v)=>c+Math.round(v).toLocaleString('en');
+function calc(){
+  const c=$('cur').value,u=$('unit').value,use=+$('use').value||0,gp=+$('gp').value||0,ep=+$('ep').value||0,eff=+$('eff').value/100,scop=+$('scop').value;
+  $('effv').textContent=Math.round(eff*100)+'%';$('scopv').textContent=scop.toFixed(1);$('gpl').textContent=U[u];
+  const heat=use*F[u]*eff, cg=use*gp, ch=heat/scop*ep, d=cg-ch;
+  $('cg').textContent=fmt(c,cg);$('ch').textContent=fmt(c,ch);
+  $('cd').textContent=(d>=0?'':'+')+fmt(c,Math.abs(d));$('dl').textContent=d>=0?'Heat pump saves / year':'Heat pump costs more / year';
+  $('b3').className='box '+(d>=0?'win':'lose');
+  const m=Math.max(cg,ch,1);$('bg').style.width=(cg/m*100*0.7)+'%';$('bh').style.width=(ch/m*100*0.7)+'%';
+  const be=gp/F[u]/eff*scop; // stroomprijs waarbij beide even duur zijn
+  $('verdict').innerHTML=`Heat you use: <b>${Math.round(heat).toLocaleString('en')} kWh</b> a year. A heat pump with SCOP ${scop.toFixed(1)} is cheaper to run as long as electricity costs less than <b>${c}${be.toFixed(2)} per kWh</b> (you pay ${c}${ep.toFixed(2)}).`;
+  try{localStorage.setItem('eu-hp',JSON.stringify({c,u,use,gp,ep,eff:$('eff').value,scop}))}catch(e){}
+}
+$('cur').addEventListener('change',()=>{const d=D[$('cur').value];$('use').value=d.use;$('unit').value=d.unit;$('gp').value=d.gp;$('ep').value=d.ep;calc()});
+['use','unit','gp','ep','eff','scop'].forEach(id=>$(id).addEventListener('input',calc));
+try{const s=JSON.parse(localStorage.getItem('eu-hp')||'null');if(s){$('cur').value=s.c;$('unit').value=s.u;$('use').value=s.use;$('gp').value=s.gp;$('ep').value=s.ep;$('eff').value=s.eff;$('scop').value=s.scop}}catch(e){}
+calc();
+const boxes=[...document.querySelectorAll('#check input')];
+const upd=()=>{const n=boxes.filter(b=>b.checked).length;$('score').textContent=n+' / 6 ready'+(n>=5?' · looks like a good fit':n>=3?' · worth getting a quote':'');boxes.forEach(b=>b.closest('li').classList.toggle('on',b.checked));try{localStorage.setItem('eu-hp-check',JSON.stringify(boxes.map(b=>b.checked)))}catch(e){}};
+document.querySelectorAll('#check li').forEach((li,i)=>li.addEventListener('click',e=>{if(e.target.tagName!=='INPUT'){boxes[i].checked=!boxes[i].checked}upd()}));
+try{const s=JSON.parse(localStorage.getItem('eu-hp-check')||'[]');s.forEach((v,i)=>{if(boxes[i])boxes[i].checked=v})}catch(e){}
+upd();
+</script>
+</body>
+</html>
