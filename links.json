@@ -1,0 +1,41 @@
+{
+  "titel": "Easy Unfold",
+  "tagline": "HOW · WHY · WHAT IF",
+  "intro": "Anything, Unfolded. Clear visual explainers, one question per video.",
+  "url": "https://easyunfold.github.io/",
+  "links": [
+    {
+      "type": "youtube",
+      "hoofd": true,
+      "titel": "Subscribe on YouTube",
+      "sub": "Full explainers + Shorts · @EasyUnfold",
+      "href": "https://www.youtube.com/@EasyUnfold?sub_confirmation=1"
+    },
+    {
+      "type": "video",
+      "titel": "Latest videos",
+      "sub": "Newest explainers first",
+      "href": "https://www.youtube.com/@EasyUnfold/videos"
+    },
+    {
+      "type": "instagram",
+      "titel": "Instagram",
+      "sub": "Reels · @easyunfold",
+      "href": "https://www.instagram.com/easyunfold/"
+    },
+    {
+      "type": "tiktok",
+      "titel": "TikTok",
+      "sub": "Shorts · @easyunfold",
+      "href": "https://www.tiktok.com/@easyunfold"
+    },
+    {
+      "type": "gids",
+      "titel": "Free guides & cheat sheets",
+      "sub": "Printable checklists, calculators, PDFs",
+      "href": "https://easyunfold.netlify.app/"
+    }
+  ],
+  "eigenaar": "easyunfold",
+  "repo": "easyunfold.github.io"
+}
