@@ -15,7 +15,7 @@ git remote get-url origin >/dev/null 2>&1 || git remote add origin "https://gith
 git add -A
 git diff --cached --quiet || git commit -qm "Linkpagina bijgewerkt $(date '+%F %T')"
 git push -q -u origin main
-gh api "repos/$EIG/$REPO/pages" >/dev/null 2>&1 || gh api -X POST "repos/$EIG/$REPO/pages" -f 'source[branch]=main' -f 'source[path]=/' >/dev/null
+gh api "repos/$EIG/$REPO/pages" >/dev/null 2>&1 || gh api -X POST "repos/$EIG/$REPO/pages" -f 'source[branch]=main' -f 'source[path]=/' >/dev/null 2>&1 || true
 want=$(git rev-parse HEAD)
 for i in $(seq 1 36); do
   live=$(curl -s "${URL}?v=$RANDOM" | grep -c 'class="btn' || true)
