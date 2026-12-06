@@ -1,6 +1,6 @@
 {
  "_uitleg": "Mappen die gidsen.mjs beheert (gidsen, /guides/, aliassen). Niet met de hand aanpassen.",
- "bijgewerkt": "2026-12-06T11:39:06.594Z",
+ "bijgewerkt": "2026-12-06T14:13:03.118Z",
  "mappen": [
   "4x4",
   "agent-loop",
@@ -19,6 +19,8 @@
   "consoles",
   "cube",
   "echolocation",
+  "everest",
+  "everest-growth",
   "flat-tire",
   "flat-tire-checklist",
   "gfci",

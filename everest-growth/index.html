@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Is Mount Everest Still Growing? Everest Growth Calculator, Heights and Myths · Easy Unfold</title>
+<meta name="description" content="Is Mount Everest still growing? Yes, about 2 mm a year. Calculate how much Everest has grown since your birth year, see every official height since 1856, and the myths vs facts. Free and printable.">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0A0A0A;--paper:#F2F2EE;--volt:#D4FF00;--red:#FF5A4E;--card:#141414;--line:#2a2a2a;--mute:#b9bab0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink);color:var(--paper);font-family:Inter,system-ui,sans-serif;line-height:1.55}
+main{max-width:880px;margin:0 auto;padding:28px 16px 64px}
+a{color:var(--volt)}
+.top{display:flex;align-items:center;gap:10px;font:700 13px 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--volt);text-decoration:none}
+h1,h2{font-family:Archivo,sans-serif;font-weight:900;line-height:.98;letter-spacing:-.01em}
+h1{font-size:clamp(36px,8vw,64px);margin:22px 0 14px}
+h1 span,h2 span{color:var(--volt)}
+h2{font-size:clamp(28px,5vw,40px);margin:56px 0 14px}
+h3{font-family:Archivo,sans-serif;font-weight:900;font-size:24px;margin:0 0 8px;line-height:1.05}
+.lead{font-size:19px;color:#d9dad2;max-width:680px}
+.video{position:relative;padding-top:56.25%;margin:26px 0 8px;border-radius:14px;overflow:hidden;background:#111;border:1px solid var(--line)}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.toc a{font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;padding:8px 12px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--paper)}
+.answer{margin:30px 0 0;padding:22px 24px;border-left:4px solid var(--volt);background:var(--card);border-radius:0 14px 14px 0}
+.box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;margin-top:16px;min-width:0}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end}
+.row label{display:flex;flex-direction:column;gap:6px;font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);flex:1 1 150px;min-width:0}
+input[type=number],select{min-width:0;width:100%;font:600 18px Inter,sans-serif;padding:10px 12px;border-radius:10px;border:1px solid #444;background:#0d0d0d;color:var(--paper)}
+.out{margin-top:16px;padding:16px;border-radius:12px;background:#0d0d0d;border:1px solid #333;min-height:70px}
+.big{font:900 54px Archivo,sans-serif;color:var(--volt);line-height:1}
+.scale{position:relative;height:16px;border-radius:9px;background:#2a2f28;margin:26px 0 30px}
+.scale i{position:absolute;top:0;height:100%;border-radius:9px;background:var(--volt);opacity:.55}
+.scale b{position:absolute;top:-10px;width:4px;height:36px;background:var(--paper);border-radius:2px}
+.scale span{position:absolute;top:24px;font:700 11px 'JetBrains Mono',monospace;color:var(--mute);transform:translateX(-50%)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:16px}
+.grid .box{margin:0}
+.blocks{display:flex;align-items:flex-end;gap:4px;height:120px;margin-top:14px}
+.blocks div{border-radius:6px 6px 0 0;font:700 11px 'JetBrains Mono',monospace;color:var(--ink);display:flex;align-items:flex-start;justify-content:center;padding-top:4px;min-width:0}
+.weeks{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-top:14px}
+.weeks label{display:flex;gap:10px;align-items:center;background:#0d0d0d;border:1px solid var(--line);border-radius:10px;padding:10px 12px;cursor:pointer;font-size:15px}
+.weeks input{width:22px;height:22px;accent-color:var(--volt);flex:0 0 22px}
+.weeks input:checked+span{opacity:.5;text-decoration:line-through}
+.bar{height:8px;background:#222;border-radius:9px;margin-top:12px;overflow:hidden}.bar i{display:block;height:100%;background:var(--volt);width:0}
+button{font:700 13px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;background:transparent;color:var(--paper);border:1px solid #444;border-radius:999px;padding:10px 14px;cursor:pointer;margin:6px 6px 0 0}
+button:hover{border-color:var(--volt);color:var(--volt)}
+.warn{border:2px solid var(--red);border-radius:14px;padding:16px 18px;margin-top:16px;background:#1d0e0d}
+.warn b{color:var(--red)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+.tw{overflow-x:auto}
+td,th{text-align:left;padding:10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+svg.tr{width:100%;height:auto;margin-top:12px;border-radius:12px;background:#0d0d0d;border:1px solid #333}
+footer{margin-top:60px;color:var(--mute);font-size:14px}
+footer li{margin-bottom:6px;overflow-wrap:anywhere}
+@media print{
+  body{background:#fff;color:#000} .video,.toc,button,.noprint{display:none!important}
+  .box,.answer,.weeks label{background:#fff;border-color:#999;color:#000} .lead{color:#333}
+  h1 span,h2 span,a,.big{color:#000} .warn{background:#fff} .out{background:#fff;color:#000;border-color:#999}
+  input[type=number],select{background:#fff;color:#000} h2{margin-top:28px} .box{page-break-inside:avoid} footer,footer a{color:#222!important}
+  .blocks div{border:1px solid #000}
+}
+
+.row input,.row select{min-width:0;width:100%;box-sizing:border-box}
+.grid .box,.mf .box{min-width:0}
+.big{font:900 56px Archivo,sans-serif;color:var(--volt);line-height:1}
+.steps{padding-left:0}
+.steps li{list-style:none;margin:10px 0;display:flex;gap:12px;align-items:flex-start}
+.steps input{transform:scale(1.4);margin-top:5px;flex:0 0 auto}
+.steps b{color:var(--volt)}
+.steps .done{opacity:.55;text-decoration:line-through}
+.mf{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:16px}
+.mf .box{margin:0}.mf .m{color:var(--red);font-weight:700}
+.starwrap{display:flex;gap:20px;flex-wrap:wrap;align-items:center}
+.starwrap svg{width:260px;max-width:100%;height:auto}
+.card{border:2px dashed #8E9B88;border-radius:14px;padding:18px;margin-top:16px}
+.card ol{margin:8px 0 0 18px;padding:0}.card li{margin:4px 0}
+.printonly{display:none}
+@media print{.noprint,.video{display:none!important}.printonly{display:block!important}.card{border-color:#444;break-inside:avoid}.box{break-inside:avoid}.steps input{transform:none}.big{color:#222!important}}
+
+.aps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:8px;margin-top:10px}
+.ap{display:flex;gap:10px;align-items:center;border:1px solid #3c4a36;border-radius:10px;padding:10px 12px;min-width:0}
+.ap i{margin-left:auto;font-style:normal;color:#8E9B88;font-family:'JetBrains Mono',monospace;font-size:12px;white-space:nowrap}
+.bar{height:26px;border-radius:8px;background:#141a12;border:1px solid #3c4a36;position:relative;overflow:hidden;margin-top:14px}
+.bar b{position:absolute;left:0;top:0;bottom:0;background:var(--volt)}
+.bar s{position:absolute;top:-4px;bottom:-4px;width:3px;background:#F2F2EE}
+.q{margin:10px 0}.q button{margin:4px 6px 4px 0}
+@media print{.bar b{background:#888!important}}
+
+.nms{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.nm{background:#141414;border:1px solid #2a2a2a;border-radius:12px;padding:14px} .nm .big{font:900 30px Archivo,sans-serif;color:#D4FF00}
+.ck{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.ck input{width:22px;height:22px;accent-color:#D4FF00;flex:0 0 auto;margin-top:2px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center} .row input,.row select{min-width:0;width:150px;padding:10px;border-radius:8px;border:2px solid #2a2a2a;background:#141414;color:inherit;font:600 18px Inter,sans-serif}
+.out{margin-top:12px;font-size:18px;line-height:1.5} .out b{color:#D4FF00}
+.bar{height:14px;background:#2a2a2a;border-radius:7px;margin-top:10px;overflow:hidden} .bar i{display:block;height:100%;background:#D4FF00;width:0}
+table{width:100%;border-collapse:collapse} td{padding:10px;border-bottom:1px solid var(--line);vertical-align:top}
+.tw{overflow-x:auto}
+@media print{body{background:#fff;color:#000} .box,.answer,.out,.nm{background:#fff;color:#000;border-color:#999} .nm .big,.out b{color:#000} a{color:#000} .video,.toc,button{display:none} h1 span,h2 span,.big{color:#000} .nm{break-inside:avoid} input,select{background:#fff!important;color:#000!important;border:1px solid #999!important}}
+</style>
+</head>
+<body><main>
+<a class="top" href="https://www.youtube.com/@EasyUnfold">EASY UNFOLD · EARTH’S HIDDEN SECRETS #6</a>
+<h1>Is Mount Everest Still Growing? <span>The Everest Guide</span></h1>
+<p class="lead">The top of Everest is old sea floor, and it is still rising. Here is a calculator for how much Everest has grown since any year, every official height since 1856, the key numbers and the myths, on one page you can keep.</p>
+
+<div class="toc"><a href="#calc">Calculator</a><a href="#nums">Key numbers</a><a href="#heights">Heights</a><a href="#myths">Myths</a><a href="#words">Words</a><a href="#see">Where to see it</a></div>
+<div class="answer"><b>The short answer:</b> yes. GPS stations show Everest rising about 2 mm a year, because India keeps pushing north into Asia (about 5 cm a year). Erosion wears the range down almost as fast, earthquakes can knock some height back, and a nearby river may be helping it rise (a 2024 idea that is still debated).</div>
+
+<h2 id="calc">How much has Everest grown <span>since…?</span></h2>
+<div class="box"><p>Type a year (your birth year, the first ascent in 1953, a trip) and pick a rate. The calculator shows how much higher the summit rock is now, and compares it with things you know.</p>
+<div class="row"><input id="yr" type="number" inputmode="numeric" value="1953" min="-100000" max="2026" aria-label="Year">
+<select id="rate" aria-label="Rate"><option value="2" selected>2 mm a year (GPS, today)</option><option value="0.5">0.5 mm a year (river rebound only)</option><option value="10">10 mm a year (rock uplift before erosion)</option></select>
+<button onclick="calc()">Calculate</button></div>
+<div class="out" id="out"></div><div class="bar"><i id="bar"></i></div>
+<p style="font-size:14px;margin-top:10px">An average only. Erosion, snow and earthquakes change the real summit height from year to year. The bar fills at the height of a 1.8 m person.</p></div>
+
+<h2 id="nums">Key <span>numbers</span></h2>
+<div class="nms"><div class="nm"><div class="big">8,848.86 m</div><div>official height of Everest, announced jointly by China and Nepal on 8 December 2020 (snow surface)</div></div><div class="nm"><div class="big">≈ 2 mm</div><div>a year: how fast Everest is rising today, measured with GPS (about the thickness of a coin)</div></div><div class="nm"><div class="big">≈ 5 cm</div><div>a year: how fast India still pushes north into Asia</div></div><div class="nm"><div class="big">≈ 470 million years</div><div>age of the limestone at the summit, full of fossils of sea creatures</div></div><div class="nm"><div class="big">≈ 50 million years</div><div>since India first collided with Asia</div></div><div class="nm"><div class="big">up to ≈ 1 cm</div><div>a year: how fast rock rises in parts of the Himalaya, before erosion takes its share</div></div><div class="nm"><div class="big">15–50 m</div><div>extra height from the Arun river “rebound”, according to a 2024 study (debated)</div></div><div class="nm"><div class="big">≈ 1 m</div><div>how far the high peaks of the Langtang range dropped in the 2015 Gorkha earthquake</div></div></div>
+
+<h2 id="heights">Every official height <span>since 1856</span></h2>
+<div class="box tw"><table><tr><td><b>1856</b></td><td>8,840 m (29,002 ft)</td><td>Great Trigonometrical Survey of India, from the plains (“Peak XV”)</td></tr><tr><td><b>1954</b></td><td>8,848 m</td><td>Survey of India, the figure in most atlases for decades</td></tr><tr><td><b>1999</b></td><td>8,850 m</td><td>US team with GPS on the summit (National Geographic)</td></tr><tr><td><b>2005</b></td><td>8,844.43 m</td><td>China: rock height, without the snow cap</td></tr><tr><td><b>2020</b></td><td>8,848.86 m</td><td>China and Nepal, joint survey with GNSS and radar on the summit (snow height)</td></tr></table><p style="font-size:14px;margin-top:10px">The differences come mostly from methods, reference surfaces and snow, not from growth: at 2 mm a year, Everest grew only about 34 cm between 1856 and 2026.</p></div>
+
+<h2 id="myths">Myths vs <span>facts</span></h2>
+<div class="box tw"><table><tr><td>The new height in 2020 proves Everest grew 86 cm.</td><td>No. The surveys used different methods, reference surfaces and snow depths. Growth is measured with GPS stations in the rock: about 2 mm a year.</td></tr><tr><td>Everest is the tallest mountain on Earth.</td><td>It has the highest summit above sea level. Measured from base to top, Mauna Kea (Hawaii) is taller; measured from Earth’s centre, Chimborazo (Ecuador) reaches further out.</td></tr><tr><td>Mountains stop growing once they are formed.</td><td>Not while the push continues. India still moves north about 5 cm a year, and the Himalaya keeps rising, while erosion wears it down almost as fast.</td></tr><tr><td>Earthquakes always make mountains taller.</td><td>Not always. In 2015 a strip near Kathmandu rose by up to a metre, but the high peaks of Langtang dropped by about a metre. Everest barely moved.</td></tr><tr><td>The river rebound is proven.</td><td>It is a 2024 hypothesis (Nature Geoscience). Other geologists question the timing of the river capture, so the 15–50 m is an estimate.</td></tr></table></div>
+
+<h2 id="words">Words you <span>need</span></h2>
+<div class="box tw"><table><tr><td><b>Plate</b></td><td>A huge slab of Earth’s outer shell. Everest sits where the Indian plate pushes under the Eurasian plate.</td></tr><tr><td><b>Limestone</b></td><td>Rock made from shells and skeletons that pile up on a sea floor. The summit of Everest is limestone.</td></tr><tr><td><b>Collision</b></td><td>When two continents meet. They are too light to sink, so the crust crumples and stacks up into mountains.</td></tr><tr><td><b>Uplift</b></td><td>Rock being pushed upward by the collision.</td></tr><tr><td><b>Erosion</b></td><td>Ice, frost, rivers and landslides wearing the mountains down.</td></tr><tr><td><b>Isostatic rebound</b></td><td>When weight is removed from the crust (by erosion or melting ice), the crust slowly rises, like a boat when you unload it.</td></tr><tr><td><b>River capture</b></td><td>When one river cuts into another river’s valley and takes over its water.</td></tr></table></div>
+
+<h2 id="see">Where to <span>see it</span></h2>
+<div class="box"><label class="ck"><input type="checkbox" data-i="0"> <span><b>Kala Patthar (5,644 m)</b>: The classic viewpoint of Everest’s summit pyramid on the Everest Base Camp trek.</span></label><label class="ck"><input type="checkbox" data-i="1"> <span><b>Everest Base Camp, Nepal (≈ 5,364 m)</b>: At the foot of the Khumbu Icefall; acclimatise slowly.</span></label><label class="ck"><input type="checkbox" data-i="2"> <span><b>Rongbuk, Tibet</b>: View of the north face from the Tibetan side.</span></label><label class="ck"><input type="checkbox" data-i="3"> <span><b>Arun valley, Nepal</b>: The river that cuts straight through the Himalaya, about 75 km east of the summit.</span></label><p style="margin-top:12px"><button onclick="localStorage.removeItem('eu-everest');document.querySelectorAll('.ck input').forEach(x=>x.checked=false)">Reset list</button></p></div>
+
+<h2>Sources</h2><ul><li><a href="https://www.aljazeera.com/news/2020/12/8/mt-everest-nepal-china-announce-revised-height-at-8848-metres">Al Jazeera: Mt Everest, Nepal and China announce revised height (8 Dec 2020)</a></li><li><a href="https://scholarworks.montana.edu/handle/1/10132">Corthouts 2015, Montana State University: the Qomolangma Formation (Ordovician limestone, top ~125 m of Everest)</a></li><li><a href="https://pubs.usgs.gov/gip/dynamic/himalaya.html">USGS, This Dynamic Earth: the Himalaya, two continents collide</a></li><li><a href="https://www.ucl.ac.uk/mathematical-physical-sciences/news/2024/sep/river-pushing-mount-everests-peak">UCL: river pushing Mount Everest’s peak (2024)</a></li><li><a href="https://doi.org/10.1038/s41561-024-01535-w">Han et al. 2024, Nature Geoscience: recent uplift of Chomolungma enhanced by river drainage piracy</a></li><li><a href="https://eos.org/articles/a-pirate-river-may-be-giving-mount-everest-a-boost">Eos: a pirate river may be giving Mount Everest a boost</a></li><li><a href="https://earthquake.usgs.gov/earthquakes/eventpage/us20002926/executive">USGS: M7.8 Gorkha, Nepal earthquake, 25 April 2015</a></li></ul>
+<p>Numbers are rounded; sources differ slightly. The river-capture rebound (15–50 m) is a 2024 estimate that other geologists question.</p>
+<h2>Photos and footage</h2><ul><li>&quot;Arun River of Nepal&quot; by Nirmal Dulal, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), via Wikimedia: https://commons.wikimedia.org/w/index.php?curid=37790898</li><li>&quot;Everest West Ridge, Mount Everest, Himalayas&quot; by Vyacheslav Argenberg, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), via Wikimedia: https://commons.wikimedia.org/w/index.php?curid=125747471</li><li>&quot;Everest, Himalayas&quot; by Vyacheslav Argenberg, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Everest,_Himalayas.jpg</li><li>&quot;Everest, Nuptse, Khumbu Glacier, Nepal, Himalayas&quot; by Vyacheslav Argenberg, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), via Wikimedia: https://commons.wikimedia.org/w/index.php?curid=125747460</li><li>&quot;File:Asaphellus species, intact Trilobite fossils, Early Ordovician Pe&quot;: Daderot, CC0 1.0, via Wikimedia</li><li>&quot;Fossil Trilobite (with cast)&quot;: Gary Todd, CC0, via Wikimedia Commons</li><li>&quot;Haze along the Himalaya (35462)&quot;: NASA images created by Jeff Schmaltz, MODIS Rapid Response, NASA Goddard Space F, Public domain, via Wikimedia Commons</li><li>&quot;Himalayas&quot;: NASA, Public domain, via Wikimedia Commons</li><li>&quot;Insights from Earthquakes in Nepal (23748471726)&quot; by NASA Goddard Space Flight Center from USA, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/), via Wikimedia: https://commons.wikimedia.org/w/index.php?curid=112616241</li><li>&quot;Khumbu Glacier, Khumbu Icefall, Nepal, Asia&quot; by Vyacheslav Argenberg, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), via Wikimedia: https://commons.wikimedia.org/w/index.php?curid=125976476</li><li>&quot;Langtang Valley after earthquake&quot; by Sunny Shrestha, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), via Wikimedia: https://commons.wikimedia.org/w/index.php?curid=58891165</li><li>&quot;Mount Everest from a plane&quot; by Portraits du Monde, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Mount_Everest_from_a_plane.webm</li><li>&quot;Mountains with clouds, Sagarmatha Everest Zone, Nepal, Himalayas&quot; by Vyacheslav Argenberg, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Mountains_with_clouds,_Sagarmatha_Everest_Zone,_Nepal,_Himalayas.jpg</li><li>&quot;NASA ARIA Project Maps Deformation of Earth Surface from Nepal Quake&quot;: NASA/JPL-Caltech/Google Earth (public domain, US government work)</li><li>&quot;Ordovician crinoid fossils from Ristnacrinus and Baltocrinus genuses u&quot; by ErikAbner, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), via Wikimedia: https://commons.wikimedia.org/w/index.php?curid=156468470</li><li>&quot;Sagarmatha Everest Zone, Nepal, Himalayas&quot; by Vyacheslav Argenberg, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Sagarmatha_Everest_Zone,_Nepal,_Himalayas.jpg</li><li>&quot;Snow-capped Himalayan mountains Rasuwa&quot; by Pustam.EGR, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Snow-capped_Himalayan_mountains_Rasuwa.webm</li><li>&quot;Sunset view of Everest&quot; by Nir B. Gurung, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Sunset_view_of_Everest.jpg</li><li>&quot;Surveying Instrument - Kolkata 2017-02-23 5555&quot; by Biswarup Ganguly, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Surveying_Instrument_-_Kolkata_2017-02-23_5555.JPG</li></ul>
+<p>Terrain models, maps and the "3D reconstruction" scenes in the video: original animation by Easy Unfold (elevation: AWS Terrain Tiles / Mapzen, from SRTM and other public sources). <a href="https://www.youtube.com/@EasyUnfold">More explainers on YouTube</a>.</p>
+</main>
+<script>
+function fmt(mm){return mm<10?mm.toFixed(1)+' mm':mm<1000?(mm/10).toFixed(1)+' cm':mm<1e6?(mm/1000).toLocaleString('en',{maximumFractionDigits:2})+' m':(mm/1e6).toLocaleString('en',{maximumFractionDigits:2})+' km'}
+function cmp(mm){const L=[[2,'one coin'],[8.5,'a pencil'],[100,'a smartphone'],[300,'a ruler'],[1800,'an adult'],[30000,'a 10-storey building'],[330000,'the Eiffel Tower']];let b=L[0];for(const x of L)if(mm>=x[0])b=x;const n=mm/b[0];return '≈ '+(n<10?n.toFixed(1):Math.round(n).toLocaleString('en'))+' × '+b[1]}
+function calc(){const y=+document.getElementById('yr').value, r=+document.getElementById('rate').value, now=2026; if(!isFinite(y)||y>now){document.getElementById('out').innerHTML='Pick a year up to '+now+'.';return}
+const yrs=now-y, mm=yrs*r; document.getElementById('bar').style.width=Math.min(100,mm/1800*100)+'%';
+document.getElementById('out').innerHTML='Since '+(y<0?(-y)+' BC':y)+' ('+yrs.toLocaleString('en')+' years) at '+r+' mm a year: Everest is about <b>'+fmt(mm)+'</b> higher ('+cmp(mm)+').'}
+calc();
+const K='eu-everest', st=JSON.parse(localStorage.getItem(K)||'{}');
+document.querySelectorAll('.ck input').forEach(x=>{x.checked=!!st[x.dataset.i];x.onchange=()=>{st[x.dataset.i]=x.checked;localStorage.setItem(K,JSON.stringify(st))}});
+</script>
+</body></html>
