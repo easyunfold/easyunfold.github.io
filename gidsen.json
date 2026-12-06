@@ -1,6 +1,6 @@
 {
  "_uitleg": "Mappen die gidsen.mjs beheert (gidsen, /guides/, aliassen). Niet met de hand aanpassen.",
- "bijgewerkt": "2026-12-05T13:31:08.497Z",
+ "bijgewerkt": "2026-12-06T11:39:06.594Z",
  "mappen": [
   "4x4",
   "agent-loop",
@@ -44,6 +44,8 @@
   "how-to-jump-start-a-car",
   "how-to-reset-a-breaker",
   "hrv",
+  "iceland",
+  "iceland-splitting",
   "install-wall-light",
   "is-glass-a-liquid",
   "jump",

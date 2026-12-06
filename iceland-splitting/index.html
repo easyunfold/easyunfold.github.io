@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Is Iceland Splitting in Two? Iceland Rift Guide (Numbers, Myths, Calculator) · Easy Unfold</title>
+<meta name="description" content="Is Iceland splitting in two? No: the rift builds new land. Key numbers, a calculator for how much wider Iceland has grown since any year, the Sundhnúkur eruption timeline, myths vs facts and a glossary. Free and printable.">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0A0A0A;--paper:#F2F2EE;--volt:#D4FF00;--red:#FF5A4E;--card:#141414;--line:#2a2a2a;--mute:#b9bab0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink);color:var(--paper);font-family:Inter,system-ui,sans-serif;line-height:1.55}
+main{max-width:880px;margin:0 auto;padding:28px 16px 64px}
+a{color:var(--volt)}
+.top{display:flex;align-items:center;gap:10px;font:700 13px 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--volt);text-decoration:none}
+h1,h2{font-family:Archivo,sans-serif;font-weight:900;line-height:.98;letter-spacing:-.01em}
+h1{font-size:clamp(36px,8vw,64px);margin:22px 0 14px}
+h1 span,h2 span{color:var(--volt)}
+h2{font-size:clamp(28px,5vw,40px);margin:56px 0 14px}
+h3{font-family:Archivo,sans-serif;font-weight:900;font-size:24px;margin:0 0 8px;line-height:1.05}
+.lead{font-size:19px;color:#d9dad2;max-width:680px}
+.video{position:relative;padding-top:56.25%;margin:26px 0 8px;border-radius:14px;overflow:hidden;background:#111;border:1px solid var(--line)}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.toc a{font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;padding:8px 12px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--paper)}
+.answer{margin:30px 0 0;padding:22px 24px;border-left:4px solid var(--volt);background:var(--card);border-radius:0 14px 14px 0}
+.box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;margin-top:16px;min-width:0}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end}
+.row label{display:flex;flex-direction:column;gap:6px;font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);flex:1 1 150px;min-width:0}
+input[type=number],select{min-width:0;width:100%;font:600 18px Inter,sans-serif;padding:10px 12px;border-radius:10px;border:1px solid #444;background:#0d0d0d;color:var(--paper)}
+.out{margin-top:16px;padding:16px;border-radius:12px;background:#0d0d0d;border:1px solid #333;min-height:70px}
+.big{font:900 54px Archivo,sans-serif;color:var(--volt);line-height:1}
+.scale{position:relative;height:16px;border-radius:9px;background:#2a2f28;margin:26px 0 30px}
+.scale i{position:absolute;top:0;height:100%;border-radius:9px;background:var(--volt);opacity:.55}
+.scale b{position:absolute;top:-10px;width:4px;height:36px;background:var(--paper);border-radius:2px}
+.scale span{position:absolute;top:24px;font:700 11px 'JetBrains Mono',monospace;color:var(--mute);transform:translateX(-50%)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:16px}
+.grid .box{margin:0}
+.blocks{display:flex;align-items:flex-end;gap:4px;height:120px;margin-top:14px}
+.blocks div{border-radius:6px 6px 0 0;font:700 11px 'JetBrains Mono',monospace;color:var(--ink);display:flex;align-items:flex-start;justify-content:center;padding-top:4px;min-width:0}
+.weeks{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-top:14px}
+.weeks label{display:flex;gap:10px;align-items:center;background:#0d0d0d;border:1px solid var(--line);border-radius:10px;padding:10px 12px;cursor:pointer;font-size:15px}
+.weeks input{width:22px;height:22px;accent-color:var(--volt);flex:0 0 22px}
+.weeks input:checked+span{opacity:.5;text-decoration:line-through}
+.bar{height:8px;background:#222;border-radius:9px;margin-top:12px;overflow:hidden}.bar i{display:block;height:100%;background:var(--volt);width:0}
+button{font:700 13px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;background:transparent;color:var(--paper);border:1px solid #444;border-radius:999px;padding:10px 14px;cursor:pointer;margin:6px 6px 0 0}
+button:hover{border-color:var(--volt);color:var(--volt)}
+.warn{border:2px solid var(--red);border-radius:14px;padding:16px 18px;margin-top:16px;background:#1d0e0d}
+.warn b{color:var(--red)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+.tw{overflow-x:auto}
+td,th{text-align:left;padding:10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+svg.tr{width:100%;height:auto;margin-top:12px;border-radius:12px;background:#0d0d0d;border:1px solid #333}
+footer{margin-top:60px;color:var(--mute);font-size:14px}
+footer li{margin-bottom:6px;overflow-wrap:anywhere}
+@media print{
+  body{background:#fff;color:#000} .video,.toc,button,.noprint{display:none!important}
+  .box,.answer,.weeks label{background:#fff;border-color:#999;color:#000} .lead{color:#333}
+  h1 span,h2 span,a,.big{color:#000} .warn{background:#fff} .out{background:#fff;color:#000;border-color:#999}
+  input[type=number],select{background:#fff;color:#000} h2{margin-top:28px} .box{page-break-inside:avoid} footer,footer a{color:#222!important}
+  .blocks div{border:1px solid #000}
+}
+
+.row input,.row select{min-width:0;width:100%;box-sizing:border-box}
+.grid .box,.mf .box{min-width:0}
+.big{font:900 56px Archivo,sans-serif;color:var(--volt);line-height:1}
+.steps{padding-left:0}
+.steps li{list-style:none;margin:10px 0;display:flex;gap:12px;align-items:flex-start}
+.steps input{transform:scale(1.4);margin-top:5px;flex:0 0 auto}
+.steps b{color:var(--volt)}
+.steps .done{opacity:.55;text-decoration:line-through}
+.mf{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:16px}
+.mf .box{margin:0}.mf .m{color:var(--red);font-weight:700}
+.starwrap{display:flex;gap:20px;flex-wrap:wrap;align-items:center}
+.starwrap svg{width:260px;max-width:100%;height:auto}
+.card{border:2px dashed #8E9B88;border-radius:14px;padding:18px;margin-top:16px}
+.card ol{margin:8px 0 0 18px;padding:0}.card li{margin:4px 0}
+.printonly{display:none}
+@media print{.noprint,.video{display:none!important}.printonly{display:block!important}.card{border-color:#444;break-inside:avoid}.box{break-inside:avoid}.steps input{transform:none}.big{color:#222!important}}
+
+.aps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:8px;margin-top:10px}
+.ap{display:flex;gap:10px;align-items:center;border:1px solid #3c4a36;border-radius:10px;padding:10px 12px;min-width:0}
+.ap i{margin-left:auto;font-style:normal;color:#8E9B88;font-family:'JetBrains Mono',monospace;font-size:12px;white-space:nowrap}
+.bar{height:26px;border-radius:8px;background:#141a12;border:1px solid #3c4a36;position:relative;overflow:hidden;margin-top:14px}
+.bar b{position:absolute;left:0;top:0;bottom:0;background:var(--volt)}
+.bar s{position:absolute;top:-4px;bottom:-4px;width:3px;background:#F2F2EE}
+.q{margin:10px 0}.q button{margin:4px 6px 4px 0}
+@media print{.bar b{background:#888!important}}
+
+.nms{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.nm{background:#141414;border:1px solid #2a2a2a;border-radius:12px;padding:14px} .nm .big{font:900 30px Archivo,sans-serif;color:#D4FF00}
+.ck{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.ck input{width:22px;height:22px;accent-color:#D4FF00;flex:0 0 auto;margin-top:2px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center} .row input{min-width:0;width:140px;padding:10px;border-radius:8px;border:2px solid #2a2a2a;background:#141414;color:inherit;font:600 18px Inter,sans-serif}
+.out{margin-top:12px;font-size:18px} .out b{color:#D4FF00}
+ol.er{columns:2;padding-left:20px} ol.er li{list-style:none;margin:4px 0}
+table{width:100%;border-collapse:collapse} td{padding:10px;border-bottom:1px solid var(--line);vertical-align:top}
+.tw{overflow-x:auto}
+@media (max-width:520px){ol.er{columns:1}}
+@media print{body{background:#fff;color:#000} .box,.answer,.out,.nm{background:#fff;color:#000;border-color:#999} .nm .big,.out b{color:#000} a{color:#000} .video,.toc,button{display:none} h1 span,h2 span,.big{color:#000} .nm{break-inside:avoid}}
+</style>
+</head>
+<body><main>
+<a class="top" href="https://www.youtube.com/@EasyUnfold">EASY UNFOLD · EARTH’S HIDDEN SECRETS #5</a>
+<h1>Is Iceland Splitting in Two? <span>The Rift Guide</span></h1>
+<p class="lead">Iceland sits on the crack where two plates pull apart. It looks like the island is breaking, but that crack is how Iceland was made. Here are the numbers, a calculator, the eruption timeline and the myths, in one page you can keep.</p>
+
+<div class="toc"><a href="#nums">Key numbers</a><a href="#calc">Calculator</a><a href="#time">Eruptions</a><a href="#myths">Myths</a><a href="#words">Words</a><a href="#see">Where to see it</a></div>
+<div class="answer"><b>The short answer:</b> no. The North American and Eurasian plates pull apart across Iceland by about 2 cm a year, but magma keeps filling the gap with brand-new crust. The island grows from the middle. Thick crust, most likely made by a hot spot, keeps it high above the sea.</div>
+
+<h2 id="nums">Key <span>numbers</span></h2>
+<div class="nms"><div class="nm"><div class="big">≈ 2 cm</div><div>a year: how fast the North American and Eurasian plates pull apart across Iceland (long-term average)</div></div><div class="nm"><div class="big">≈ 16,000 km</div><div>length of the Mid-Atlantic Ridge, almost all of it under water</div></div><div class="nm"><div class="big">6–7 km</div><div>thickness of normal ocean crust</div></div><div class="nm"><div class="big">up to ≈ 40 km</div><div>thickness of the crust under central Iceland</div></div><div class="nm"><div class="big">≈ 70 m</div><div>how much wider the Thingvellir valley has grown in about 10,000 years</div></div><div class="nm"><div class="big">up to ≈ 8 m</div><div>how far the ground opened near Krafla, 1975–1984: centuries of stretching in a few years</div></div><div class="nm"><div class="big">≈ 15 km</div><div>length of the magma-filled crack (dike) under Grindavík, 10 November 2023</div></div><div class="nm"><div class="big">≈ 16 million years</div><div>age of Iceland’s oldest rocks, in the far west and far east</div></div></div>
+
+<h2 id="calc">How much wider <span>since…?</span></h2>
+<div class="box"><p>Type a year (your birth year, a trip, a historic date) and see how much wider Iceland has grown since then, at the average rate of about 2 cm a year.</p>
+<div class="row"><input id="yr" type="number" inputmode="numeric" value="2000" min="-20000" max="2026" aria-label="Year"><button onclick="calc()">Calculate</button></div>
+<div class="out" id="out"></div>
+<p style="font-size:14px;margin-top:10px">Average only: in reality the ground stretches for years and then snaps by metres at once. Settlers held the first Althing at Thingvellir in 930 AD: try it.</p></div>
+
+<h2 id="time">Eruptions on the <span>Sundhnúkur crater row</span></h2>
+<div class="box"><p>Just north of Grindavík. A magma-filled crack pushed in under the town on 10 November 2023; the first eruption followed five weeks later.</p><ol class="er"><li><b>#1</b> 18 Dec 2023</li><li><b>#2</b> 14 Jan 2024</li><li><b>#3</b> 8 Feb 2024</li><li><b>#4</b> 16 Mar 2024</li><li><b>#5</b> 29 May 2024</li><li><b>#6</b> 22 Aug 2024</li><li><b>#7</b> 20 Nov 2024</li><li><b>#8</b> 1 Apr 2025</li><li><b>#9</b> 16 Jul – 5 Aug 2025</li></ol>
+<p style="font-size:14px">Late 2026: magma is building up again under Svartsengi, and the Icelandic Meteorological Office says a new intrusion or eruption is likely, with short warning.</p></div>
+
+<h2 id="myths">Myths vs <span>facts</span></h2>
+<div class="box tw"><table><tr><td>Iceland is splitting in two and will become two islands.</td><td>No. Every time the plates pull apart, magma fills the gap with new crust. Iceland grows from the middle, like a conveyor belt running in two directions.</td></tr><tr><td>At Silfra, divers touch two continents.</td><td>Not quite. The plates here are oceanic, and the boundary is a band of cracks kilometres wide. Silfra is one crack inside that band.</td></tr><tr><td>The plates move smoothly, 2 cm every year.</td><td>Only on average. The rock stretches for years, then snaps: metres at once (Krafla 1975–84), then decades of near-calm.</td></tr><tr><td>The rift is one single crack.</td><td>It is a zone of many parallel cracks, and the motion is shared between several rift zones across Iceland.</td></tr><tr><td>Iceland sticks out of the ocean because the ridge is higher there.</td><td>Iceland’s crust is much thicker (up to about 40 km). Thick crust floats higher, like a thick block of wood. Most geologists think a hot spot under Iceland made that extra rock (this is still debated).</td></tr></table></div>
+
+<h2 id="words">Words you <span>need</span></h2>
+<div class="box tw"><table><tr><td><b>Plate</b></td><td>A huge slab of Earth’s outer shell. Iceland sits where the North American and Eurasian plates meet.</td></tr><tr><td><b>Mid-Atlantic Ridge</b></td><td>A 16,000 km mountain range on the ocean floor where two plates pull apart.</td></tr><tr><td><b>Rift</b></td><td>The crack zone where two plates pull apart. In Iceland you can see it on land.</td></tr><tr><td><b>Graben (rift valley)</b></td><td>A strip of ground that drops down between two faults as they move apart, like Thingvellir.</td></tr><tr><td><b>Dike</b></td><td>A wall of rock that forms when magma pushes into a crack and hardens.</td></tr><tr><td><b>Hot spot (mantle plume)</b></td><td>A column of unusually hot rock rising from deep in the mantle. It melts extra rock, which makes Iceland’s crust thick.</td></tr></table></div>
+
+<h2 id="see">Where to <span>see the rift</span></h2>
+<div class="box"><label class="ck"><input type="checkbox" data-i="0"> <span><b>Thingvellir National Park</b>: Walk through the rift valley between the walls of Almannagjá.</span></label><label class="ck"><input type="checkbox" data-i="1"> <span><b>Silfra fissure</b>: A water-filled crack at Thingvellir; snorkelling and diving only with a licensed operator.</span></label><label class="ck"><input type="checkbox" data-i="2"> <span><b>Krafla and Leirhnjúkur (north Iceland)</b>: Lava fields from the Krafla Fires, 1975–1984.</span></label><label class="ck"><input type="checkbox" data-i="3"> <span><b>Reykjanes Peninsula</b>: Where the ridge comes ashore. Active eruption area: check the Icelandic Meteorological Office and safetravel.is before you go.</span></label><p style="margin-top:12px"><button onclick="localStorage.removeItem('eu-iceland');document.querySelectorAll('.ck input').forEach(x=>x.checked=false)">Reset list</button></p></div>
+
+<h2>Sources</h2><ul><li><a href="https://www.thingvellir.is/en/education/nature/tectonic-movements/">Thingvellir National Park: tectonic movements</a></li><li><a href="https://www.thingvellir.is/en/education/nature/silfra/">Thingvellir National Park: Silfra</a></li><li><a href="https://pubs.usgs.gov/gip/dynamic/Thingvellir.html">USGS, This Dynamic Earth: Thingvellir</a></li><li><a href="https://ui.adsabs.harvard.edu/abs/2016JGRB..121..321I">Islam et al. 2016, JGR Solid Earth (Thingvellir GPS)</a></li><li><a href="https://pubs.usgs.gov/publication/70024430">Allen et al. 2002, JGR (Iceland crustal thickness, plume)</a></li><li><a href="https://www.eurekalert.org/news-releases/1033322">Sigmundsson et al. 2024, Science (Grindavík dike)</a></li><li><a href="https://en.vedur.is/about-imo/news/ground-uplift-and-magma-accumulation-continue-beneath-svartsengi">Icelandic Meteorological Office: magma accumulation beneath Svartsengi</a></li><li><a href="https://grapevine.is/news/2025/07/16/eruption-has-begun-on-reykjanes-peninsula/">Reykjavík Grapevine: ninth eruption on the Sundhnúkur crater row</a></li><li><a href="https://volcano.si.edu/volcano.cfm?vn=373080">Smithsonian Global Volcanism Program: Krafla</a></li><li><a href="https://authors.library.caltech.edu/36304">Hollingsworth et al., Caltech: Krafla rifting</a></li><li><a href="https://earthobservatory.nasa.gov/images/85031/growth-of-the-holuhraun-lava-field">NASA Earth Observatory: Holuhraun lava field</a></li><li><a href="https://ni.is/en/jord">Icelandic Institute of Natural History: geology</a></li></ul>
+<p>Numbers are rounded; sources differ slightly (for example 1.8 to 2.5 cm a year for the spreading rate). Whether a deep mantle plume sits under Iceland is still debated.</p>
+<h2>Photos and footage</h2><ul><li>&quot;2023 Grindavik eruption&quot; by Halldór Björnsson / Icelandic Meteorological Office, attribution, via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:2023_Grindavik_eruption.jpg</li><li>&quot;Cañón Silfra, Parque Nacional de Þingvellir, Suðurland, Islandia, 2014-08-16, DD 054&quot; by Diego Delso, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Ca%C3%B1%C3%B3n_Silfra,_Parque_Nacional_de_%C3%9Eingvellir,_Su%C3%B0urland,_Islandia,_2014-08-16,_DD_054.JPG</li><li>&quot;Eldgos 29 maí 2024&quot; by Steinninn, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Eldgos_29_ma%C3%AD_2024.webm</li><li>&quot;Grindavik Iceland&quot; by Swedrone, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Grindavik_Iceland.webm</li><li>&quot;Grindavik eruption 14 januar 2024&quot; by Veðurstofa Íslands, attribution, via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Grindavik_eruption_14_januar_2024.jpg</li><li>&quot;Holuhraun Natural Color OLI Landsat 8&quot; by Operational Land Imager (NASA/USGS), public domain, via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Holuhraun_Natural_Color_OLI_Landsat_8.jpg</li><li>&quot;Krafla @ Leirhnjúkur 01&quot; by Rémih, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Krafla_@_Leirhnj%C3%BAkur_01.jpg</li><li>&quot;Panoramic view of Þingvellir (Thingvellir)&quot; by CaptainOates, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Panoramic_view_of_%C3%9Eingvellir_(Thingvellir).webm</li><li>&quot;Reykjanes Peninsula Eruption, Iceland - November 24th, 2024 (54160954317)&quot; by Pierre Markuse, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0), cropped, via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Reykjanes_Peninsula_Eruption,_Iceland_-_November_24th,_2024_(54160954317).jpg</li><li>&quot;Silfra tectonic plates landscape&quot; by Delahanty, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Silfra_tectonic_plates_landscape.jpg</li><li>&quot;Wulkan Volcano Iceland Islandia Geldingadalir Geldingadalur Fagradalsf&quot; by Peter Peter, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Wulkan_Volcano_Iceland_Islandia_Geldingadalir_Geldingadalur_Fagradalsfjall_Eruption_2021_Drone.webm</li><li>&quot;Þingvellir, Almannagjá 01&quot; by Syrio, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:%C3%9Eingvellir,_Almannagj%C3%A1_01.jpg</li></ul>
+<p>Globe, maps, cross-sections and the "3D reconstruction" scenes in the video: original animation by Easy Unfold (maps: NASA Blue Marble and NOAA ETOPO1, public domain). <a href="https://www.youtube.com/@EasyUnfold">More explainers on YouTube</a>.</p>
+</main>
+<script>
+function calc(){const y=+document.getElementById('yr').value, now=2026; if(!isFinite(y)||y>now){document.getElementById('out').innerHTML='Pick a year up to '+now+'.';return}
+const yrs=now-y, cm=yrs*2, txt=cm<100?cm.toFixed(0)+' cm':cm<100000?(cm/100).toLocaleString('en',{maximumFractionDigits:1})+' m':(cm/100000).toLocaleString('en',{maximumFractionDigits:2})+' km';
+document.getElementById('out').innerHTML='Since '+(y<0?(-y)+' BC':y)+' ('+yrs.toLocaleString('en')+' years): Iceland is about <b>'+txt+'</b> wider.'}
+calc();
+const K='eu-iceland', st=JSON.parse(localStorage.getItem(K)||'{}');
+document.querySelectorAll('.ck input').forEach(x=>{x.checked=!!st[x.dataset.i];x.onchange=()=>{st[x.dataset.i]=x.checked;localStorage.setItem(K,JSON.stringify(st))}});
+</script>
+</body></html>
