@@ -1,6 +1,6 @@
 {
  "_uitleg": "Mappen die gidsen.mjs beheert (gidsen, /guides/, aliassen). Niet met de hand aanpassen.",
- "bijgewerkt": "2026-12-06T16:10:58.500Z",
+ "bijgewerkt": "2026-12-06T20:24:04.422Z",
  "mappen": [
   "4x4",
   "agent-loop",
@@ -73,6 +73,8 @@
   "rubiks-cube",
   "rubikscube",
   "sahara",
+  "tie",
+  "tie-a-tie",
   "tire",
   "toilet-running",
   "tripped-breaker",
