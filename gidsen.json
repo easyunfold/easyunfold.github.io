@@ -1,6 +1,6 @@
 {
  "_uitleg": "Mappen die gidsen.mjs beheert (gidsen, /guides/, aliassen). Niet met de hand aanpassen.",
- "bijgewerkt": "2026-12-06T20:24:04.422Z",
+ "bijgewerkt": "2026-12-07T07:11:18.537Z",
  "mappen": [
   "4x4",
   "agent-loop",
@@ -17,6 +17,8 @@
   "change-a-tire",
   "console-sales",
   "consoles",
+  "contactless",
+  "contactless-payment",
   "cube",
   "echolocation",
   "everest",
@@ -73,6 +75,7 @@
   "rubiks-cube",
   "rubikscube",
   "sahara",
+  "tap-to-pay",
   "tie",
   "tie-a-tie",
   "tire",
