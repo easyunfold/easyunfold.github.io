@@ -1,6 +1,6 @@
 {
  "_uitleg": "Mappen die gidsen.mjs beheert (gidsen, /guides/, aliassen). Niet met de hand aanpassen.",
- "bijgewerkt": "2026-12-07T10:16:13.437Z",
+ "bijgewerkt": "2026-12-07T10:40:29.223Z",
  "mappen": [
   "4x4",
   "agent-loop",
@@ -24,6 +24,7 @@
   "echolocation",
   "everest",
   "everest-growth",
+  "fingers-wrinkle",
   "flat-tire",
   "flat-tire-checklist",
   "gfci",
@@ -65,6 +66,7 @@
   "poker",
   "poker-hands",
   "pokerhands",
+  "pruney-fingers",
   "pulse",
   "radiator-not-heating",
   "repressurise-boiler",
@@ -98,6 +100,7 @@
   "what-is-the-vagus-nerve",
   "what-is-zone-2",
   "why-are-people-left-handed",
+  "wrinkly-fingers",
   "zealandia",
   "zone-2",
   "zone-2-calculator",
