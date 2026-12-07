@@ -1,7 +1,8 @@
 {
  "_uitleg": "Mappen die gidsen.mjs beheert (gidsen, /guides/, aliassen). Niet met de hand aanpassen.",
- "bijgewerkt": "2026-12-07T10:40:29.223Z",
+ "bijgewerkt": "2026-12-07T12:15:32.213Z",
  "mappen": [
+  "2x2",
   "4x4",
   "agent-loop",
   "agents",
@@ -25,6 +26,7 @@
   "everest",
   "everest-growth",
   "fingers-wrinkle",
+  "fitted-sheet",
   "flat-tire",
   "flat-tire-checklist",
   "gfci",
@@ -78,6 +80,7 @@
   "rubiks-cube",
   "rubikscube",
   "sahara",
+  "solve-2x2",
   "tap-to-pay",
   "tie",
   "tie-a-tie",

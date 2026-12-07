@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How to Solve a 2x2 Rubik's Cube: Beginner Cheat Sheet (3 Steps, 3 Patterns) · Easy Unfold</title>
+<meta name="description" content="Solve a 2x2 Rubik's Cube in three steps with three short patterns: R U R' U' for the white layer, U R U' L' U R' U' L to put the yellow corners in their spots, R' D' R D to twist them. Every move in plain words, a step-2 checker, a step-3 counter, common mistakes and a printable cheat sheet.">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0A0A0A;--paper:#F2F2EE;--volt:#D4FF00;--red:#FF5A4E;--card:#141414;--line:#2a2a2a;--mute:#b9bab0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink);color:var(--paper);font-family:Inter,system-ui,sans-serif;line-height:1.55}
+main{max-width:880px;margin:0 auto;padding:28px 16px 64px}
+a{color:var(--volt)}
+.top{display:flex;align-items:center;gap:10px;font:700 13px 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--volt);text-decoration:none}
+h1,h2{font-family:Archivo,sans-serif;font-weight:900;line-height:.98;letter-spacing:-.01em}
+h1{font-size:clamp(36px,8vw,64px);margin:22px 0 14px}
+h1 span,h2 span{color:var(--volt)}
+h2{font-size:clamp(28px,5vw,40px);margin:56px 0 14px}
+h3{font-family:Archivo,sans-serif;font-weight:900;font-size:24px;margin:0 0 8px;line-height:1.05}
+.lead{font-size:19px;color:#d9dad2;max-width:680px}
+.video{position:relative;padding-top:56.25%;margin:26px 0 8px;border-radius:14px;overflow:hidden;background:#111;border:1px solid var(--line)}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.toc a{font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;padding:8px 12px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--paper)}
+.answer{margin:30px 0 0;padding:22px 24px;border-left:4px solid var(--volt);background:var(--card);border-radius:0 14px 14px 0}
+.box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;margin-top:16px;min-width:0}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end}
+.row label{display:flex;flex-direction:column;gap:6px;font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);flex:1 1 150px;min-width:0}
+input[type=number],select{min-width:0;width:100%;font:600 18px Inter,sans-serif;padding:10px 12px;border-radius:10px;border:1px solid #444;background:#0d0d0d;color:var(--paper)}
+.out{margin-top:16px;padding:16px;border-radius:12px;background:#0d0d0d;border:1px solid #333;min-height:70px}
+.big{font:900 54px Archivo,sans-serif;color:var(--volt);line-height:1}
+.scale{position:relative;height:16px;border-radius:9px;background:#2a2f28;margin:26px 0 30px}
+.scale i{position:absolute;top:0;height:100%;border-radius:9px;background:var(--volt);opacity:.55}
+.scale b{position:absolute;top:-10px;width:4px;height:36px;background:var(--paper);border-radius:2px}
+.scale span{position:absolute;top:24px;font:700 11px 'JetBrains Mono',monospace;color:var(--mute);transform:translateX(-50%)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:16px}
+.grid .box{margin:0}
+.blocks{display:flex;align-items:flex-end;gap:4px;height:120px;margin-top:14px}
+.blocks div{border-radius:6px 6px 0 0;font:700 11px 'JetBrains Mono',monospace;color:var(--ink);display:flex;align-items:flex-start;justify-content:center;padding-top:4px;min-width:0}
+.weeks{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-top:14px}
+.weeks label{display:flex;gap:10px;align-items:center;background:#0d0d0d;border:1px solid var(--line);border-radius:10px;padding:10px 12px;cursor:pointer;font-size:15px}
+.weeks input{width:22px;height:22px;accent-color:var(--volt);flex:0 0 22px}
+.weeks input:checked+span{opacity:.5;text-decoration:line-through}
+.bar{height:8px;background:#222;border-radius:9px;margin-top:12px;overflow:hidden}.bar i{display:block;height:100%;background:var(--volt);width:0}
+button{font:700 13px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;background:transparent;color:var(--paper);border:1px solid #444;border-radius:999px;padding:10px 14px;cursor:pointer;margin:6px 6px 0 0}
+button:hover{border-color:var(--volt);color:var(--volt)}
+.warn{border:2px solid var(--red);border-radius:14px;padding:16px 18px;margin-top:16px;background:#1d0e0d}
+.warn b{color:var(--red)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+.tw{overflow-x:auto}
+td,th{text-align:left;padding:10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+svg.tr{width:100%;height:auto;margin-top:12px;border-radius:12px;background:#0d0d0d;border:1px solid #333}
+footer{margin-top:60px;color:var(--mute);font-size:14px}
+footer li{margin-bottom:6px;overflow-wrap:anywhere}
+@media print{
+  body{background:#fff;color:#000} .video,.toc,button,.noprint{display:none!important}
+  .box,.answer,.weeks label{background:#fff;border-color:#999;color:#000} .lead{color:#333}
+  h1 span,h2 span,a,.big{color:#000} .warn{background:#fff} .out{background:#fff;color:#000;border-color:#999}
+  input[type=number],select{background:#fff;color:#000} h2{margin-top:28px} .box{page-break-inside:avoid} footer,footer a{color:#222!important}
+  .blocks div{border:1px solid #000}
+}
+
+.row input,.row select{min-width:0;width:100%;box-sizing:border-box}
+.grid .box,.mf .box{min-width:0}
+.big{font:900 56px Archivo,sans-serif;color:var(--volt);line-height:1}
+.steps{padding-left:0}
+.steps li{list-style:none;margin:10px 0;display:flex;gap:12px;align-items:flex-start}
+.steps input{transform:scale(1.4);margin-top:5px;flex:0 0 auto}
+.steps b{color:var(--volt)}
+.steps .done{opacity:.55;text-decoration:line-through}
+.mf{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:16px}
+.mf .box{margin:0}.mf .m{color:var(--red);font-weight:700}
+.starwrap{display:flex;gap:20px;flex-wrap:wrap;align-items:center}
+.starwrap svg{width:260px;max-width:100%;height:auto}
+.card{border:2px dashed #8E9B88;border-radius:14px;padding:18px;margin-top:16px}
+.card ol{margin:8px 0 0 18px;padding:0}.card li{margin:4px 0}
+.printonly{display:none}
+@media print{.noprint,.video{display:none!important}.printonly{display:block!important}.card{border-color:#444;break-inside:avoid}.box{break-inside:avoid}.steps input{transform:none}.big{color:#222!important}}
+
+.aps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:8px;margin-top:10px}
+.ap{display:flex;gap:10px;align-items:center;border:1px solid #3c4a36;border-radius:10px;padding:10px 12px;min-width:0}
+.ap i{margin-left:auto;font-style:normal;color:#8E9B88;font-family:'JetBrains Mono',monospace;font-size:12px;white-space:nowrap}
+.bar{height:26px;border-radius:8px;background:#141a12;border:1px solid #3c4a36;position:relative;overflow:hidden;margin-top:14px}
+.bar b{position:absolute;left:0;top:0;bottom:0;background:var(--volt)}
+.bar s{position:absolute;top:-4px;bottom:-4px;width:3px;background:#F2F2EE}
+.q{margin:10px 0}.q button{margin:4px 6px 4px 0}
+@media print{.bar b{background:#888!important}}
+
+.ck{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.ck input{width:22px;height:22px;accent-color:#D4FF00;flex:0 0 auto;margin-top:2px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center} .row input,.row select{min-width:0;width:170px;padding:10px;border-radius:8px;border:2px solid #2a2a2a;background:#141414;color:inherit;font:600 18px Inter,sans-serif}
+.out{margin-top:12px;font-size:18px;line-height:1.5} .out b{color:#D4FF00}
+table{width:100%;border-collapse:collapse} td{padding:10px;border-bottom:1px solid var(--line);vertical-align:top} th{text-align:left;padding:10px;font:700 13px 'JetBrains Mono',monospace;letter-spacing:1px;color:#D4FF00;border-bottom:2px solid #2a2a2a}
+.tw{overflow-x:auto} small{opacity:.75}
+.cheat{border:2px solid #D4FF00;border-radius:14px;padding:16px}
+@media print{body{background:#fff;color:#000} .box,.answer,.out,.cheat{background:#fff;color:#000;border-color:#999} .out b,th{color:#000} a{color:#000} .video,.toc,button{display:none} h1 span,h2 span{color:#000} input,select{background:#fff!important;color:#000!important;border:1px solid #999!important} .cheat,tr{break-inside:avoid}}
+select{width:100%;min-width:0;font:inherit;padding:12px;border-radius:10px;background:#141716;color:#F2F2EE;border:2px solid #3b4436;margin-top:8px} .cnt{display:flex;gap:10px;align-items:center;flex-wrap:wrap} .cnt b{font-size:28px;min-width:2ch} @media print{.box,.cheat,table,tr{break-inside:auto!important} h2{break-after:avoid} select,button{display:none}}
+</style>
+</head>
+<body><main>
+<a class="top" href="https://www.youtube.com/@EasyUnfold">EASY UNFOLD · RUBIK'S CUBE &amp; PUZZLES</a>
+<h1>Solve a 2x2: <span>3 steps, 3 patterns</span></h1>
+<p class="lead">The beginner method from the video on one page. Print it, keep it next to your cube, and tick off the steps as you go.</p>
+
+<div class="toc"><a href="#patterns">The 3 patterns</a><a href="#moves">Read a move</a><a href="#steps">The steps</a><a href="#check">Step 2 checker</a><a href="#count">Step 3 counter</a><a href="#mistakes">Mistakes</a><a href="#facts">Facts</a><a href="#words">Words</a><a href="easy-unfold-solve-2x2-cheat-sheet.pdf" download>Download PDF</a></div>
+<div class="answer"><b>The short answer:</b> a 2x2 has no centers, so the first white corner you place becomes your center: every other piece just has to match it. Build the white layer with R U R' U', put the yellow corners in their spots with U R U' L' U R' U' L, then twist them with R' D' R D. Hold the cube with white on the bottom the whole time.</div>
+
+<h2 id="patterns">The three <span>patterns</span></h2>
+<div class="box tw"><table><tr><td><b>Step 1</b></td><td><code style="font-family:JetBrains Mono,monospace;font-size:20px;color:#D4FF00;white-space:nowrap">R U R&#x27; U&#x27;</code><br>Right up, top left, right down, top right<br><span style="font-size:15px">Repeat until the corner drops in, white facing down.</span></td></tr><tr><td><b>Step 2</b></td><td><code style="font-family:JetBrains Mono,monospace;font-size:20px;color:#D4FF00;white-space:nowrap">U R U&#x27; L&#x27; U R&#x27; U&#x27; L</code><br>Top left, right up, top right, left up, top left, right down, top right, left down<br><span style="font-size:15px">One correct corner at the front right first.</span></td></tr><tr><td><b>Step 3</b></td><td><code style="font-family:JetBrains Mono,monospace;font-size:20px;color:#D4FF00;white-space:nowrap">R&#x27; D&#x27; R D</code><br>Right down, bottom left, right up, bottom right<br><span style="font-size:15px">Repeat until yellow is on top. Only the top turns between corners.</span></td></tr></table></div>
+
+<h2 id="moves">How to <span>read a move</span></h2>
+<div class="box tw"><p>Hold the cube with one side facing you. A letter is a side; a dash (prime) means the other way.</p><table><tr><td><b style="font-family:JetBrains Mono,monospace">R</b></td><td>Right side turns up (the front of the right side moves up).</td></tr><tr><td><b style="font-family:JetBrains Mono,monospace">R&#x27;</b></td><td>Right side turns down.</td></tr><tr><td><b style="font-family:JetBrains Mono,monospace">U</b></td><td>Top turns to the left (the front of the top moves left).</td></tr><tr><td><b style="font-family:JetBrains Mono,monospace">U&#x27;</b></td><td>Top turns to the right.</td></tr><tr><td><b style="font-family:JetBrains Mono,monospace">L</b></td><td>Left side turns down (its front edge drops).</td></tr><tr><td><b style="font-family:JetBrains Mono,monospace">L&#x27;</b></td><td>Left side turns up (its front edge rises).</td></tr><tr><td><b style="font-family:JetBrains Mono,monospace">D</b></td><td>Bottom turns to the right (its front slides right).</td></tr><tr><td><b style="font-family:JetBrains Mono,monospace">D&#x27;</b></td><td>Bottom turns to the left (its front slides left).</td></tr></table></div>
+
+<h2 id="steps">The steps, <span>in order</span></h2>
+<div class="cheat"><p>Tick them off as you go.</p><label class="ck"><input type="checkbox" data-k="s0"> <span><b>Step 1 · The white layer</b>: Find a white corner and hold it at the bottom, white facing down: that is your anchor. For each next white corner: find the spot where its side colors line up with the anchor, turn the whole cube so that spot is at the front right, on the bottom. Turn only the top until the corner is right above it. Then repeat R U R&#x27; U&#x27; until it drops in with white facing down (1, 3 or 5 times).</span></label><label class="ck"><input type="checkbox" data-k="s1"> <span><b>Step 2 · Yellow corners into their spots</b>: Turn the top until exactly one corner is in its spot (yellow plus the two side colors below it; it may still be twisted). Hold that corner at the front right and do U R U&#x27; L&#x27; U R&#x27; U&#x27; L. Not all four in their spots yet? Keep the same corner at the front right and do it again.</span></label><label class="ck"><input type="checkbox" data-k="s2"> <span><b>Step 3 · Twist the yellow corners</b>: Turn the top until a twisted corner is at the front right. Repeat R&#x27; D&#x27; R D until that corner shows yellow on top (2 or 4 times). The rest of the cube looks broken: that is normal. Turn only the top to bring the next twisted corner to the front right and repeat. Never turn the whole cube in this step. At the end, turn the top until it lines up.</span></label><p style="margin-top:12px"><button onclick="clearK('s')">Clear</button></p></div>
+
+<h2 id="check">Step 2 <span>checker</span></h2>
+<div class="box"><p>Turn only the top through all four positions. A corner is in its spot when its colors are yellow plus the two side colors below it (twisted is fine). What do you find?</p>
+<select id="cnt2" aria-label="How many corners are in their spots?"><option value="">Choose…</option><option value="1">A position with exactly one in its spot</option><option value="4">A position with all four in their spots</option><option value="0">Never exactly one (only none or two)</option></select>
+<div class="out" id="out2"></div></div>
+
+<h2 id="count">Step 3 <span>counter</span></h2>
+<div class="box"><p>Tap once after every R' D' R D. Each twisted corner needs 2 or 4 rounds; then turn only the top to the next one.</p>
+<div class="cnt"><button onclick="tik(1)">+1 round</button><b id="rnd">0</b><button onclick="tik(-99)">Next corner</button><span id="rmsg"></span></div></div>
+
+<h2 id="mistakes">Mistakes that <span>trip people up</span></h2>
+<div class="box tw"><table><tr><td><b>Checking only the white</b></td><td>In step 1 every white corner needs its two side colors to pair up with its neighbours, not just white on the bottom. Otherwise steps 2 and 3 cannot work.</td></tr><tr><td><b>A white corner stuck in the bottom</b></td><td>Wrong spot or twisted? Hold that spot at the front right and do R U R&#x27; U&#x27; once. The corner pops up to the top; insert it like any other.</td></tr><tr><td><b>Starting step 2 with two correct corners</b></td><td>Turn the top until exactly one is right, or do the pattern once from anywhere.</td></tr><tr><td><b>Turning the whole cube in step 3</b></td><td>The bottom only fixes itself if it stays where it is. Turn only the top between corners, and keep going even when it looks like a mess.</td></tr><tr><td><b>Stopping after an odd number of R&#x27; D&#x27; R D</b></td><td>Each twisted corner needs 2 or 4 rounds. Count them: the counter below helps.</td></tr></table></div>
+
+<h2 id="facts">2x2 <span>facts</span></h2>
+<div class="box tw"><table><tr><td><b>Pieces</b></td><td>8 corners, no centers and no edges. Every corner has three colors.</td></tr><tr><td><b>Positions</b></td><td>3,674,160 possible positions (counting every orientation of the whole cube as the same).</td></tr><tr><td><b>God&#x27;s number</b></td><td>Every position can be solved in 11 moves or fewer (counting a half turn as one move), or 14 if you only count quarter turns.</td></tr><tr><td><b>Same as the big cube</b></td><td>A 2x2 behaves exactly like the eight corners of a regular 3x3 Rubik&#x27;s Cube. That is why the corner patterns of the 3x3 beginner method solve it.</td></tr></table></div>
+
+<h2 id="words">Words you <span>might see</span></h2>
+<div class="box tw"><table><tr><td><b>Anchor</b></td><td>The first white corner you keep in place. With no centers, it decides where every other corner goes.</td></tr><tr><td><b>In its spot</b></td><td>A corner sits between the faces of its own colors, even if it is still twisted.</td></tr><tr><td><b>Twisted</b></td><td>A corner in its spot whose colors point the wrong way.</td></tr><tr><td><b>Prime (&#x27;)</b></td><td>The little dash after a letter: turn that side the other way.</td></tr><tr><td><b>Front right</b></td><td>The corner of the top (or bottom) layer nearest to you, on the right. Every pattern here works on that spot.</td></tr><tr><td><b>Pocket Cube</b></td><td>Another name for the 2x2x2 Rubik&#x27;s Cube.</td></tr></table></div>
+
+<h2>Sources</h2><ul><li><a href="https://www.jaapsch.net/puzzles/cube2.htm">Jaap&#x27;s Puzzle Page: Pocket Cube (2x2x2)</a></li><li><a href="https://en.wikipedia.org/wiki/Pocket_Cube">Wikipedia: Pocket Cube</a></li><li><a href="https://www.worldcubeassociation.org/regulations/">World Cube Association: Regulations (notation)</a></li><li><a href="https://www.youtube.com/watch?v=MtIQeVJBAm8">Easy Unfold: How to Solve a Rubik&#x27;s Cube (the 3x3 method these patterns come from)</a></li></ul>
+<h2>Photos</h2><ul><li>&quot;A speedcube midway through PLL&quot; by Explodingcreepsr, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:A_speedcube_midway_through_PLL.jpg</li><li>&quot;Cubo 2x2 en el Complejo Ferrocarrilero Tres Centurias 01&quot; by Luis Alvaz, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Cubo_2x2_en_el_Complejo_Ferrocarrilero_Tres_Centurias_01.jpg</li><li>&quot;Cubos 2x2 y 4x4 sin stickers revueltos 05&quot; by Luis Alvaz, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Cubos_2x2_y_4x4_sin_stickers_revueltos_05.jpg</li><li>&quot;Rubik&#x27;s Cube Collection (4214513596)&quot; by Gerwin Sturm from Vienna, Austria, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Rubik%27s_Cube_Collection_(4214513596).jpg</li><li>&quot;Trei cuburi Rubik de mărimi diferite&quot;: Cornelius Yukon, CC0, via Wikimedia Commons</li></ul>
+<p>The 3D cube in the video is made by Easy Unfold; every move in it is checked with our own cube simulator, and the method was tested on 20,000 random scrambles. <a href="https://www.youtube.com/@EasyUnfold">More explainers on YouTube</a>.</p>
+</main>
+<script>
+const C={'1':['Hold it at the front right and do the pattern',"Rotate the whole cube so that correct corner is at the front right, then U R U' L' U R' U' L. If they are not all in place after one go, keep the same corner at the front right and do it again."],'0':['Do the pattern once, from anywhere',"Two corners that look right is the trap: with two right, this pattern alone never finishes. If no top position gives exactly one, do U R U' L' U R' U' L once, holding the cube any way you like, then turn the top and look again."],'4':['Go to step 3','All four yellow corners are in their spots. Some may still be twisted: that is what step 3 fixes.']};
+function pick(){const v=document.getElementById('cnt2').value;const o=document.getElementById('out2');
+o.innerHTML=v?('<b>'+C[v][0]+'</b><br><span style="font-size:15px">'+C[v][1]+'</span>'):'Pick what you found.'}
+document.getElementById('cnt2').onchange=pick;pick();
+let r=0;function tik(d){r=d<0?0:r+d;document.getElementById('rnd').textContent=r;
+document.getElementById('rmsg').textContent=r===0?'':(r%2?'Keep going: an odd number never fixes a corner.':(r>=4?'Should be yellow on top now (if not, recount).':'Yellow on top? If not, two more.'))}
+const K='eu-2x2', st=JSON.parse(localStorage.getItem(K)||'{}');
+document.querySelectorAll('.ck input').forEach(x=>{const k=x.dataset.k;x.checked=!!st[k];x.onchange=()=>{st[k]=x.checked;localStorage.setItem(K,JSON.stringify(st))}});
+function clearK(p){document.querySelectorAll('.ck input').forEach(x=>{if(x.dataset.k[0]===p){x.checked=false;delete st[x.dataset.k]}});localStorage.setItem(K,JSON.stringify(st))}
+</script>
+</body></html>
