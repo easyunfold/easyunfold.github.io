@@ -1,6 +1,6 @@
 {
  "_uitleg": "Mappen die gidsen.mjs beheert (gidsen, /guides/, aliassen). Niet met de hand aanpassen.",
- "bijgewerkt": "2026-12-07T07:11:18.537Z",
+ "bijgewerkt": "2026-12-07T08:25:30.444Z",
  "mappen": [
   "4x4",
   "agent-loop",
@@ -95,6 +95,7 @@
   "what-is-the-vagus-nerve",
   "what-is-zone-2",
   "why-are-people-left-handed",
+  "zealandia",
   "zone-2",
   "zone-2-calculator",
   "zone-2-training",
