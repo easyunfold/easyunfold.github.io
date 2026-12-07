@@ -1,6 +1,6 @@
 {
  "_uitleg": "Mappen die gidsen.mjs beheert (gidsen, /guides/, aliassen). Niet met de hand aanpassen.",
- "bijgewerkt": "2026-12-07T12:17:01.697Z",
+ "bijgewerkt": "2026-12-07T12:37:18.236Z",
  "mappen": [
   "2x2",
   "4x4",
@@ -29,6 +29,7 @@
   "fitted-sheet",
   "flat-tire",
   "flat-tire-checklist",
+  "fold-fitted-sheet",
   "gfci",
   "glass",
   "glass-liquid",
@@ -80,6 +81,7 @@
   "rubiks-cube",
   "rubikscube",
   "sahara",
+  "sheet",
   "solve-2x2",
   "tap-to-pay",
   "tie",
