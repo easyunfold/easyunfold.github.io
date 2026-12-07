@@ -1,6 +1,6 @@
 {
  "_uitleg": "Mappen die gidsen.mjs beheert (gidsen, /guides/, aliassen). Niet met de hand aanpassen.",
- "bijgewerkt": "2026-12-07T08:47:48.792Z",
+ "bijgewerkt": "2026-12-07T09:31:09.979Z",
  "mappen": [
   "4x4",
   "agent-loop",
@@ -20,6 +20,7 @@
   "contactless",
   "contactless-payment",
   "cube",
+  "drain",
   "echolocation",
   "everest",
   "everest-growth",
@@ -81,6 +82,8 @@
   "tire",
   "toilet-running",
   "tripped-breaker",
+  "unclog",
+  "unclog-drain",
   "vagus",
   "vagus-nerve",
   "vagus-nerve-guide",
