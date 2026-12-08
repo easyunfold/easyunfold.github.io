@@ -1,6 +1,6 @@
 {
  "_uitleg": "Mappen die gidsen.mjs beheert (gidsen, /guides/, aliassen). Niet met de hand aanpassen.",
- "bijgewerkt": "2026-12-08T23:09:46.056Z",
+ "bijgewerkt": "2026-12-08T23:50:31.094Z",
  "mappen": [
   "2x2",
   "4x4",
@@ -57,6 +57,7 @@
   "how-to-change-a-tire",
   "how-to-jump-start-a-car",
   "how-to-reset-a-breaker",
+  "hr-zones",
   "hrv",
   "iceland",
   "iceland-splitting",
