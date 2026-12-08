@@ -1,6 +1,6 @@
 {
  "_uitleg": "Mappen die gidsen.mjs beheert (gidsen, /guides/, aliassen). Niet met de hand aanpassen.",
- "bijgewerkt": "2026-12-08T17:36:07.401Z",
+ "bijgewerkt": "2026-12-08T23:09:46.056Z",
  "mappen": [
   "2x2",
   "4x4",
@@ -21,6 +21,9 @@
   "contactless",
   "contactless-payment",
   "cube",
+  "dead-sea",
+  "dead-sea-shrinking",
+  "dead-sea-sinkholes",
   "drain",
   "echolocation",
   "everest",
@@ -43,6 +46,7 @@
   "guides",
   "handedness-test",
   "heart-rate-variability",
+  "heart-rate-zones",
   "heat-pump",
   "heat-pump-calculator",
   "heat-pumps",

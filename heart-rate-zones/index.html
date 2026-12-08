@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Heart Rate Zones Calculator &amp; Cheat Sheet · Easy Unfold</title>
+<meta name="description" content="Free heart rate zones calculator: your five zones in bpm from your age, your real maximum, the talk test and a 30-minute test, next to what your watch probably shows. Plus a printable cheat sheet, the three checks, where to set custom zones on Garmin, Apple Watch, Polar and COROS, and the myths.">
+<link rel="canonical" href="https://easyunfold.github.io/heart-rate-zones/">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0A0A0A;--paper:#F2F2EE;--volt:#D4FF00;--red:#FF5A4E;--card:#141414;--line:#2a2a2a;--mute:#b9bab0;--z1:#9a9d93;--z2:#D4FF00;--z3:#FFC86B;--z4:#FF8A3D;--z5:#FF5A4E}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ink);color:var(--paper);font-family:Inter,system-ui,sans-serif;line-height:1.55;overflow-wrap:break-word}
+main{max-width:880px;margin:0 auto;padding:28px 16px 64px}
+a{color:var(--volt)}
+.top{display:flex;align-items:center;gap:10px;font:700 13px 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--volt);text-decoration:none}
+h1,h2,h3{font-family:Archivo,sans-serif;font-weight:900;line-height:1;letter-spacing:-.01em}
+h1{font-size:clamp(38px,8vw,68px);margin:22px 0 14px}
+h1 span,h2 span{color:var(--volt)}
+h2{font-size:clamp(28px,5vw,40px);margin:56px 0 14px}
+h3{font-size:22px;margin:0 0 6px}
+p{margin:10px 0}
+.lead{font-size:19px;color:#d9dad2;max-width:680px}
+.video{position:relative;padding-top:56.25%;margin:26px 0 8px;border-radius:14px;overflow:hidden;background:#111;border:1px solid var(--line)}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.toc a{font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;padding:8px 12px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--paper)}
+.toc a:hover{border-color:var(--volt)}
+.answer{margin:30px 0 0;padding:22px 24px;border-left:4px solid var(--volt);background:var(--card);border-radius:0 14px 14px 0}
+.answer b{color:var(--volt)}
+.note{font-size:14px;color:var(--mute)}
+/* calculator */
+.calc{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;margin-top:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(175px,1fr));gap:16px;align-items:end}
+.grid>div{min-width:0}
+label{display:block;font-weight:600;font-size:14px}
+label small{display:block;font-weight:400;color:var(--mute);margin-bottom:6px}
+.tag{font:700 11px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--volt);display:block;margin-bottom:4px}
+.tag.req{color:var(--paper)}
+input[type=number],input[type=date]{width:100%;min-width:0;font:600 17px Inter,sans-serif;color:var(--paper);background:#0d0d0d;border:1px solid #3a3a3a;border-radius:10px;padding:11px 12px;color-scheme:dark}
+input:focus{outline:2px solid var(--volt);border-color:transparent}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+button{font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;background:transparent;color:var(--paper);border:1px solid #444;border-radius:999px;padding:11px 14px;cursor:pointer}
+button:hover{border-color:var(--volt);color:var(--volt)}
+button.pri{background:var(--volt);color:var(--ink);border-color:var(--volt)}
+button.pri:hover{color:var(--ink);filter:brightness(1.08)}
+.msg{margin-top:16px}
+.msg p{margin:0 0 8px;padding:12px 14px;border-radius:10px;font-size:15px}
+.msg .err{border:2px solid var(--red);background:#1d0e0d}
+.msg .err b{color:var(--red)}
+.msg .inf{border:1px solid #3b4436;background:#10130c;color:#d9dad2}
+.sum{margin-top:18px;font-size:16px}
+.sum b{color:var(--volt)}
+.tw{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:11px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+th small{display:block;font:400 12px Inter,sans-serif;letter-spacing:0;text-transform:none;margin-top:3px}
+.z{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:7px;font:900 15px Archivo,sans-serif;color:var(--ink);margin-right:8px;vertical-align:middle;flex:none;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.z1{background:var(--z1)}.z2{background:var(--z2)}.z3{background:var(--z3)}.z4{background:var(--z4)}.z5{background:var(--z5)}
+.zt{margin-top:14px}
+.zt td:first-child{white-space:nowrap}
+.zt td:first-child b{vertical-align:middle}
+.bpm{display:block;font:900 24px Archivo,sans-serif;line-height:1.1;white-space:nowrap}
+.zt .w{font:700 16px 'JetBrains Mono',monospace;color:var(--mute);white-space:nowrap}
+.pill{display:inline-block;font:700 10px 'JetBrains Mono',monospace;letter-spacing:.1em;padding:3px 7px;border-radius:999px;margin:6px 6px 0 0;vertical-align:middle}
+.pill.mea{background:var(--volt);color:var(--ink);border:1px solid var(--volt)}
+.pill.est{border:1px dashed var(--mute);color:var(--mute)}
+.how{font-size:12px;color:var(--mute);vertical-align:middle;display:inline-block;margin-top:6px}
+tr.sw td{font:700 12px 'JetBrains Mono',monospace;letter-spacing:.06em;color:var(--volt);background:#10130c;border-top:2px solid var(--volt);padding:8px 10px}
+tr.sw td b{text-transform:uppercase;letter-spacing:.1em;margin-right:6px}
+.blank{display:inline-block;width:96px;height:22px;border-bottom:1px solid #666}
+.cmp{margin-top:20px}
+.cmp .r{display:flex;align-items:center;gap:10px;margin:8px 0}
+.cmp .r>span{flex:0 0 58px;font:700 11px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+.cmp .b{position:relative;flex:1 1 auto;min-width:0;height:26px;border-radius:7px;background:#0d0d0d;overflow:hidden}
+.cmp .b i{position:absolute;top:0;bottom:0;display:flex;align-items:center;justify-content:center;font:900 13px Archivo,sans-serif;font-style:normal;color:var(--ink);border-right:2px solid var(--card);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.cmp .b u{position:absolute;top:0;bottom:0;width:3px;margin-left:-1px;background:var(--paper);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.cmp .ax{display:flex;justify-content:space-between;margin-left:68px;font:700 11px 'JetBrains Mono',monospace;color:var(--mute)}
+.runrow{margin-top:20px;padding-top:18px;border-top:1px solid var(--line)}
+.runrow .inl{max-width:230px}
+.inl{display:flex;align-items:center;gap:8px}
+.inl input{flex:1 1 auto}
+.inl em{font:700 12px 'JetBrains Mono',monospace;font-style:normal;color:var(--mute);flex:none}
+#runout{font-size:16px;margin-top:10px}
+#runout b{color:var(--volt)}
+.honest{margin-top:20px;padding:16px 18px;border:1px solid #3b4436;border-radius:14px;background:#10130c;font-size:15px}
+.honest b{color:var(--volt)}
+.rules{margin-top:20px;font-size:15px}
+.rules ol{margin:8px 0 0;padding-left:20px}
+.rules li{margin:4px 0}
+.exline{margin-top:10px;font-size:14px;color:var(--mute)}
+.exline b{color:var(--paper)}
+/* checks */
+.check{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 22px;margin-top:14px}
+.check .sub{margin:0 0 6px;color:var(--mute);font-size:15px}
+.ck{display:flex;gap:12px;align-items:flex-start;padding:11px 0;border-bottom:1px solid var(--line);cursor:pointer;font-weight:400;font-size:16px}
+.ck input{width:22px;height:22px;accent-color:#D4FF00;flex:0 0 auto;margin-top:2px}
+.ck span{min-width:0}
+.ck input:checked+span{opacity:.6}
+.fill{display:flex;flex-wrap:wrap;gap:14px;margin-top:14px}
+.fill label{flex:1 1 200px;min-width:0;font:700 11px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--volt)}
+.fill input{margin-top:6px}
+.fill .inl input{margin-top:0}.fill .inl{margin-top:6px}
+#fval{color:var(--volt);font-weight:700}
+/* cheat sheet + brands */
+.sheet{border:2px solid var(--volt);border-radius:14px;padding:6px 14px 10px;margin-top:16px}
+.stack td.zc{white-space:nowrap}
+.stack td.zc b{vertical-align:middle}
+@media (max-width:680px){
+  .stack thead{display:none}
+  .stack,.stack tbody,.stack tr,.stack td{display:block;width:100%}
+  .stack tr{padding:12px 0;border-bottom:1px solid var(--line)}
+  .stack td{border:0;padding:3px 0}
+  .stack td.zc{font-size:18px;padding-bottom:6px}
+  .stack td[data-l]::before{content:attr(data-l);display:block;font:700 10px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);margin-top:6px}
+  .stack tr.sw{padding:0;border:0}
+  .stack tr.sw td{padding:9px 10px;border-top:2px solid var(--volt)}
+  .zt th,.zt td{padding:10px 6px}
+  .bpm{font-size:21px}
+  .zt .w{font-size:14px}
+  .zt td:first-child b{display:block;font-size:12px;margin-top:4px;white-space:normal}
+  .zt th{font-size:10px}
+  .calc{padding:18px 14px}
+  .check{padding:18px 16px}
+}
+.myths{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px;margin-top:14px}
+.myth{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;min-width:0}
+.myth .m{color:var(--red);font-weight:700}
+.myth .t{font-family:Archivo,sans-serif;font-weight:900;font-size:20px;line-height:1.05}
+.myth .f{margin-top:8px;font-size:15px;color:#d9dad2}
+.warn{border:2px solid var(--red);border-radius:14px;padding:16px 18px;margin-top:14px;background:#1d0e0d;font-size:15px}
+.warn b{color:var(--red)}
+.sources{padding-left:18px;margin:6px 0 18px}
+.sources li{margin-bottom:6px;font-size:14px;color:var(--mute);overflow-wrap:anywhere}
+#sources h3,#credits h3{font-size:17px;margin-top:18px}
+.btn{display:inline-block;margin-top:14px;padding:12px 18px;background:var(--volt);color:var(--ink);border-radius:999px;font-weight:700;text-decoration:none}
+footer{margin-top:60px;padding-top:20px;border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
+.printonly{display:none}
+@media print{
+  @page{margin:14mm 13mm}
+  body{background:#fff;color:#111;font-size:13px;line-height:1.45}
+  main{padding:0;max-width:none}
+  .video,.toc,.btn,.noprint,button,.ctl{display:none!important}
+  .printonly{display:block}
+  h1{font-size:40px;margin:12px 0 8px} h2{font-size:25px;margin:24px 0 8px;break-after:avoid} h3{font-size:17px;break-after:avoid}
+  h1 span,h2 span,a,.answer b,.sum b,#runout b,.honest b,#fval,.fill label,.tag,.exline b,.warn b,.myth .m,.msg .err b{color:#111}
+  .top{color:#111} .top path:first-child{fill:#111}
+  .lead,.note,.check .sub,.how,.myth .f,.sources li,footer,label small,.exline,th,.inl em,.cmp .r>span,.cmp .ax,.zt .w{color:#333}
+  .lead{font-size:14px;max-width:none}
+  .calc,.check,.myth,.answer,.honest,.warn,.msg .err,.msg .inf{background:#fff;border-color:#999;color:#111}
+  .calc,.check{padding:12px 14px;border-radius:10px} .myth{padding:10px 12px} .answer{padding:12px 14px;margin-top:14px}
+  .sheet{border-color:#111;padding:2px 10px 6px}
+  input[type=number],input[type=date]{background:#fff;color:#111;border:1px solid #777;color-scheme:light;font-size:14px;padding:7px 9px}
+  th,td{padding:6px 8px;border-color:#bbb} table{font-size:12.5px}
+  .bpm{font-size:18px} .zt .w{font-size:13px}
+  tr.sw td{background:#fff;color:#111;border-top:2px solid #111;padding:5px 8px}
+  .pill.mea{background:#fff;color:#111;border:2px solid #111} .pill.est{color:#333;border-color:#555}
+  .blank{border-color:#555}
+  .tag.req{color:#111}
+  .grid{grid-template-columns:repeat(4,1fr);gap:10px} label{font-size:12px} label small{font-size:10.5px;margin-bottom:4px} .tag{font-size:9px}
+  .myth .f,.honest,.rules,.sum,.note,.check .sub,.warn,#runout,.exline,.msg p,#more li{font-size:12.5px}
+  .myth .t{font-size:15px} .honest{padding:10px 12px;margin-top:12px} .rules{margin-top:12px} .sum{margin-top:10px}
+  .zt{margin-top:8px} .zt .bpm{display:inline-block;margin-right:10px;vertical-align:middle} .zt .pill,.zt .how{margin-top:0} #checks>p,.check h3,.check .sub{break-after:avoid} #watch{break-before:page} #watch h2{margin-top:0}
+  input[type=date].emp{color:transparent} input[type=date]::-webkit-calendar-picker-indicator{display:none}
+  .cmp .b{background:#eee;-webkit-print-color-adjust:exact;print-color-adjust:exact} .cmp .b i{border-right-color:#fff} .cmp .b u{background:#111}
+  .ck{padding:5px 0;font-size:13px;border-color:#ccc;break-inside:avoid} .ck input{width:15px;height:15px}
+  .ck input:checked+span{opacity:1}
+  .fill{margin-top:8px;gap:10px}
+  .myths{gap:8px;margin-top:8px;grid-template-columns:1fr 1fr}
+  tr,.myth,.honest,.warn,.rules li,.fill,.cmp{break-inside:avoid}
+  .runrow{margin-top:12px;padding-top:10px}
+  .sources{margin:3px 0 8px} .sources li{font-size:10px;line-height:1.3;margin-bottom:2px} #sources h3,#credits h3{font-size:12px;margin:8px 0 2px}
+  #more ul{margin:4px 0} #more li{break-inside:avoid} #more h2,#sources h2{margin-top:16px}
+  .myths{gap:6px} .warn{margin-top:8px;padding:8px 12px}
+  footer{margin-top:10px;padding-top:8px;font-size:11px}
+}
+</style>
+</head>
+<body>
+<main>
+<a class="top" href="https://www.youtube.com/@EasyUnfold"><svg width="30" height="25" viewBox="-2 -2 128 104" aria-hidden="true"><path d="M0 0H36V64H64V46H100V100H0Z" fill="#F2F2EE"/><path d="M64 42H100L123.5 1.5H87.5Z" fill="#D4FF00"/></svg>Easy Unfold · free guides</a>
+
+<h1>Heart Rate Zones <span>Calculator &amp; Cheat Sheet</span></h1>
+<p class="lead">Your watch drew your zones from a guess. This page draws them from your own numbers: a calculator, three checks you can tick off, and a cheat sheet for what each zone feels like. Everything stays in your browser.</p>
+
+<nav class="toc noprint"><a href="#calc">Calculator</a><a href="#checks">The three checks</a><a href="#sheet">Cheat sheet</a><a href="#watch">Set your watch</a><a href="#myths">Myths</a><a href="#limits">Blind spots</a><a href="#sources">Sources</a><a href="easy-unfold-heart-rate-zones-cheat-sheet.pdf">Download PDF</a></nav>
+
+<div class="answer"><b>The short answer:</b> all five heart rate zones hang from one number: your maximum heart rate, the <b>ceiling</b>. Many watches never measured it. They guessed it from your age. So fix the ceiling first. Then find your two switches: the <b>first switch</b> is the top of zone 2, the <b>second switch</b> is the top of zone 4. Put those three numbers in your watch, and the zone on your wrist finally means something.</div>
+
+<section id="calc">
+<h2>Zone <span>calculator</span></h2>
+<p>Only your age is required. Every extra field you fill in turns an <b>estimated</b> line into a <b>measured</b> one. How to get each number is in <a href="#checks">the three checks</a> below.</p>
+<div class="calc">
+  <div class="grid">
+    <div><label><span class="tag req">Required</span>Age<small>In years.</small><input type="number" inputmode="numeric" min="10" max="100" data-f="age" id="age"></label></div>
+    <div><label><span class="tag">Check 1 · optional</span>Highest heart rate you've seen<small>At the end of an all-out effort. In bpm.</small><input type="number" inputmode="numeric" min="60" max="230" data-f="hi" id="hi"></label></div>
+    <div><label><span class="tag">Check 2 · optional</span>Talk test heart rate<small>Where full sentences stop being comfortable.</small><input type="number" inputmode="numeric" min="60" max="230" data-f="talk" id="talk"></label></div>
+    <div><label><span class="tag">Check 3 · optional</span>30-minute test<small>Average heart rate of the last 20 minutes.</small><input type="number" inputmode="numeric" min="60" max="230" data-f="test" id="test"></label></div>
+  </div>
+  <div class="ctl"><button class="pri" id="ex" type="button">Try the example from the video</button><button id="clr" type="button">Clear</button></div>
+  <div class="msg" id="msg" aria-live="polite"></div>
+  <p class="sum" id="sum"></p>
+  <div class="tw" id="zt"></div>
+  <div class="cmp" id="cmp"></div>
+  <div class="runrow"><label>Check one run<small>Type a heart rate from a recent easy run and see where it lands.</small><span class="inl"><input type="number" inputmode="numeric" min="40" max="240" data-f="run" id="run"><em>bpm</em></span></label><p id="runout" aria-live="polite"></p></div>
+  <div class="honest"><b>An honest note.</b> Only two of these lines are real signals from your body: the first switch (top of zone 2) and the second switch (top of zone 4). The lines between zone 1 and 2, and between zone 3 and 4, are an agreement. There is no switch in your body there. Garmin, Polar, Apple and coach Joe Friel each draw them a little differently, and some systems put the second threshold at the bottom of zone 4 instead of the top. So across systems, compare beats per minute, not zone numbers.</div>
+  <p class="note">The watch column uses the most common default: a maximum of 220 − age, with lines at 50, 60, 70, 80, 90 and 100%. That is Garmin's documented starting point. Fitbit works from heart rate reserve, and Apple does not publish its formula, so look at what your own watch shows.</p>
+  <div class="rules"><b>The math, if you want to do it by hand</b>
+  <ol>
+    <li><b>Ceiling</b> = 208 − 0.7 × your age. Seen a higher heart rate at the end of an all-out effort? Use that instead.</li>
+    <li><b>Top of zone 2</b> (first switch) = your talk test heart rate. Not tested: 70% of the ceiling.</li>
+    <li><b>Top of zone 4</b> (second switch) = your 30-minute test average. Not tested: 90% of the ceiling.</li>
+    <li><b>Top of zone 1</b> = 85% of the first switch. Not tested: 60% of the ceiling.</li>
+    <li><b>Top of zone 3</b> = 95% of the second switch. Not tested: 80% of the ceiling.</li>
+    <li><b>Zone 5</b> = everything from the second switch up to the ceiling.</li>
+  </ol>
+  <p class="exline">The example from the video: age 40, highest reading 198, talk test 153, 30-minute test 176. That gives <b>Z1</b> up to 130 · <b>Z2</b> 131–153 · <b>Z3</b> 154–167 · <b>Z4</b> 168–176 · <b>Z5</b> 177–198. The watch's guess for the same runner: a ceiling of 180 and zone 2 from 109 to 126.</p></div>
+</div>
+</section>
+
+<section id="checks">
+<h2>The three <span>checks</span></h2>
+<p>Tick the steps off as you go. Your ticks and numbers are saved on this device, and the numbers go straight into the calculator.</p>
+<div class="check" id="c1"><h3>Check 1 · The ceiling</h3><p class="sub">Your maximum heart rate. All five zones hang from it.</p><label class="ck"><input type="checkbox" data-k="c1-0"><span><b>Start with the better formula.</b> Take 208 − 0.7 × your age. <span id="fval"></span> It is an average, so it can still miss you.</span></label><label class="ck"><input type="checkbox" data-k="c1-1"><span><b>Open your watch history.</b> Find the highest heart rate you reached at the <b>end</b> of an all-out effort: a race finish, the top of a long hill.</span></label><label class="ck"><input type="checkbox" data-k="c1-2"><span><b>Ignore an early spike.</b> A sudden peak in the first minutes of a run is usually the wrist sensor locking onto your footsteps, not your pulse.</span></label><label class="ck"><input type="checkbox" data-k="c1-3"><span><b>Keep the higher number.</b> Your reading is higher than the formula? Use your reading: your ceiling cannot sit below a rate your heart really reached. Lower? Keep the formula for now. Most everyday runs never reach your true maximum.</span></label><div class="fill"><label>Highest heart rate I have seen<span class="inl"><input type="number" inputmode="numeric" min="60" max="230" data-f="hi" aria-label="Highest heart rate I have seen"><em>bpm</em></span></label><label>Tested on<input type="date" data-d="c1" aria-label="Date of Check 1 · The ceiling"></label></div></div><div class="check" id="c2"><h3>Check 2 · The first switch</h3><p class="sub">The talk test. It finds the top of your zone 2. Your breathing is the sensor.</p><label class="ck"><input type="checkbox" data-k="c2-0"><span><b>Start easy.</b> Walk, jog or ride at a pace that feels gentle. Wear your watch.</span></label><label class="ck"><input type="checkbox" data-k="c2-1"><span><b>Speed up a little every few minutes.</b> Small steps. Hold each step long enough for your heart rate to settle.</span></label><label class="ck"><input type="checkbox" data-k="c2-2"><span><b>Say a full sentence out loud.</b> Use the same sentence at every step. Comfortable? You are still below the first switch.</span></label><label class="ck"><input type="checkbox" data-k="c2-3"><span><b>Catch the moment it breaks.</b> The moment you have to break the sentence up to breathe, look at your watch. That heart rate is the top of your zone 2.</span></label><div class="fill"><label>Heart rate where the sentence broke<span class="inl"><input type="number" inputmode="numeric" min="60" max="230" data-f="talk" aria-label="Heart rate where the sentence broke"><em>bpm</em></span></label><label>Tested on<input type="date" data-d="c2" aria-label="Date of Check 2 · The first switch"></label></div></div><div class="check" id="c3"><h3>Check 3 · The second switch</h3><p class="sub">The 30-minute test. It finds the top of your zone 4. Only if you already train regularly.</p><label class="ck"><input type="checkbox" data-k="c3-0"><span><b>New to training? Skip this check.</b> Leave the field empty. The calculator then estimates this line from your ceiling. Heart condition or heart medicine: ask your doctor first.</span></label><label class="ck"><input type="checkbox" data-k="c3-1"><span><b>Warm up, then go alone.</b> Not in a race and not with a training partner: you would push harder than you can on your own, and the number comes out too high.</span></label><label class="ck"><input type="checkbox" data-k="c3-2"><span><b>30 minutes, as hard as you can sustain.</b> Keep the pace even. No sprint at the end. The whole 30 minutes is the test.</span></label><label class="ck"><input type="checkbox" data-k="c3-3"><span><b>Average of the last 20 minutes.</b> In the first 10 minutes your heart is still catching up. Tip: press the lap button after 10 minutes, then read the average of that last lap.</span></label><div class="fill"><label>Average of the last 20 minutes<span class="inl"><input type="number" inputmode="numeric" min="60" max="230" data-f="test" aria-label="Average of the last 20 minutes"><em>bpm</em></span></label><label>Tested on<input type="date" data-d="c3" aria-label="Date of Check 3 · The second switch"></label></div></div><div class="check" id="c4"><h3>Then · Put it in your watch</h3><p class="sub">Three numbers: the ceiling, the top of zone 2 and, if you tested it, the top of zone 4.</p><label class="ck"><input type="checkbox" data-k="c4-0"><span><b>Fill in the calculator.</b> It works out the other lines for you.</span></label><label class="ck"><input type="checkbox" data-k="c4-1"><span><b>Switch your watch from automatic to custom zones.</b> Enter the bpm numbers from the table. Where to find the setting per brand is below.</span></label><label class="ck"><input type="checkbox" data-k="c4-2"><span><b>Check one easy run.</b> An easy run where you can talk in full sentences should now show up as zone 2.</span></label><label class="ck"><input type="checkbox" data-k="c4-3"><span><b>Repeat every few months.</b> Your switches move as you get fitter. Redo check 2 and check 3, and update the watch.</span></label></div>
+<p class="noprint"><button id="clrck" type="button">Clear ticks and dates</button></p>
+</section>
+
+<section id="sheet">
+<h2>Zone <span>cheat sheet</span></h2>
+<div class="sheet"><table class="stack"><thead><tr><th>Zone</th><th>How it feels</th><th>Talking</th><th>How long you can hold it</th><th>What it's for</th></tr></thead><tbody><tr><td class="zc"><span class="z z1">1</span><b>Recovery</b></td><td data-l="How it feels">Very easy. A gentle walk or a slow jog.</td><td data-l="Talking">You could chat all day, or sing.</td><td data-l="How long you can hold it">Hours.</td><td data-l="What it's for">Warming up, cooling down, recovery days.</td></tr><tr><td class="zc"><span class="z z2">2</span><b>Easy</b></td><td data-l="How it feels">Easy and steady. You could keep going.</td><td data-l="Talking">Full sentences, comfortably.</td><td data-l="How long you can hold it">A long time: an hour or more.</td><td data-l="What it's for">Builds endurance without wearing you out. Most of your training belongs here.</td></tr><tr class="sw"><td colspan="5"><b>First switch · first threshold</b> Talking starts to feel like work. Lactate rises, then settles at a higher level.</td></tr><tr><td class="zc"><span class="z z3">3</span><b>Comfortably hard</b></td><td data-l="How it feels">You are working, but in control.</td><td data-l="Talking">Sentences get broken up.</td><td data-l="How long you can hold it">Still long, but it costs more recovery.</td><td data-l="What it's for">Steady, race-like efforts. Use it on purpose: it is too hard to recover from quickly and too easy to make you much faster.</td></tr><tr><td class="zc"><span class="z z4">4</span><b>Hard</b></td><td data-l="How it feels">Hard. Pressing right up against the second switch.</td><td data-l="Talking">A few words at a time.</td><td data-l="How long you can hold it">Right at the second switch: roughly 30 to 60 minutes, depending on how fit you are.</td><td data-l="What it's for">Threshold sessions: raises the pace you can hold.</td></tr><tr class="sw"><td colspan="5"><b>Second switch · second threshold</b> Your body can no longer clear lactate as fast as it makes it. From here the clock is ticking.</td></tr><tr><td class="zc"><span class="z z5">5</span><b>All-out</b></td><td data-l="How it feels">Very hard, up to a sprint.</td><td data-l="Talking">Hardly a word.</td><td data-l="How long you can hold it">Minutes, not hours.</td><td data-l="What it's for">Short, hard intervals.</td></tr></tbody></table></div>
+<p class="note">Two switches give your body three real states: easy (zone 1 and 2), hard but steady (zone 3 and 4) and unsustainable (zone 5). How to use them: studies of elite endurance athletes keep finding that about 80% of their sessions stay easy, below the first switch, and about 20% go hard. Hobby runners tend to do something else: run after run slides into zone 3. Keep your easy days truly easy, and make your hard days count.</p>
+</section>
+
+<section id="watch">
+<h2>Where to set <span>custom zones</span></h2>
+<p>From the makers' own manuals and support pages, checked on 8 December 2026. Menu names can change with an update.</p>
+<div class="tw"><table class="stack"><thead><tr><th>Brand</th><th>Where</th><th>Good to know</th></tr></thead><tbody><tr><td class="zc"><b>Garmin</b></td><td data-l="Where"><b>On the watch</b> (fēnix 7 manual): hold MENU › User Profile › Heart Rate &amp; Power Zones › Heart Rate. Set <i>Max. HR</i>, then Zones › Based On › <i>BPM</i> and enter a value for each zone.<br><b>In Garmin Connect</b> (Forerunner 45 manual): Garmin Devices › your device › User Settings › Heart Rate Zones › enter the value for each zone and your maximum heart rate › Save.</td><td data-l="Good to know">Default: max heart rate is 220 − age, zones at 50–60, 60–70, 70–80, 80–90 and 90–100%. Menu names differ per model. Garmin updates the estimate over time from your workouts, so check your numbers again later.</td></tr><tr><td class="zc"><b>Apple Watch</b></td><td data-l="Where"><b>On the watch:</b> Settings › Workout › Heart Rate Zones › Manual. Tap zone 2, 3 or 4 and enter the lower and upper limits.<br><b>On iPhone:</b> Apple Watch app › My Watch › Workout › Heart Rate Zones › Manual.</td><td data-l="Good to know">Five zones, calculated automatically from your health data (only if your date of birth is in the Health app). In Manual you enter the limits of zones 2, 3 and 4.</td></tr><tr><td class="zc"><b>Polar</b></td><td data-l="Where"><b>Polar Flow:</b> Sport profiles › Edit under the sport › heart rate zone type <i>Free</i> (called <i>Custom</i> on newer models such as Vantage V3 and Grit X2) › change the limits › Save, then sync your watch.</td><td data-l="Good to know">Default zone limits are calculated from your maximum heart rate and cannot be changed. Zones are set per sport profile, so repeat it for each sport you use.</td></tr><tr><td class="zc"><b>COROS</b></td><td data-l="Where"><b>COROS app:</b> Profile › Settings › Heart Rate Zone. Pick the zone type (Max Heart Rate, Heart Rate Reserve or Lactate Threshold) and adjust the values.</td><td data-l="Good to know">COROS says you can pick the model you want or customise the zones. Its own fitness scores keep using the lactate threshold zones.</td></tr></tbody></table></div>
+<p class="note"><b>Fitbit and Pixel Watch:</b> Google's help page describes three automatic zones (moderate, vigorous, peak) based on heart rate reserve, with a maximum from 220 − age. It lists no setting for your own zone limits, so check your app, and use the bpm numbers from the calculator as your guide.</p>
+</section>
+
+<section id="myths">
+<h2>Myths vs <span>facts</span></h2>
+<div class="myths"><div class="myth"><div class="m">✕ Myth: 220 − age is your exact maximum heart rate.</div><div class="f">The formula dates from 1971. It never came from a study built to test it: it is a line drawn through about 35 data points from about 11 older sources. For one person it is often 10 beats or more off, sometimes 20. A better average is 208 − 0.7 × age (351 studies, 18,712 people). Still an average.</div></div><div class="myth"><div class="m">✕ Myth: A higher max heart rate means you are fitter.</div><div class="f">Your maximum depends mostly on your age, not on your fitness or your sex. Training does not raise it; if anything it drops a little. What training does change: your resting heart rate goes down, and your two switches move.</div></div><div class="myth"><div class="m">✕ Myth: The “fat-burning zone” burns the most fat.</div><div class="f">At an easy effort, a bigger <i>share</i> of your energy comes from fat. But the <i>amount</i> of fat per minute peaks at a moderate effort: on average around 62% of max heart rate in 300 healthy adults, around 74% in trained cyclists, with a wide spread from person to person. A label on a watch cannot know where yours is.</div></div><div class="myth"><div class="m">✕ Myth: Every watch uses the same zones.</div><div class="f">Garmin starts with five zones from 50 to 100% of a maximum of 220 − age. Fitbit uses three named zones based on heart rate reserve (the gap between resting and maximum). Apple calculates five zones from your health data. The same heartbeat can be zone 2 on one wrist and zone 3 on another.</div></div><div class="myth"><div class="m">✕ Myth: Heart rate zones work the same on beta blockers.</div><div class="f">Beta blockers slow your heartbeat, so age formulas and default zones no longer fit. The American Heart Association says you may need to adjust your target heart rate, and that a short exercise stress test can set a new one. Ask your doctor before any hard test.</div></div></div>
+</section>
+
+<section id="limits">
+<h2>When not to <span>trust the number</span></h2>
+<div class="myths"><div class="myth"><div class="t">Long sessions, especially in the heat</div><div class="f">Your heart rate creeps up while your pace stays the same. That is cardiac drift, and it is normal. In one lab study in the heat (35 °C) it rose 18 beats in half an hour at the same effort. On those days, go by feel and by the talk test.</div></div><div class="myth"><div class="t">Hard intervals on a wrist sensor</div><div class="f">An optical wrist sensor can misread when the effort is hard or your arms move a lot. In a test against an ECG, a chest strap agreed almost perfectly and wrist devices scored lower. For intervals and for check 3, a chest strap is more accurate.</div></div><div class="myth"><div class="t">A sudden spike early in a run</div><div class="f">The wrist sensor can lock onto your footsteps instead of your pulse. Never use that spike as your ceiling.</div></div><div class="myth"><div class="t">Medicines and heart conditions</div><div class="f">Some medicines, like beta blockers, hold your heart rate down. If you take them, or you have a heart condition, ask your doctor before any hard test, and ask what your heart rate should be.</div></div><div class="myth"><div class="t">A few months later</div><div class="f">Your switches move as you get fitter. Repeat check 2 and check 3 every few months.</div></div></div>
+<div class="warn"><b>Stop and get medical help</b> if you feel chest pain, faintness, a racing or irregular heartbeat, or unusual breathlessness during exercise. This page is general information, not medical advice.</div>
+</section>
+
+<section id="more">
+<h2>More free <span>guides</span></h2>
+<ul><li><a href="https://easyunfold.github.io/zone-2/">Zone 2 Calculator + Weekly Plan</a>: weekly minutes and an 8-week plan for the easy zone.</li><li><a href="https://easyunfold.github.io/resting-heart-rate/">Resting Heart Rate Calculator + Tracker</a>: the number that does change with training.</li><li><a href="https://easyunfold.github.io/vo2-max/">VO2 Max Calculator + 4x4 Workout Plan</a>: what to do in zone 5.</li><li><a href="https://easyunfold.github.io/hrv/">HRV Tracker + Breathing Timer</a>: the other number on your watch.</li></ul>
+</section>
+
+<section id="sources">
+<h2>Sources</h2>
+<h3>The formulas</h3><ul class="sources"><li><a href="https://www.asep.org/asep/asep/Robergs2.pdf">Robergs &amp; Landwehr (2002), The surprising history of the “HRmax=220-age” equation, J Exerc Physiol online 5:1-10</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/11153730/">Tanaka, Monahan &amp; Seals (2001), Age-predicted maximal heart rate revisited, J Am Coll Cardiol 37:153-6 (351 studies, 18,712 people)</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/22376273/">Nes et al. (2013), Age-predicted maximal heart rate in healthy subjects: the HUNT fitness study, Scand J Med Sci Sports 23:697-704 (standard error 10.8 beats)</a></li><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7523886/">Shookster et al. (2020), Accuracy of commonly used age-predicted maximal heart rate equations, Int J Exerc Sci 13:1242-50</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/10688280/">Zavorsky (2000), Evidence and possible mechanisms of altered maximum heart rate with endurance training and tapering, Sports Med 29:13-26</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/30513777/">Reimers, Knapp &amp; Reimers (2018), Effects of exercise on the resting heart rate, J Clin Med 7:503</a></li></ul><h3>The two switches and the zones</h3><ul class="sources"><li><a href="https://pubmed.ncbi.nlm.nih.gov/19453206/">Faude, Kindermann &amp; Meyer (2009), Lactate threshold concepts: how valid are they?, Sports Med 39:469-90</a></li><li><a href="https://www.sportsci.org/2009/ss.htm">Seiler &amp; Tønnessen (2009), Intervals, thresholds, and long slow distance, Sportscience 13:32-53 (five-zone scale next to the three-zone model)</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/31479001/">Iannetta et al. (2020), A critical evaluation of current methods for exercise prescription in women and men, Med Sci Sports Exerc 52:466-73 (fixed percentages fit thresholds poorly)</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/29617642/">Brooks (2018), The science and translation of lactate shuttle theory, Cell Metab 27:757-85</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/12744715/">Billat et al. (2003), The concept of maximal lactate steady state, Sports Med 33:407-26</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/18070803/">Baron et al. (2008), Why does exercise terminate at the maximal lactate steady state intensity?, Br J Sports Med 42:828-33 (55 minutes)</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/19551404/">Fontana, Boutellier &amp; Knöpfli-Lenzin (2009), Time to exhaustion at maximal lactate steady state, Eur J Appl Physiol 107:187-92 (34 to 38 minutes)</a></li></ul><h3>The talk test and the 30-minute test</h3><ul class="sources"><li><a href="https://pubmed.ncbi.nlm.nih.gov/15354048/">Persinger et al. (2004), Consistency of the talk test for exercise prescription, Med Sci Sports Exerc 36:1632-6</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/18277826/">Foster et al. (2008), The talk test as a marker of exercise training intensity, J Cardiopulm Rehabil Prev 28:24-30</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/23007491/">Rodríguez-Marroyo et al. (2013), Relationship between the talk test and ventilatory thresholds in well-trained cyclists, J Strength Cond Res 27:1942-9</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/25010379/">Reed &amp; Pipe (2014), The talk test: a useful tool for prescribing and monitoring exercise intensity, Curr Opin Cardiol 29:475-80</a></li><li><a href="https://www.trainingpeaks.com/learn/articles/joe-friel-s-quick-guide-to-setting-zones/">Friel, Joe Friel’s Quick Guide to Setting Zones, TrainingPeaks (30-minute test; zone 4 at 95–99% of threshold heart rate)</a></li></ul><h3>How to use the zones</h3><ul class="sources"><li><a href="https://pubmed.ncbi.nlm.nih.gov/20861519/">Seiler (2010), What is best practice for training intensity and duration distribution in endurance athletes?, Int J Sports Physiol Perform 5:276-91 (about 80% of sessions easy)</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/16430681/">Seiler &amp; Kjerland (2006), Quantifying training intensity distribution in elite endurance athletes, Scand J Med Sci Sports 16:49-56</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/11782653/">Achten, Gleeson &amp; Jeukendrup (2002), Determination of the exercise intensity that elicits maximal fat oxidation, Med Sci Sports Exerc 34:92-7 (74% of max heart rate in trained cyclists)</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/15333616/">Venables, Achten &amp; Jeukendrup (2005), Determinants of fat oxidation during exercise in healthy men and women, J Appl Physiol 98:160-7 (61.5% of max heart rate, 300 people)</a></li></ul><h3>When the number is off</h3><ul class="sources"><li><a href="https://pubmed.ncbi.nlm.nih.gov/11337829/">Coyle &amp; González-Alonso (2001), Cardiovascular drift during prolonged exercise: new perspectives, Exerc Sport Sci Rev 29:88-92</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/15692320/">Wingo et al. (2005), Cardiovascular drift is related to reduced maximal oxygen uptake during heat stress, Med Sci Sports Exerc 37:248-55 (151 to 169 beats at 35 °C)</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/28709155/">Gillinov et al. (2017), Variable accuracy of wearable heart rate monitors during aerobic exercise, Med Sci Sports Exerc 49:1697-703</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/32047863/">Bent et al. (2020), Investigating sources of inaccuracy in wearable optical heart rate sensors, NPJ Digit Med 3:18</a></li><li><a href="https://www.heart.org/en/health-topics/consumer-healthcare/medication-information/how-do-beta-blocker-drugs-affect-exercise">American Heart Association, How do beta blocker drugs affect exercise?</a></li><li><a href="https://www.heart.org/en/healthy-living/fitness/fitness-basics/target-heart-rates">American Heart Association, Target heart rates chart</a></li></ul><h3>Watch makers (checked 8 December 2026)</h3><ul class="sources"><li><a href="https://www8.garmin.com/manuals-apac/webhelp/forerunner55/EN-SG/GUID-4DFB896E-9126-4839-A8C0-1F10053AAEF2-9583.html">Garmin, About heart rate zones and heart rate zone calculations (Forerunner 55 manual)</a></li><li><a href="https://www8.garmin.com/manuals/webhelp/GUID-C001C335-A8EC-4A41-AB0E-BAC434259F92/EN-US/GUID-30C91919-943C-44E9-8048-901AC0881AEA.html">Garmin, Setting your heart rate zones (fēnix 7 manual)</a></li><li><a href="https://www8.garmin.com/manuals/webhelp/forerunner45/EN-US/GUID-28038039-8D8B-4672-8412-E2E4C5A822E2.html">Garmin, Customizing your heart rate zones and maximum heart rate (Forerunner 45 manual)</a></li><li><a href="https://support.garmin.com/en-US/?faq=w8qlOr7BQ16Z82HVrevpw9">Garmin, Understanding and customizing your heart rate zones (support)</a></li><li><a href="https://www.garmin.com/en-US/blog/fitness/how-you-can-train-by-heart-rate-zones-using-garmin/">Garmin blog, How you can train by heart rate zones using Garmin</a></li><li><a href="https://support.apple.com/guide/watch/apd897dccddf/watchos">Apple, Apple Watch User Guide: View Heart Rate Zones</a></li><li><a href="https://support.polar.com/en/support/how_can_i_edit_sport_profiles_in_polar_flow_web_service_all_devices">Polar, How can I edit sport profiles and training views in Polar Flow?</a></li><li><a href="https://support.coros.com/hc/en-us/articles/360040258391-Setting-Resting-and-Max-Heart-Rate-Data">COROS, Setting resting and max heart rate data (support)</a></li><li><a href="https://coros.com/stories/coros-metrics/coros-heart-rate-zones-the-ultimate-guide">COROS, Heart rate zones: the ultimate guide</a></li><li><a href="https://support.google.com/fitbit/answer/14237938">Google, Track your heart rate with your Pixel Watch or Fitbit device (help)</a></li></ul>
+</section>
+<section id="credits" hidden></section>
+<a class="btn noprint" href="easy-unfold-heart-rate-zones-cheat-sheet.pdf">Download the printable PDF</a>
+
+<footer>Facts checked 8 December 2026. General information, not medical advice. The diagrams in the video are made by Easy Unfold. Easy Unfold: anything, unfolded · <a href="https://www.youtube.com/@EasyUnfold">YouTube @EasyUnfold</a> · <a href="https://easyunfold.github.io/guides/">all free guides</a></footer>
+</main>
+<script>
+/*CALC-START*/
+// Rekenregels. inp = {age, hi, talk, test}; elk een getal of null (leeg veld).
+function hrZones(inp){
+  const r={ok:false,empty:false,errors:[],notes:[]};
+  if(inp.age===null){r.empty=true;return r}
+  if(!(inp.age>=10&&inp.age<=100)){r.errors.push('Enter your age in years: a number between 10 and 100.');return r}
+  const names={hi:'highest heart rate',talk:'talk test heart rate',test:'30-minute test average'};
+  for(const k of ['hi','talk','test']){const v=inp[k];
+    if(v!==null&&!(v>=60&&v<=230))r.errors.push('Your '+names[k]+' ('+v+') does not look like a heart rate. Enter a number between 60 and 230 bpm, or leave the field empty.')}
+  if(r.errors.length)return r;
+  const age=Math.round(inp.age),rd=v=>v===null?null:Math.round(v),hi=rd(inp.hi),talk=rd(inp.talk),test=rd(inp.test);
+  const F=Math.round((2080-7*age)/10);           // 208 − 0,7 × leeftijd
+  const W=220-age;                               // wat het horloge waarschijnlijk aanneemt
+  let M=F,mMeas=false;
+  if(hi!==null){
+    if(hi>=F){M=hi;mMeas=true}
+    else r.notes.push('Your highest reading ('+hi+') is below the formula ('+F+'), so the calculator keeps the formula for now. Most everyday runs never reach your true maximum.')}
+  const aMeas=talk!==null,tMeas=test!==null;
+  if(aMeas&&tMeas&&talk>=test)r.errors.push('Your talk test heart rate ('+talk+') should be lower than your 30-minute test average ('+test+'). The talk test marks the top of easy. The 30-minute test marks the top of hard. Check both numbers.');
+  const over=(v,n)=>{if(v===null||v<M)return;
+    r.errors.push(mMeas?'Your '+n+' ('+v+') cannot be at or above your ceiling ('+M+'). Check both numbers.'
+      :'Your '+n+' ('+v+') is at or above the formula ceiling ('+M+'). So your real ceiling is higher than the formula says. Fill in the highest heart rate you have seen (check 1).')};
+  over(test,names.test);over(talk,names.talk);
+  if(r.errors.length)return r;
+  const A=aMeas?talk:Math.round(M*70/100),T=tMeas?test:Math.round(M*90/100);
+  if(T-A<2){
+    r.errors.push(aMeas&&tMeas?'Your talk test heart rate ('+A+') and your 30-minute test average ('+T+') are almost the same. There should be a clear gap between the top of easy and the top of hard. Repeat one of the two tests.'
+      :aMeas?'Your talk test heart rate ('+A+') is at or above the estimated top of zone 4 ('+T+', 90% of your ceiling). That usually means your real ceiling is higher than '+M+'. Fill in the highest heart rate you have seen, or do the 30-minute test.'
+      :'Your 30-minute test average ('+T+') is at or below the estimated top of zone 2 ('+A+', 70% of your ceiling). Check the number, or do the talk test so your first switch is measured too.');
+    return r}
+  let z3=tMeas?Math.round(T*95/100):Math.round(M*80/100),z3how=tMeas?'95% of your second switch':'80% of your ceiling';
+  if(z3<=A||z3>=T){z3=Math.round((A+T)/2);z3how='halfway between your switches';
+    r.notes.push('The standard line between zone 3 and zone 4 did not fit between your two switches, so it is placed halfway.')}
+  const z1=aMeas?Math.round(A*85/100):Math.round(M*60/100);
+  r.ok=true;r.age=age;r.formula=F;r.ceiling=M;r.watchMax=W;
+  r.tops=[z1,A,z3,T,M];
+  r.zones=[[null,z1],[z1+1,A],[A+1,z3],[z3+1,T],[T+1,M]];
+  r.lines=[{meas:false,how:aMeas?'85% of your first switch':'60% of your ceiling'},
+           {meas:aMeas,how:aMeas?'your talk test':'70% of your ceiling'},
+           {meas:false,how:z3how},
+           {meas:tMeas,how:tMeas?'your 30-minute test':'90% of your ceiling'},
+           {meas:mMeas,how:mMeas?'your highest reading':'208 − 0.7 × age'}];
+  const w=[50,60,70,80,90,100].map(p=>Math.round(W*p/100));
+  r.watchLo=w[0];r.watchTops=w.slice(1);
+  r.watch=[[w[0],w[1]],[w[1]+1,w[2]],[w[2]+1,w[3]],[w[3]+1,w[4]],[w[4]+1,w[5]]];
+  return r}
+// In welke zone valt een hartslag? 0 = onder zone 1 (alleen horloge), 6 = boven het plafond.
+function zoneOf(bpm,tops,lo){if(lo!==undefined&&bpm<lo)return 0;for(let i=0;i<5;i++)if(bpm<=tops[i])return i+1;return 6}
+/*CALC-END*/
+const $=id=>document.getElementById(id);
+const KEY='eu-hrz',NAMES={"1": "Recovery", "2": "Easy", "3": "Comfortably hard", "4": "Hard", "5": "All-out"},EX={"age": 40, "hi": 198, "talk": 153, "test": 176, "run": 150};
+let st={};try{st=JSON.parse(localStorage.getItem(KEY)||'{}')||{}}catch(e){}
+st.v=st.v||{};st.ck=st.ck||{};st.d=st.d||{};
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
+const num=k=>{const s=st.v[k];if(s===undefined||s===null||String(s).trim()==='')return null;const n=Number(s);return isFinite(n)?n:NaN};
+const rng=z=>z[0]===null?'up to '+z[1]:z[0]+'–'+z[1];
+const zname=n=>n===0?'below zone 1':n===6?'above the ceiling':'zone '+n;
+function fields(){document.querySelectorAll('[data-f]').forEach(x=>{const v=st.v[x.dataset.f];if(document.activeElement!==x)x.value=(v===undefined||v===null)?'':v})}
+function table(r){
+  let h='<table class="zt"><thead><tr><th>Zone</th><th>Your zones<small>bpm · the label is for the top line</small></th><th>What your watch probably shows<small>220 − age</small></th></tr></thead><tbody>';
+  for(let i=0;i<5;i++){
+    const mine=r?'<span class="bpm">'+rng(r.zones[i])+'</span><span class="pill '+(r.lines[i].meas?'mea">MEASURED':'est">ESTIMATED')+'</span><span class="how">'+r.lines[i].how+'</span>':'<span class="blank"></span>';
+    h+='<tr><td><span class="z z'+(i+1)+'">'+(i+1)+'</span><b>'+NAMES[i+1]+'</b></td><td>'+mine+'</td><td class="w">'+(r?r.watch[i][0]+'–'+r.watch[i][1]:'<span class="blank"></span>')+'</td></tr>';
+    if(i===1)h+='<tr class="sw"><td colspan="3"><b>First switch</b> first threshold'+(r?' · '+r.tops[1]+' bpm':'')+'</td></tr>';
+    if(i===3)h+='<tr class="sw"><td colspan="3"><b>Second switch</b> second threshold'+(r?' · '+r.tops[3]+' bpm':'')+'</td></tr>'}
+  return h+'</tbody></table>'}
+function bars(r,run){
+  const lo=r.watchLo,hi=Math.max(r.ceiling,r.watchMax),pc=v=>Math.max(0,Math.min(100,(v-lo)/(hi-lo)*100));
+  const row=(tops,from)=>{let h='',a=from;for(let i=0;i<5;i++){const l=pc(a),w=pc(tops[i])-l;if(w>0)h+='<i class="z'+(i+1)+'" style="left:'+l.toFixed(2)+'%;width:'+w.toFixed(2)+'%">'+(w>7?i+1:'')+'</i>';a=tops[i]}
+    if(run!==null&&run>=lo&&run<=hi)h+='<u style="left:'+pc(run).toFixed(2)+'%"></u>';return h};
+  return '<div class="r"><span>You</span><div class="b">'+row(r.tops,lo)+'</div></div><div class="r"><span>Watch</span><div class="b">'+row(r.watchTops,lo)+'</div></div><div class="ax"><span>'+lo+' bpm</span><span>'+hi+' bpm</span></div>'}
+function calc(){
+  const inp={age:num('age'),hi:num('hi'),talk:num('talk'),test:num('test')};
+  for(const k in inp)if(Number.isNaN(inp[k]))inp[k]=-1;
+  const r=hrZones(inp),run=num('run');
+  let m='';
+  r.errors.forEach(t=>m+='<p class="err"><b>Check your numbers.</b> '+t+'</p>');
+  r.notes.forEach(t=>m+='<p class="inf">'+t+'</p>');
+  if(r.empty)m='<p class="inf noprint">Enter your age to see your zones. The three other fields are optional: every one you fill in turns an estimated line into a measured one.</p>';
+  $('msg').innerHTML=m;
+  $('zt').innerHTML=table(r.ok?r:null);
+  $('fval').textContent=(inp.age!==null&&inp.age>=10&&inp.age<=100)?'At age '+Math.round(inp.age)+' that is '+Math.round((2080-7*Math.round(inp.age))/10)+' bpm.':'';
+  if(!r.ok){$('sum').innerHTML='';$('cmp').innerHTML='';$('runout').innerHTML='';return}
+  const d=r.ceiling-r.watchMax;
+  $('sum').innerHTML='Your ceiling: <b>'+r.ceiling+' bpm</b> ('+(r.lines[4].meas?'measured: your highest reading':'estimated: 208 − 0.7 × age')+'). Your watch probably assumes <b>'+r.watchMax+'</b>'
+    +(d===0?': the same, because the two formulas cross at age 40.':': '+Math.abs(d)+(Math.abs(d)===1?' beat ':' beats ')+(d>0?'lower.':'higher.'))
+    +' Your zone 2 ends at <b>'+r.tops[1]+'</b>. On the watch it probably ends at <b>'+r.watchTops[1]+'</b>.';
+  const okRun=run!==null&&run>=40&&run<=240;
+  $('cmp').innerHTML=bars(r,okRun?Math.round(run):null);
+  if(run===null)$('runout').innerHTML='';
+  else if(!okRun)$('runout').innerHTML='That does not look like a heart rate. Enter a number in beats per minute.';
+  else{const b=Math.round(run),a=zoneOf(b,r.watchTops,r.watchLo),c=zoneOf(b,r.tops);
+    $('runout').innerHTML='At '+b+' bpm your watch probably says <b>'+zname(a)+'</b>. On your own zones it is <b>'+zname(c)+'</b>.'
+      +(c===6?' If that reading is real, and not an early spike, enter it as your highest heart rate.':a===c?' Same zone on both.':'')}
+}
+document.querySelectorAll('[data-f]').forEach(x=>x.addEventListener('input',()=>{st.v[x.dataset.f]=x.value;save();fields();calc()}));
+document.querySelectorAll('[data-k]').forEach(x=>{x.checked=!!st.ck[x.dataset.k];x.addEventListener('change',()=>{st.ck[x.dataset.k]=x.checked;save()})});
+document.querySelectorAll('[data-d]').forEach(x=>{x.value=st.d[x.dataset.d]||'';x.classList.toggle('emp',!x.value);x.addEventListener('change',()=>{st.d[x.dataset.d]=x.value;x.classList.toggle('emp',!x.value);save()})});
+$('ex').addEventListener('click',()=>{st.v=Object.assign({},EX);save();fields();calc()});
+$('clr').addEventListener('click',()=>{st.v={};save();fields();calc()});
+$('clrck').addEventListener('click',()=>{st.ck={};st.d={};save();document.querySelectorAll('[data-k]').forEach(x=>x.checked=false);document.querySelectorAll('[data-d]').forEach(x=>{x.value='';x.classList.add('emp')})});
+if(/[?&]example\b/.test(location.search)){st.v=Object.assign({},EX)}
+fields();calc();
+</script>
+</body>
+</html>
