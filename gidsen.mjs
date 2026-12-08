@@ -12,7 +12,7 @@ import { fileURLToPath } from 'node:url';
 const REPO = path.dirname(fileURLToPath(import.meta.url));
 const SITE = path.join(os.homedir(), 'Documents/02-YouTube/easy-unfold/06-publicatie/site');
 const REG = path.join(REPO, 'gidsen.json');
-const EIGEN = new Set(['.git', 'index.html', 'logo.png', 'README.md', '.nojekyll', 'links.json', 'bouw.mjs', 'publiceer.sh', 'gidsen.mjs', 'gidsen.json']);
+const EIGEN = new Set(['.git', 'index.html', 'logo.png', 'README.md', '.nojekyll', 'links.json', 'bouw.mjs', 'publiceer.sh', 'gidsen.mjs', 'gidsen.json', 'covers']); // covers/ = Instagram-omslagen (omslag-host.mjs, 8 dec 2026)
 const OVERSLAAN = new Set(['links']); // oude Netlify-linkpagina: de root is nu de linkpagina
 
 const oud = fs.existsSync(REG) ? JSON.parse(fs.readFileSync(REG, 'utf8')) : { mappen: [] };
