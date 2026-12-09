@@ -1,6 +1,6 @@
 {
  "_uitleg": "Mappen die gidsen.mjs beheert (gidsen, /guides/, aliassen). Niet met de hand aanpassen.",
- "bijgewerkt": "2026-12-09T09:09:21.839Z",
+ "bijgewerkt": "2026-12-09T11:00:47.014Z",
  "mappen": [
   "2x2",
   "4x4",
@@ -11,6 +11,8 @@
   "bats",
   "bats-blind",
   "blind-as-a-bat",
+  "boiler-pressure",
+  "boiler-pressure-too-high",
   "breaker",
   "breaker-checklist",
   "breathing",
@@ -52,6 +54,7 @@
   "heat-pump-calculator",
   "heat-pumps",
   "heatpump",
+  "high-boiler-pressure",
   "how-ai-agents-work",
   "how-gps-works",
   "how-heat-pumps-work",

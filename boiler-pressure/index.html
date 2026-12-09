@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Boiler Pressure Too High? How to Lower It and Find the Cause (Pressure Checker) · Easy Unfold</title>
+<meta name="description" content="Boiler pressure too high? Read it cold, close the filling loop, let a little water out at a radiator and do the swing test. Free pressure checker: enter your cold and hot reading to see if it's too much water or a flat expansion vessel, plus when to call a Gas Safe engineer. Printable.">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0A0A0A;--paper:#F2F2EE;--volt:#D4FF00;--red:#FF5A4E;--card:#141414;--line:#2a2a2a;--mute:#b9bab0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink);color:var(--paper);font-family:Inter,system-ui,sans-serif;line-height:1.55}
+main{max-width:880px;margin:0 auto;padding:28px 16px 64px}
+a{color:var(--volt)}
+.top{display:flex;align-items:center;gap:10px;font:700 13px 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--volt);text-decoration:none}
+h1,h2{font-family:Archivo,sans-serif;font-weight:900;line-height:.98;letter-spacing:-.01em}
+h1{font-size:clamp(36px,8vw,64px);margin:22px 0 14px}
+h1 span,h2 span{color:var(--volt)}
+h2{font-size:clamp(28px,5vw,40px);margin:56px 0 14px}
+h3{font-family:Archivo,sans-serif;font-weight:900;font-size:24px;margin:0 0 8px;line-height:1.05}
+.lead{font-size:19px;color:#d9dad2;max-width:680px}
+.video{position:relative;padding-top:56.25%;margin:26px 0 8px;border-radius:14px;overflow:hidden;background:#111;border:1px solid var(--line)}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.toc a{font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;padding:8px 12px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--paper)}
+.answer{margin:30px 0 0;padding:22px 24px;border-left:4px solid var(--volt);background:var(--card);border-radius:0 14px 14px 0}
+.box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;margin-top:16px;min-width:0}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end}
+.row label{display:flex;flex-direction:column;gap:6px;font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);flex:1 1 150px;min-width:0}
+input[type=number],select{min-width:0;width:100%;font:600 18px Inter,sans-serif;padding:10px 12px;border-radius:10px;border:1px solid #444;background:#0d0d0d;color:var(--paper)}
+.out{margin-top:16px;padding:16px;border-radius:12px;background:#0d0d0d;border:1px solid #333;min-height:70px}
+.big{font:900 54px Archivo,sans-serif;color:var(--volt);line-height:1}
+.scale{position:relative;height:16px;border-radius:9px;background:#2a2f28;margin:26px 0 30px}
+.scale i{position:absolute;top:0;height:100%;border-radius:9px;background:var(--volt);opacity:.55}
+.scale b{position:absolute;top:-10px;width:4px;height:36px;background:var(--paper);border-radius:2px}
+.scale span{position:absolute;top:24px;font:700 11px 'JetBrains Mono',monospace;color:var(--mute);transform:translateX(-50%)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:16px}
+.grid .box{margin:0}
+.blocks{display:flex;align-items:flex-end;gap:4px;height:120px;margin-top:14px}
+.blocks div{border-radius:6px 6px 0 0;font:700 11px 'JetBrains Mono',monospace;color:var(--ink);display:flex;align-items:flex-start;justify-content:center;padding-top:4px;min-width:0}
+.weeks{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-top:14px}
+.weeks label{display:flex;gap:10px;align-items:center;background:#0d0d0d;border:1px solid var(--line);border-radius:10px;padding:10px 12px;cursor:pointer;font-size:15px}
+.weeks input{width:22px;height:22px;accent-color:var(--volt);flex:0 0 22px}
+.weeks input:checked+span{opacity:.5;text-decoration:line-through}
+.bar{height:8px;background:#222;border-radius:9px;margin-top:12px;overflow:hidden}.bar i{display:block;height:100%;background:var(--volt);width:0}
+button{font:700 13px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;background:transparent;color:var(--paper);border:1px solid #444;border-radius:999px;padding:10px 14px;cursor:pointer;margin:6px 6px 0 0}
+button:hover{border-color:var(--volt);color:var(--volt)}
+.warn{border:2px solid var(--red);border-radius:14px;padding:16px 18px;margin-top:16px;background:#1d0e0d}
+.warn b{color:var(--red)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+.tw{overflow-x:auto}
+td,th{text-align:left;padding:10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+svg.tr{width:100%;height:auto;margin-top:12px;border-radius:12px;background:#0d0d0d;border:1px solid #333}
+footer{margin-top:60px;color:var(--mute);font-size:14px}
+footer li{margin-bottom:6px;overflow-wrap:anywhere}
+@media print{
+  body{background:#fff;color:#000} .video,.toc,button,.noprint{display:none!important}
+  .box,.answer,.weeks label{background:#fff;border-color:#999;color:#000} .lead{color:#333}
+  h1 span,h2 span,a,.big{color:#000} .warn{background:#fff} .out{background:#fff;color:#000;border-color:#999}
+  input[type=number],select{background:#fff;color:#000} h2{margin-top:28px} .box{page-break-inside:avoid} footer,footer a{color:#222!important}
+  .blocks div{border:1px solid #000}
+}
+
+.row input,.row select{min-width:0;width:100%;box-sizing:border-box}
+.grid .box,.mf .box{min-width:0}
+.big{font:900 56px Archivo,sans-serif;color:var(--volt);line-height:1}
+.steps{padding-left:0}
+.steps li{list-style:none;margin:10px 0;display:flex;gap:12px;align-items:flex-start}
+.steps input{transform:scale(1.4);margin-top:5px;flex:0 0 auto}
+.steps b{color:var(--volt)}
+.steps .done{opacity:.55;text-decoration:line-through}
+.mf{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:16px}
+.mf .box{margin:0}.mf .m{color:var(--red);font-weight:700}
+.starwrap{display:flex;gap:20px;flex-wrap:wrap;align-items:center}
+.starwrap svg{width:260px;max-width:100%;height:auto}
+.card{border:2px dashed #8E9B88;border-radius:14px;padding:18px;margin-top:16px}
+.card ol{margin:8px 0 0 18px;padding:0}.card li{margin:4px 0}
+.printonly{display:none}
+@media print{.noprint,.video{display:none!important}.printonly{display:block!important}.card{border-color:#444;break-inside:avoid}.box{break-inside:avoid}.steps input{transform:none}.big{color:#222!important}}
+
+.aps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:8px;margin-top:10px}
+.ap{display:flex;gap:10px;align-items:center;border:1px solid #3c4a36;border-radius:10px;padding:10px 12px;min-width:0}
+.ap i{margin-left:auto;font-style:normal;color:#8E9B88;font-family:'JetBrains Mono',monospace;font-size:12px;white-space:nowrap}
+.bar{height:26px;border-radius:8px;background:#141a12;border:1px solid #3c4a36;position:relative;overflow:hidden;margin-top:14px}
+.bar b{position:absolute;left:0;top:0;bottom:0;background:var(--volt)}
+.bar s{position:absolute;top:-4px;bottom:-4px;width:3px;background:#F2F2EE}
+.q{margin:10px 0}.q button{margin:4px 6px 4px 0}
+@media print{.bar b{background:#888!important}}
+
+.ck{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.ck input{width:22px;height:22px;accent-color:#D4FF00;flex:0 0 auto;margin-top:2px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center} .row input,.row select{min-width:0;width:170px;padding:10px;border-radius:8px;border:2px solid #2a2a2a;background:#141414;color:inherit;font:600 18px Inter,sans-serif}
+.out{margin-top:12px;font-size:18px;line-height:1.5} .out b{color:#D4FF00}
+table{width:100%;border-collapse:collapse} td{padding:10px;border-bottom:1px solid var(--line);vertical-align:top} th{text-align:left;padding:10px;font:700 13px 'JetBrains Mono',monospace;letter-spacing:1px;color:#D4FF00;border-bottom:2px solid #2a2a2a}
+.tw{overflow-x:auto} small{opacity:.75}
+.cheat{border:2px solid #D4FF00;border-radius:14px;padding:16px}
+@media print{body{background:#fff;color:#000} .box,.answer,.out,.cheat{background:#fff;color:#000;border-color:#999} .out b,th{color:#000} a{color:#000} .video,.toc,button{display:none} h1 span,h2 span{color:#000} input,select{background:#fff!important;color:#000!important;border:1px solid #999!important} .cheat,tr{break-inside:avoid}}
+input[type=number]{width:100%;min-width:0;font:inherit;padding:12px;border-radius:10px;background:#141716;color:#F2F2EE;border:2px solid #3b4436;margin-top:6px} .row{display:flex;gap:14px;flex-wrap:wrap} .row>div{flex:1 1 140px;min-width:0} .stop li{margin:6px 0} .log td,.log th{padding:6px 8px} main,li,p,a,td{overflow-wrap:anywhere;word-break:break-word} main{max-width:100%;overflow-x:hidden} h1{overflow-wrap:break-word} .log{width:100%} .printrij{display:none} @media (max-width:480px){.row>div{flex:1 1 100%}} @media print{.box,.cheat,table,tr{break-inside:auto!important} h2{break-after:avoid} input,button{display:none} .top{color:#222!important} label{color:#222!important} #words{break-before:page} #steps{break-before:page} body{font-size:15px} #words+.box{break-inside:avoid!important} .printrij{display:table-row} .printrij td{height:30px;border-bottom:1px solid #999}}
+</style>
+</head>
+<body><main>
+<a class="top" href="https://www.youtube.com/@EasyUnfold">EASY UNFOLD · EVERYDAY PROBLEMS EXPLAINED</a>
+<h1>Boiler pressure <span>too high?</span></h1>
+<p class="lead">Lower it safely, find out why it climbed, and know when it's a job for an engineer. Use the checker with your own two readings.</p>
+
+<div class="toc"><a href="#checker">Pressure checker</a><a href="#steps">Four steps</a><a href="#log">Reading log</a><a href="#trap">The trap</a><a href="#stop">Call an engineer</a><a href="#words">Words</a><a href="easy-unfold-boiler-pressure-guide.pdf" download>Download PDF</a></div>
+<div class="answer"><b>The short answer:</b> your heating is a closed loop of water, and the pressure only climbs for two reasons: extra water got in (usually a filling loop tap left open), or the hot water has nowhere to expand (the expansion vessel lost its air). Normal is about 1 to 1.5 bar cold and up to about 2 bar hot. At 3 bar a relief valve opens and drips through a copper pipe outside. Let a little water out at a radiator to lower it; how the needle moves when the heating comes back on tells you the cause.</div>
+
+<h2 id="checker">Pressure <span>checker</span></h2>
+<div class="box"><p>Heating off for an hour, then read the gauge. Then heating on for half an hour, and read it again.</p>
+<div class="row"><div><label for="koud"><b>Cold reading (bar)</b></label><input id="koud" type="number" step="0.1" min="0" max="4" placeholder="e.g. 1.3"></div>
+<div><label for="warm"><b>Hot reading (bar)</b></label><input id="warm" type="number" step="0.1" min="0" max="4" placeholder="e.g. 2.8"></div></div>
+<div class="out" id="uit"></div></div>
+
+<h2 id="steps">The four steps, <span>in order</span></h2>
+<div class="cheat"><p>Tick them off as you go.</p><label class="ck"><input type="checkbox" data-k="s0"> <span><b>1 · Read it cold</b>: Turn the heating off at the boiler or the thermostat and wait about an hour for the radiators to cool. Write the number down. Above 2 bar cold = too much water. About 1 to 1.5 bar cold = the amount of water is fine; skip step 3.</span></label><label class="ck"><input type="checkbox" data-k="s1"> <span><b>2 · Close the filling loop</b>: Under the boiler: a short silver hose or a pair of small taps between the cold water pipe and the heating. Both taps fully closed: the slot or handle sits across the pipe, not along it. Close them by hand, never force them. A loose hose should be disconnected after use.</span></label><label class="ck"><input type="checkbox" data-k="s2"> <span><b>3 · Let a little out at a radiator</b>: Only with the heating off and cold. Pick a radiator downstairs. Towel under the small square bleed valve at the top corner, radiator key on, a quarter turn anticlockwise. Hiss of air, then water. Someone calls out the gauge. Close it, finger tight, at about 1.5 bar.</span></label><label class="ck"><input type="checkbox" data-k="s3"> <span><b>4 · The swing test</b>: Start cold at 1 to 1.5 bar. Heating on, check the gauge after half an hour. A rise of about half a bar = the expansion vessel works. A rise of a bar or more, heading for 3 = the vessel has lost its air: call an engineer.</span></label><p style="margin-top:12px"><button onclick="clearK('s')">Clear</button></p></div>
+
+<h2 id="log">Reading <span>log</span></h2>
+<div class="box"><p>Keep a few readings over a couple of days. A cold reading that creeps up with the taps closed means a filling loop tap is letting water through. Saved in this browser only.</p>
+<div class="row"><div><input id="lk" type="number" step="0.1" placeholder="cold bar"></div><div><input id="lw" type="number" step="0.1" placeholder="hot bar"></div><div><button onclick="logAdd()">Add reading</button></div></div>
+<div class="tw"><table class="log"><thead><tr><th>Date</th><th>Cold</th><th>Hot</th><th>Swing</th></tr></thead><tbody id="lb"></tbody><tbody><tr class="printrij"><td></td><td></td><td></td><td></td></tr><tr class="printrij"><td></td><td></td><td></td><td></td></tr><tr class="printrij"><td></td><td></td><td></td><td></td></tr><tr class="printrij"><td></td><td></td><td></td><td></td></tr><tr class="printrij"><td></td><td></td><td></td><td></td></tr><tr class="printrij"><td></td><td></td><td></td><td></td></tr></tbody></table></div>
+<p><button onclick="logClear()">Clear log</button></p></div>
+
+<h2 id="trap">The trap: <span>a flat vessel</span></h2>
+<div class="box"><ul><li>A flat vessel lets the pressure hit 3 bar every time the heating runs.</li><li>At 3 bar the relief valve dumps a little water outside.</li><li>So when the system cools, the pressure is too low.</li><li>You top it up with the filling loop, and the next evening it is back in the red.</li><li>Meanwhile the relief valve keeps opening, picks up grit and can start to drip for good.</li></ul><p><b>Letting water out fixes extra water. It can't fix a flat vessel.</b></p></div>
+
+<h2 id="stop">When to <span>call an engineer</span></h2>
+<div class="box stop"><ul><li>The needle still rises by a bar or more when the heating comes on (expansion vessel needs new air, or replacing)</li><li>The pressure creeps up while the system is cold, with both filling loop taps closed (a filling loop tap lets water through)</li><li>The copper pipe outside keeps dripping, even at normal pressure (the relief valve no longer seals)</li><li>The pressure keeps coming back after you lowered it</li><li>Anything inside the boiler casing: on a gas boiler that is the engineer&#x27;s job (UK: Gas Safe registered)</li></ul></div>
+
+<h2>Is it <span>dangerous?</span></h2>
+<div class="box"><p>A sealed system is built to protect itself: at 3 bar the relief valve opens, and many boilers switch off and show an error. So a high gauge is not a bomb, but it is a warning, and the cause won't fix itself. Never let water out at the boiler itself (it can be 70 to 80 °C), and never adjust the relief valve.</p></div>
+
+<h2 id="words">Words you <span>might see</span></h2>
+<div class="box tw"><table><tr><td><b>Sealed system</b></td><td>Boiler, pipes and radiators share one closed loop of water. Nothing is added unless someone tops it up.</td></tr><tr><td><b>Pressure gauge</b></td><td>The dial (or display) on the boiler in bar. Green zone usually 1 to 2 bar.</td></tr><tr><td><b>Filling loop</b></td><td>The short hose or pair of taps under the boiler that lets mains water into the heating to top it up.</td></tr><tr><td><b>Expansion vessel</b></td><td>A small tank (often red, or inside the casing) split by a rubber sheet: water on one side, a cushion of air on the other. The air squeezes like a spring when the water heats up.</td></tr><tr><td><b>Pre-charge</b></td><td>The air pressure inside the expansion vessel, usually around 1 bar. It slowly leaks away over the years.</td></tr><tr><td><b>Pressure relief valve (PRV)</b></td><td>Safety valve set at 3 bar. It lets water out through a copper pipe, usually through the outside wall.</td></tr><tr><td><b>Bleed valve</b></td><td>The small square valve at the top corner of a radiator. A radiator key opens it.</td></tr><tr><td><b>Lockout / fault code</b></td><td>Many boilers switch themselves off and show an error when the pressure is too high or too low.</td></tr></table></div>
+
+<h2>Sources</h2><ul><li><a href="https://www.britishgas.co.uk/heating/guides/boiler-pressure.html">British Gas: Boiler pressure guide</a></li><li><a href="https://www.britishgas.co.uk/heating/guides/what-is-a-pressure-relief-valve.html">British Gas: What is a pressure relief valve?</a></li><li><a href="https://www.homeserve.co.uk/heating/boiler-help-and-advice/boiler-how-to/boiler-pressure-too-high">HomeServe: Boiler pressure too high</a></li><li><a href="https://www.hometree.co.uk/blog/is-boiler-pressure-too-high/">Hometree: Is my boiler pressure too high?</a></li><li><a href="https://www.which.co.uk/reviews/boilers/article/boiler-maintenance/what-should-your-boiler-pressure-be-aRAh43F9Jwjn">Which?: What should your boiler pressure be?</a></li><li><a href="https://www.baxi.co.uk/help-and-advice/how-to-guides/how-to-fix-high-boiler-pressure">Baxi: How to fix high boiler pressure</a></li><li><a href="https://www.viessmann.co.uk/heating-advice/what-is-an-expansion-vessel">Viessmann: What is an expansion vessel?</a></li><li><a href="https://www.ageas.co.uk/solved/your-home/everything-about-boiler-pressure">Ageas: Everything about boiler pressure</a></li></ul>
+<h2>Photos</h2><ul><li>&quot;Radiator sleutel&quot; by Sil10napel, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Radiator_sleutel.jpg</li><li>&quot;Replacement of a central heating radiator, Hillegersberg, Rotterdam (2&quot; by Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons - © CC BY-SA 4.0 Intern, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Replacement_of_a_central_heating_radiator,_Hillegersberg,_Rotterdam_(2022)_06.jpg</li></ul>
+<p>The boiler, pressure gauge, expansion vessel, radiator and pipe in the video are 3D scenes made by Easy Unfold (Blender and three.js); they are schematic, not a specific brand. Figures vary a little between boilers: check your manual. This guide is general information; on a gas boiler, anything inside the casing is a job for a registered engineer. <a href="https://www.youtube.com/@EasyUnfold">More explainers on YouTube</a>.</p>
+</main>
+<script>
+function diag(k,w){
+ if(isNaN(k)) return 'Enter your cold reading first.';
+ if(k<1) return '<b>Too low, not too high.</b> Below 1 bar cold the boiler may lock out. Top up with the filling loop to about 1.5 bar, then close both taps. Keeps dropping? Look for a leak and call an engineer.';
+ let s='';
+ if(k>2) s+='<b>Too much water.</b> Above 2 bar while cold: close both filling loop taps (step 2) and let a little out at a radiator until about 1.5 bar (step 3). ';
+ else s+='<b>Cold reading OK.</b> The amount of water is fine; skip step 3. ';
+ if(isNaN(w)) return s+'<br>Now do the swing test: heating on, check again after half an hour.';
+ const sw=w-k;
+ if(k>2) return s+'<br>Do the swing test again <i>after</i> lowering it to 1.5 bar cold: a swing measured from a high start says little.';
+ if(sw>=1) return s+'<br><b>Swing '+sw.toFixed(1)+' bar: flat expansion vessel.</b> The air cushion has leaked away. Do not keep letting water out or topping up. Call a heating engineer (UK: Gas Safe registered) to recharge or replace the vessel.';
+ if(sw>0.7) return s+'<br><b>Swing '+sw.toFixed(1)+' bar: borderline.</b> Watch it for a few days in the reading log. If it reaches a bar or more, the vessel needs attention.';
+ return s+'<br><b>Swing '+sw.toFixed(1)+' bar: normal.</b> About half a bar is the expansion vessel doing its job. If it stays like this, you fixed it.';
+}
+function upd(){const k=parseFloat(document.getElementById('koud').value),w=parseFloat(document.getElementById('warm').value);document.getElementById('uit').innerHTML=diag(k,w)}
+['koud','warm'].forEach(i=>document.getElementById(i).oninput=upd);upd();
+const K='eu-boiler-pressure', st=JSON.parse(localStorage.getItem(K)||'{}');
+document.querySelectorAll('.ck input').forEach(x=>{const k=x.dataset.k;x.checked=!!st[k];x.onchange=()=>{st[k]=x.checked;localStorage.setItem(K,JSON.stringify(st))}});
+function clearK(p){document.querySelectorAll('.ck input').forEach(x=>{if(x.dataset.k[0]===p){x.checked=false;delete st[x.dataset.k]}});localStorage.setItem(K,JSON.stringify(st))}
+const LK='eu-boiler-log';
+function logDraw(){const L=JSON.parse(localStorage.getItem(LK)||'[]');document.getElementById('lb').innerHTML=L.map(r=>'<tr><td>'+r.d+'</td><td>'+(r.k??'')+'</td><td>'+(r.w??'')+'</td><td>'+((r.k!=null&&r.w!=null)?(r.w-r.k).toFixed(1):'')+'</td></tr>').join('')}
+function logAdd(){const k=parseFloat(document.getElementById('lk').value),w=parseFloat(document.getElementById('lw').value);if(isNaN(k)&&isNaN(w))return;const L=JSON.parse(localStorage.getItem(LK)||'[]');L.push({d:new Date().toLocaleDateString(),k:isNaN(k)?null:k,w:isNaN(w)?null:w});localStorage.setItem(LK,JSON.stringify(L));logDraw()}
+function logClear(){localStorage.removeItem(LK);logDraw()}
+logDraw();
+</script>
+</body></html>
