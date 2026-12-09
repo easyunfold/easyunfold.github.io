@@ -1,6 +1,6 @@
 {
  "_uitleg": "Mappen die gidsen.mjs beheert (gidsen, /guides/, aliassen). Niet met de hand aanpassen.",
- "bijgewerkt": "2026-12-08T23:51:22.657Z",
+ "bijgewerkt": "2026-12-09T09:09:21.839Z",
  "mappen": [
   "2x2",
   "4x4",
@@ -39,6 +39,7 @@
   "goldfish",
   "goldfish-3-second-memory",
   "goldfish-memory",
+  "goosebumps",
   "gps",
   "gps-cheat-sheet",
   "gps-works",
@@ -69,8 +70,10 @@
   "jumpstart",
   "left-handed",
   "lefty",
+  "mahjong",
   "phone-sales",
   "phones",
+  "play-mahjong",
   "poker",
   "poker-hands",
   "pokerhands",
