@@ -1,6 +1,6 @@
 {
  "_uitleg": "Mappen die gidsen.mjs beheert (gidsen, /guides/, aliassen). Niet met de hand aanpassen.",
- "bijgewerkt": "2026-12-09T11:00:47.014Z",
+ "bijgewerkt": "2026-12-09T12:09:48.359Z",
  "mappen": [
   "2x2",
   "4x4",
@@ -54,6 +54,7 @@
   "heat-pump-calculator",
   "heat-pumps",
   "heatpump",
+  "hiccups",
   "high-boiler-pressure",
   "how-ai-agents-work",
   "how-gps-works",
@@ -61,6 +62,7 @@
   "how-to-change-a-tire",
   "how-to-jump-start-a-car",
   "how-to-reset-a-breaker",
+  "how-to-stop-hiccups",
   "hr-zones",
   "hrv",
   "iceland",
@@ -119,6 +121,7 @@
   "what-is-the-vagus-nerve",
   "what-is-zone-2",
   "why-are-people-left-handed",
+  "why-do-we-hiccup",
   "wrinkly-fingers",
   "zealandia",
   "zone-2",
