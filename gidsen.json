@@ -1,6 +1,6 @@
 {
  "_uitleg": "Mappen die gidsen.mjs beheert (gidsen, /guides/, aliassen). Niet met de hand aanpassen.",
- "bijgewerkt": "2026-12-09T13:38:25.266Z",
+ "bijgewerkt": "2026-12-09T18:51:00.644Z",
  "mappen": [
   "2x2",
   "4x4",
@@ -80,6 +80,8 @@
   "jumpstart",
   "left-handed",
   "lefty",
+  "magnetic-field",
+  "magnetic-field-flip",
   "mahjong",
   "phone-sales",
   "phones",
@@ -87,6 +89,7 @@
   "poker",
   "poker-hands",
   "pokerhands",
+  "pole-flip",
   "pruney-fingers",
   "pulse",
   "radiator-not-heating",
