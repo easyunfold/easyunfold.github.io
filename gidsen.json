@@ -1,6 +1,6 @@
 {
  "_uitleg": "Mappen die gidsen.mjs beheert (gidsen, /guides/, aliassen). Niet met de hand aanpassen.",
- "bijgewerkt": "2026-12-09T12:52:07.064Z",
+ "bijgewerkt": "2026-12-09T13:38:25.266Z",
  "mappen": [
   "2x2",
   "4x4",
@@ -20,6 +20,8 @@
   "breathing",
   "breathing-timer",
   "change-a-tire",
+  "chess",
+  "chess-beginners",
   "console-sales",
   "consoles",
   "contactless",
@@ -63,6 +65,7 @@
   "how-heat-pumps-work",
   "how-to-change-a-tire",
   "how-to-jump-start-a-car",
+  "how-to-play-chess",
   "how-to-reset-a-breaker",
   "how-to-stop-hiccups",
   "hr-zones",
