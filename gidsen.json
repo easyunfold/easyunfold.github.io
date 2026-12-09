@@ -1,6 +1,6 @@
 {
  "_uitleg": "Mappen die gidsen.mjs beheert (gidsen, /guides/, aliassen). Niet met de hand aanpassen.",
- "bijgewerkt": "2026-12-09T12:09:48.359Z",
+ "bijgewerkt": "2026-12-09T12:52:07.064Z",
  "mappen": [
   "2x2",
   "4x4",
@@ -13,6 +13,8 @@
   "blind-as-a-bat",
   "boiler-pressure",
   "boiler-pressure-too-high",
+  "bow-tie",
+  "bowtie",
   "breaker",
   "breaker-checklist",
   "breathing",
@@ -98,6 +100,7 @@
   "solve-2x2",
   "tap-to-pay",
   "tie",
+  "tie-a-bow-tie",
   "tie-a-tie",
   "tire",
   "toilet-running",
