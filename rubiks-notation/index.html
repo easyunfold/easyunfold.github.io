@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rubik's Cube Notation Explained: Cheat Sheet (R, U, R', M, x) · Easy Unfold</title>
+<meta name="description" content="Rubik's Cube notation on one page: R L U D F B, prime ('), 2, wide moves (r, Rw), slices (M, E, S) and rotations (x, y, z) in plain words. The one rule: every turn is clockwise as if you look straight at that side. Includes an algorithm reader and a printable cheat sheet.">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0A0A0A;--paper:#F2F2EE;--volt:#D4FF00;--red:#FF5A4E;--card:#141414;--line:#2a2a2a;--mute:#b9bab0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink);color:var(--paper);font-family:Inter,system-ui,sans-serif;line-height:1.55}
+main{max-width:880px;margin:0 auto;padding:28px 16px 64px}
+a{color:var(--volt)}
+.top{display:flex;align-items:center;gap:10px;font:700 13px 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--volt);text-decoration:none}
+h1,h2{font-family:Archivo,sans-serif;font-weight:900;line-height:.98;letter-spacing:-.01em}
+h1{font-size:clamp(36px,8vw,64px);margin:22px 0 14px}
+h1 span,h2 span{color:var(--volt)}
+h2{font-size:clamp(28px,5vw,40px);margin:56px 0 14px}
+h3{font-family:Archivo,sans-serif;font-weight:900;font-size:24px;margin:0 0 8px;line-height:1.05}
+.lead{font-size:19px;color:#d9dad2;max-width:680px}
+.video{position:relative;padding-top:56.25%;margin:26px 0 8px;border-radius:14px;overflow:hidden;background:#111;border:1px solid var(--line)}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.toc a{font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;padding:8px 12px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--paper)}
+.answer{margin:30px 0 0;padding:22px 24px;border-left:4px solid var(--volt);background:var(--card);border-radius:0 14px 14px 0}
+.box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;margin-top:16px;min-width:0}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end}
+.row label{display:flex;flex-direction:column;gap:6px;font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);flex:1 1 150px;min-width:0}
+input[type=number],select{min-width:0;width:100%;font:600 18px Inter,sans-serif;padding:10px 12px;border-radius:10px;border:1px solid #444;background:#0d0d0d;color:var(--paper)}
+.out{margin-top:16px;padding:16px;border-radius:12px;background:#0d0d0d;border:1px solid #333;min-height:70px}
+.big{font:900 54px Archivo,sans-serif;color:var(--volt);line-height:1}
+.scale{position:relative;height:16px;border-radius:9px;background:#2a2f28;margin:26px 0 30px}
+.scale i{position:absolute;top:0;height:100%;border-radius:9px;background:var(--volt);opacity:.55}
+.scale b{position:absolute;top:-10px;width:4px;height:36px;background:var(--paper);border-radius:2px}
+.scale span{position:absolute;top:24px;font:700 11px 'JetBrains Mono',monospace;color:var(--mute);transform:translateX(-50%)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:16px}
+.grid .box{margin:0}
+.blocks{display:flex;align-items:flex-end;gap:4px;height:120px;margin-top:14px}
+.blocks div{border-radius:6px 6px 0 0;font:700 11px 'JetBrains Mono',monospace;color:var(--ink);display:flex;align-items:flex-start;justify-content:center;padding-top:4px;min-width:0}
+.weeks{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-top:14px}
+.weeks label{display:flex;gap:10px;align-items:center;background:#0d0d0d;border:1px solid var(--line);border-radius:10px;padding:10px 12px;cursor:pointer;font-size:15px}
+.weeks input{width:22px;height:22px;accent-color:var(--volt);flex:0 0 22px}
+.weeks input:checked+span{opacity:.5;text-decoration:line-through}
+.bar{height:8px;background:#222;border-radius:9px;margin-top:12px;overflow:hidden}.bar i{display:block;height:100%;background:var(--volt);width:0}
+button{font:700 13px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;background:transparent;color:var(--paper);border:1px solid #444;border-radius:999px;padding:10px 14px;cursor:pointer;margin:6px 6px 0 0}
+button:hover{border-color:var(--volt);color:var(--volt)}
+.warn{border:2px solid var(--red);border-radius:14px;padding:16px 18px;margin-top:16px;background:#1d0e0d}
+.warn b{color:var(--red)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+.tw{overflow-x:auto}
+td,th{text-align:left;padding:10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+svg.tr{width:100%;height:auto;margin-top:12px;border-radius:12px;background:#0d0d0d;border:1px solid #333}
+footer{margin-top:60px;color:var(--mute);font-size:14px}
+footer li{margin-bottom:6px;overflow-wrap:anywhere}
+@media print{
+  body{background:#fff;color:#000} .video,.toc,button,.noprint{display:none!important}
+  .box,.answer,.weeks label{background:#fff;border-color:#999;color:#000} .lead{color:#333}
+  h1 span,h2 span,a,.big{color:#000} .warn{background:#fff} .out{background:#fff;color:#000;border-color:#999}
+  input[type=number],select{background:#fff;color:#000} h2{margin-top:28px} .box{page-break-inside:avoid} footer,footer a{color:#222!important}
+  .blocks div{border:1px solid #000}
+}
+
+.row input,.row select{min-width:0;width:100%;box-sizing:border-box}
+.grid .box,.mf .box{min-width:0}
+.big{font:900 56px Archivo,sans-serif;color:var(--volt);line-height:1}
+.steps{padding-left:0}
+.steps li{list-style:none;margin:10px 0;display:flex;gap:12px;align-items:flex-start}
+.steps input{transform:scale(1.4);margin-top:5px;flex:0 0 auto}
+.steps b{color:var(--volt)}
+.steps .done{opacity:.55;text-decoration:line-through}
+.mf{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:16px}
+.mf .box{margin:0}.mf .m{color:var(--red);font-weight:700}
+.starwrap{display:flex;gap:20px;flex-wrap:wrap;align-items:center}
+.starwrap svg{width:260px;max-width:100%;height:auto}
+.card{border:2px dashed #8E9B88;border-radius:14px;padding:18px;margin-top:16px}
+.card ol{margin:8px 0 0 18px;padding:0}.card li{margin:4px 0}
+.printonly{display:none}
+@media print{.noprint,.video{display:none!important}.printonly{display:block!important}.card{border-color:#444;break-inside:avoid}.box{break-inside:avoid}.steps input{transform:none}.big{color:#222!important}}
+
+.aps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:8px;margin-top:10px}
+.ap{display:flex;gap:10px;align-items:center;border:1px solid #3c4a36;border-radius:10px;padding:10px 12px;min-width:0}
+.ap i{margin-left:auto;font-style:normal;color:#8E9B88;font-family:'JetBrains Mono',monospace;font-size:12px;white-space:nowrap}
+.bar{height:26px;border-radius:8px;background:#141a12;border:1px solid #3c4a36;position:relative;overflow:hidden;margin-top:14px}
+.bar b{position:absolute;left:0;top:0;bottom:0;background:var(--volt)}
+.bar s{position:absolute;top:-4px;bottom:-4px;width:3px;background:#F2F2EE}
+.q{margin:10px 0}.q button{margin:4px 6px 4px 0}
+@media print{.bar b{background:#888!important}}
+
+.ck{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.ck input{width:22px;height:22px;accent-color:#D4FF00;flex:0 0 auto;margin-top:2px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center} .row input,.row select{min-width:0;width:170px;padding:10px;border-radius:8px;border:2px solid #2a2a2a;background:#141414;color:inherit;font:600 18px Inter,sans-serif}
+.out{margin-top:12px;font-size:18px;line-height:1.5} .out b{color:#D4FF00}
+table{width:100%;border-collapse:collapse} td{padding:10px;border-bottom:1px solid var(--line);vertical-align:top} th{text-align:left;padding:10px;font:700 13px 'JetBrains Mono',monospace;letter-spacing:1px;color:#D4FF00;border-bottom:2px solid #2a2a2a}
+.tw{overflow-x:auto} small{opacity:.75}
+.cheat{border:2px solid #D4FF00;border-radius:14px;padding:16px}
+@media print{body{background:#fff;color:#000} .box,.answer,.out,.cheat{background:#fff;color:#000;border-color:#999} .out b,th{color:#000} a{color:#000} .video,.toc,button{display:none} h1 span,h2 span{color:#000} input,select{background:#fff!important;color:#000!important;border:1px solid #999!important} .cheat,tr{break-inside:avoid}}
+li,p{overflow-wrap:anywhere} .lt{font-family:JetBrains Mono,monospace;font-size:22px;color:#D4FF00;white-space:nowrap} input.alg{width:100%;min-width:0;box-sizing:border-box;font:700 20px JetBrains Mono,monospace;padding:12px;border-radius:10px;background:#141716;color:#F2F2EE;border:2px solid #3b4436;margin-top:8px} ol.rd li{margin:6px 0} .bad{color:#FF5A4E} .cnt{display:flex;gap:10px;align-items:center;flex-wrap:wrap} .cnt b{font-size:28px;min-width:2ch} @media print{.box,.cheat,table,tr{break-inside:auto!important} h2{break-after:avoid} input.alg,button,.noprint{display:none} .lt{color:#000}}
+</style>
+</head>
+<body><main>
+<a class="top" href="https://www.youtube.com/@EasyUnfold">EASY UNFOLD · RUBIK'S CUBE &amp; PUZZLES</a>
+<h1>Rubik's Cube Notation: <span>the cheat sheet</span></h1>
+<p class="lead">Every letter from the video on one page, plus a reader that turns any algorithm into plain words. Print it and keep it next to your cube.</p>
+
+<div class="toc"><a href="#rule">The one rule</a><a href="#letters">Six letters</a><a href="#table">Every turn</a><a href="#reader">Algorithm reader</a><a href="#test">6-round test</a><a href="#extra">Wide, slices, x y z</a><a href="#mistakes">Mistakes</a><a href="#words">Words</a><a href="easy-unfold-rubiks-notation-cheat-sheet.pdf" download>Download PDF</a></div>
+<div class="answer" id="rule"><b>The one rule:</b> every letter is a side of the cube, named from where you sit (not by its color). A letter on its own is a quarter turn <b>clockwise, as if you were looking straight at that side</b>. A prime (') means the other way; a 2 means a half turn.</div>
+
+<h2 id="letters">The six <span>letters</span></h2>
+<div class="box tw"><p>Hold the cube with one side facing you, and keep that grip while you follow an algorithm.</p><table><tr><td><b class="lt">F</b></td><td><b>Front</b> · The side facing you.</td></tr><tr><td><b class="lt">R</b></td><td><b>Right</b> · The side on your right.</td></tr><tr><td><b class="lt">L</b></td><td><b>Left</b> · The side on your left.</td></tr><tr><td><b class="lt">U</b></td><td><b>Up</b> · The top.</td></tr><tr><td><b class="lt">D</b></td><td><b>Down</b> · The bottom.</td></tr><tr><td><b class="lt">B</b></td><td><b>Back</b> · The side facing away from you (you cannot see it).</td></tr></table></div>
+
+<h2 id="table">Every turn, <span>in plain words</span></h2>
+<div class="box tw"><table><tr><th>Move</th><th>What moves</th><th>Prime</th><th>What moves</th></tr><tr><td><b class="lt">R</b></td><td>Right side · front stickers up</td><td><b class="lt">R'</b></td><td>front stickers down</td></tr><tr><td><b class="lt">L</b></td><td>Left side · front stickers down</td><td><b class="lt">L'</b></td><td>front stickers up</td></tr><tr><td><b class="lt">U</b></td><td>Top · front row to the left</td><td><b class="lt">U'</b></td><td>front row to the right</td></tr><tr><td><b class="lt">D</b></td><td>Bottom · front row to the right</td><td><b class="lt">D'</b></td><td>front row to the left</td></tr><tr><td><b class="lt">F</b></td><td>Front · clockwise, like a wall clock</td><td><b class="lt">F'</b></td><td>counterclockwise</td></tr><tr><td><b class="lt">B</b></td><td>Back · clockwise seen from behind</td><td><b class="lt">B'</b></td><td>the other way</td></tr></table>
+<p>R and L are mirror images, and so are U and D. Any letter with a 2 (R2, U2 …) is a half turn: direction doesn't matter.</p></div>
+
+<h2 id="reader">Algorithm <span>reader</span></h2>
+<div class="box"><p>Type or paste any algorithm. You get every move in plain words, in order.</p>
+<input class="alg" id="alg" value="R U R' U'" aria-label="Algorithm" spellcheck="false" autocomplete="off">
+<ol class="rd" id="rd"></ol></div>
+
+<h2 id="test">The 6-round <span>test</span></h2>
+<div class="box"><p>Start from a solved cube and do R U R' U' six times. If you read every letter right, the cube is solved again. Not solved? One of the letters went the wrong way.</p>
+<div class="cnt"><button onclick="tik(1)">+1 round</button><b id="rnd">0</b><button onclick="tik(-99)">Reset</button><span id="rmsg"></span></div></div>
+
+<h2 id="extra">Wide moves, slices <span>and x y z</span></h2>
+<div class="box tw"><table><tr><td style="white-space:nowrap"><b class="lt">r or Rw</b></td><td>Wide move: the right side and the middle layer together, like R. Same for l, u, d, f, b (Lw, Uw …).</td></tr><tr><td style="white-space:nowrap"><b class="lt">M</b></td><td>Middle slice between L and R. Turns like L.</td></tr><tr><td style="white-space:nowrap"><b class="lt">E</b></td><td>Middle slice between U and D. Turns like D.</td></tr><tr><td style="white-space:nowrap"><b class="lt">S</b></td><td>Slice between F and B. Turns like F.</td></tr><tr><td style="white-space:nowrap"><b class="lt">x</b></td><td>Turn the whole cube like R.</td></tr><tr><td style="white-space:nowrap"><b class="lt">y</b></td><td>Turn the whole cube like U.</td></tr><tr><td style="white-space:nowrap"><b class="lt">z</b></td><td>Turn the whole cube like F.</td></tr></table></div>
+
+<h2 id="mistakes">Mistakes that <span>trip people up</span></h2>
+<div class="box tw"><table><tr><td><b>Reading letters as colors</b></td><td>R is the right side, not red. B is the back, not blue. On a standard cube with yellow on top and green in front, the right side is orange.</td></tr><tr><td><b>Turning L like R</b></td><td>L clockwise is judged from the left side, so its front stickers go down. R and L are mirror images; so are U and D.</td></tr><tr><td><b>Missing a prime</b></td><td>The &#x27; is tiny. One missed prime turns that side the wrong way and the whole algorithm fails. Say each move out loud.</td></tr><tr><td><b>Letting the cube spin in your hands</b></td><td>If the cube turns halfway through an algorithm, every letter after it points at a different side. Keep your grip still, unless the algorithm says x, y or z.</td></tr><tr><td><b>Treating R2 as two different moves</b></td><td>R2 is a half turn. R2 and R2&#x27; end in the same place, so the direction doesn&#x27;t matter.</td></tr></table></div>
+
+<h2 id="words">Words you <span>might see</span></h2>
+<div class="box tw"><table><tr><td><b>Algorithm</b></td><td>A line of moves in notation, read left to right.</td></tr><tr><td><b>Prime (&#x27;)</b></td><td>The small mark after a letter: turn the other way (counterclockwise).</td></tr><tr><td><b>Quarter turn</b></td><td>A 90-degree turn of one side. A plain letter is one quarter turn clockwise.</td></tr><tr><td><b>Half turn</b></td><td>180 degrees, written with a 2 (R2).</td></tr><tr><td><b>Slice</b></td><td>A middle layer on its own: M, E or S.</td></tr><tr><td><b>Wide move</b></td><td>An outer side plus the middle layer next to it: r or Rw.</td></tr><tr><td><b>Rotation</b></td><td>x, y or z: the whole cube turns, no layer moves against another.</td></tr><tr><td><b>Scramble</b></td><td>The random mix of moves a cube starts from; competitions write it in this notation.</td></tr><tr><td><b>Singmaster notation</b></td><td>This system, named after the mathematician David Singmaster, who wrote it down in the late 1970s.</td></tr></table></div>
+
+<h2>Sources</h2><ul><li><a href="https://www.worldcubeassociation.org/regulations/#article-12-notation">World Cube Association: Regulations, Article 12 (notation)</a></li><li><a href="https://ruwix.com/the-rubiks-cube/notation/">Ruwix: Rubik&#x27;s Cube notation</a></li><li><a href="https://en.wikipedia.org/wiki/Rubik%27s_Cube#Move_notation">Wikipedia: Rubik&#x27;s Cube (Move notation)</a></li><li><a href="https://en.wikipedia.org/wiki/David_Singmaster">Wikipedia: David Singmaster</a></li><li><a href="https://www.youtube.com/watch?v=MtIQeVJBAm8">Easy Unfold: How to Solve a Rubik&#x27;s Cube (where you use this notation)</a></li></ul>
+<p>The 3D cube in the video is made by Easy Unfold; every move in it comes from our own cube simulator (including the six rounds of R U R' U'). <a href="https://www.youtube.com/@EasyUnfold">More explainers on YouTube</a>.</p>
+</main>
+<script>
+const W={"R": ["Right side", "front stickers go up", "front stickers go down"], "L": ["Left side", "front stickers go down", "front stickers go up"], "U": ["Top", "front row goes left", "front row goes right"], "D": ["Bottom", "front row goes right", "front row goes left"], "F": ["Front", "turns like a clock you look at", "turns against the clock"], "B": ["Back", "clockwise seen from behind (from the front it looks counterclockwise)", "counterclockwise seen from behind"], "M": ["Middle slice between L and R", "turns like L: front middle column goes down", "turns like L': front middle column goes up"], "E": ["Middle slice between U and D (the belt)", "turns like D: front middle row goes right", "turns like D': front middle row goes left"], "S": ["Slice just behind the front", "turns like F", "turns like F'"], "x": ["Whole cube", "tip it like R: the front goes up to the top", "tip it like R': the front goes down"], "y": ["Whole cube", "spin it like U: the front goes to the left", "spin it like U': the front goes to the right"], "z": ["Whole cube", "roll it like F: the top goes to the right", "roll it like F': the top goes to the left"]};
+function lees(t){t=t.trim();if(!t)return null;let m=t.match(/^([RLUDFBMESxyzrludfb])(w?)(2?)('?)(2?)$/);if(!m)return {bad:true,t};
+ let k=m[1],w=!!m[2],twee=!!(m[3]||m[5]),pr=!!m[4];
+ if(w)k=k.toLowerCase();let wide='rludfb'.includes(k);let b=W[wide?k.toUpperCase():k];
+ let wie=wide?(b[0]+' + the middle layer'):b[0];let wat=twee?'half turn (direction doesn\'t matter)':(pr?b[2]:b[1]);
+ return {t,wie,wat}}
+function toon(){const ol=document.getElementById('rd');ol.innerHTML='';
+ document.getElementById('alg').value.replace(/[’`´]/g,"'").split(/[\s,]+/).forEach(x=>{const r=lees(x);if(!r)return;const li=document.createElement('li');
+ li.innerHTML=r.bad?('<span class="bad"><b>'+r.t.replace(/</g,'')+'</b>: not a move I know (check for a typo)</span>'):('<b class="lt">'+r.t+'</b> '+r.wie+': '+r.wat);ol.appendChild(li)})}
+document.getElementById('alg').oninput=toon;toon();
+let r=0;function tik(d){r=d<0?0:Math.min(6,r+d);document.getElementById('rnd').textContent=r;
+ document.getElementById('rmsg').textContent=r===0?'':(r<6?'Looks scrambled? That is normal. Keep going.':'Six rounds: the cube should be solved again.')}
+</script>
+</body></html>
