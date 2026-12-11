@@ -1,6 +1,6 @@
 {
  "_uitleg": "Mappen die gidsen.mjs beheert (gidsen, /guides/, aliassen). Niet met de hand aanpassen.",
- "bijgewerkt": "2026-12-10T00:52:41.274Z",
+ "bijgewerkt": "2026-12-11T03:39:05.958Z",
  "mappen": [
   "2x2",
   "4x4",
@@ -19,6 +19,7 @@
   "breaker-checklist",
   "breathing",
   "breathing-timer",
+  "burrito",
   "change-a-tire",
   "chess",
   "chess-beginners",
@@ -39,6 +40,7 @@
   "fitted-sheet",
   "flat-tire",
   "flat-tire-checklist",
+  "fold-a-burrito",
   "fold-fitted-sheet",
   "gfci",
   "glass",
