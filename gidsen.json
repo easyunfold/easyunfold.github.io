@@ -1,6 +1,6 @@
 {
  "_uitleg": "Mappen die gidsen.mjs beheert (gidsen, /guides/, aliassen). Niet met de hand aanpassen.",
- "bijgewerkt": "2026-12-11T08:21:13.466Z",
+ "bijgewerkt": "2026-12-11T08:55:42.884Z",
  "mappen": [
   "2x2",
   "4x4",
@@ -34,6 +34,7 @@
   "dead-sea-shrinking",
   "dead-sea-sinkholes",
   "drain",
+  "dreams",
   "echolocation",
   "everest",
   "everest-growth",
