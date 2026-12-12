@@ -1,6 +1,6 @@
 {
  "_uitleg": "Mappen die gidsen.mjs beheert (gidsen, /guides/, aliassen). Niet met de hand aanpassen.",
- "bijgewerkt": "2026-12-11T08:55:42.884Z",
+ "bijgewerkt": "2026-12-12T12:54:20.838Z",
  "mappen": [
   "2x2",
   "4x4",
@@ -29,6 +29,7 @@
   "contactless",
   "contactless-payment",
   "cube",
+  "cube-algorithms",
   "cube-notation",
   "dead-sea",
   "dead-sea-shrinking",
@@ -104,6 +105,7 @@
   "resting-heart-rate-calculator",
   "rhr",
   "rubiks",
+  "rubiks-algorithms",
   "rubiks-cube",
   "rubiks-notation",
   "rubikscube",
