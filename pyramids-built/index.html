@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How Were the Pyramids Built? The 5 Steps, a Map of the Stones and a Build Calculator · Easy Unfold</title>
+<meta name="description" content="How were the pyramids built? Stone from next door, boats on the Nile, sledges on wet sand, ramps and thousands of paid workers. The 5 steps, where each stone came from, the ramp theories, myths vs facts, a build-rate calculator and sources. Printable.">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0A0A0A;--paper:#F2F2EE;--volt:#D4FF00;--red:#FF5A4E;--card:#141414;--line:#2a2a2a;--mute:#b9bab0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink);color:var(--paper);font-family:Inter,system-ui,sans-serif;line-height:1.55}
+main{max-width:880px;margin:0 auto;padding:28px 16px 64px}
+a{color:var(--volt)}
+.top{display:flex;align-items:center;gap:10px;font:700 13px 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--volt);text-decoration:none}
+h1,h2{font-family:Archivo,sans-serif;font-weight:900;line-height:.98;letter-spacing:-.01em}
+h1{font-size:clamp(36px,8vw,64px);margin:22px 0 14px}
+h1 span,h2 span{color:var(--volt)}
+h2{font-size:clamp(28px,5vw,40px);margin:56px 0 14px}
+h3{font-family:Archivo,sans-serif;font-weight:900;font-size:24px;margin:0 0 8px;line-height:1.05}
+.lead{font-size:19px;color:#d9dad2;max-width:680px}
+.video{position:relative;padding-top:56.25%;margin:26px 0 8px;border-radius:14px;overflow:hidden;background:#111;border:1px solid var(--line)}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.toc a{font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;padding:8px 12px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--paper)}
+.answer{margin:30px 0 0;padding:22px 24px;border-left:4px solid var(--volt);background:var(--card);border-radius:0 14px 14px 0}
+.box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;margin-top:16px;min-width:0}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end}
+.row label{display:flex;flex-direction:column;gap:6px;font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);flex:1 1 150px;min-width:0}
+input[type=number],select{min-width:0;width:100%;font:600 18px Inter,sans-serif;padding:10px 12px;border-radius:10px;border:1px solid #444;background:#0d0d0d;color:var(--paper)}
+.out{margin-top:16px;padding:16px;border-radius:12px;background:#0d0d0d;border:1px solid #333;min-height:70px}
+.big{font:900 54px Archivo,sans-serif;color:var(--volt);line-height:1}
+.scale{position:relative;height:16px;border-radius:9px;background:#2a2f28;margin:26px 0 30px}
+.scale i{position:absolute;top:0;height:100%;border-radius:9px;background:var(--volt);opacity:.55}
+.scale b{position:absolute;top:-10px;width:4px;height:36px;background:var(--paper);border-radius:2px}
+.scale span{position:absolute;top:24px;font:700 11px 'JetBrains Mono',monospace;color:var(--mute);transform:translateX(-50%)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:16px}
+.grid .box{margin:0}
+.blocks{display:flex;align-items:flex-end;gap:4px;height:120px;margin-top:14px}
+.blocks div{border-radius:6px 6px 0 0;font:700 11px 'JetBrains Mono',monospace;color:var(--ink);display:flex;align-items:flex-start;justify-content:center;padding-top:4px;min-width:0}
+.weeks{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-top:14px}
+.weeks label{display:flex;gap:10px;align-items:center;background:#0d0d0d;border:1px solid var(--line);border-radius:10px;padding:10px 12px;cursor:pointer;font-size:15px}
+.weeks input{width:22px;height:22px;accent-color:var(--volt);flex:0 0 22px}
+.weeks input:checked+span{opacity:.5;text-decoration:line-through}
+.bar{height:8px;background:#222;border-radius:9px;margin-top:12px;overflow:hidden}.bar i{display:block;height:100%;background:var(--volt);width:0}
+button{font:700 13px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;background:transparent;color:var(--paper);border:1px solid #444;border-radius:999px;padding:10px 14px;cursor:pointer;margin:6px 6px 0 0}
+button:hover{border-color:var(--volt);color:var(--volt)}
+.warn{border:2px solid var(--red);border-radius:14px;padding:16px 18px;margin-top:16px;background:#1d0e0d}
+.warn b{color:var(--red)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+.tw{overflow-x:auto}
+td,th{text-align:left;padding:10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+svg.tr{width:100%;height:auto;margin-top:12px;border-radius:12px;background:#0d0d0d;border:1px solid #333}
+footer{margin-top:60px;color:var(--mute);font-size:14px}
+footer li{margin-bottom:6px;overflow-wrap:anywhere}
+@media print{
+  body{background:#fff;color:#000} .video,.toc,button,.noprint{display:none!important}
+  .box,.answer,.weeks label{background:#fff;border-color:#999;color:#000} .lead{color:#333}
+  h1 span,h2 span,a,.big{color:#000} .warn{background:#fff} .out{background:#fff;color:#000;border-color:#999}
+  input[type=number],select{background:#fff;color:#000} h2{margin-top:28px} .box{page-break-inside:avoid} footer,footer a{color:#222!important}
+  .blocks div{border:1px solid #000}
+}
+
+.row input,.row select{min-width:0;width:100%;box-sizing:border-box}
+.grid .box,.mf .box{min-width:0}
+.big{font:900 56px Archivo,sans-serif;color:var(--volt);line-height:1}
+.steps{padding-left:0}
+.steps li{list-style:none;margin:10px 0;display:flex;gap:12px;align-items:flex-start}
+.steps input{transform:scale(1.4);margin-top:5px;flex:0 0 auto}
+.steps b{color:var(--volt)}
+.steps .done{opacity:.55;text-decoration:line-through}
+.mf{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:16px}
+.mf .box{margin:0}.mf .m{color:var(--red);font-weight:700}
+.starwrap{display:flex;gap:20px;flex-wrap:wrap;align-items:center}
+.starwrap svg{width:260px;max-width:100%;height:auto}
+.card{border:2px dashed #8E9B88;border-radius:14px;padding:18px;margin-top:16px}
+.card ol{margin:8px 0 0 18px;padding:0}.card li{margin:4px 0}
+.printonly{display:none}
+@media print{.noprint,.video{display:none!important}.printonly{display:block!important}.card{border-color:#444;break-inside:avoid}.box{break-inside:avoid}.steps input{transform:none}.big{color:#222!important}}
+
+.aps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:8px;margin-top:10px}
+.ap{display:flex;gap:10px;align-items:center;border:1px solid #3c4a36;border-radius:10px;padding:10px 12px;min-width:0}
+.ap i{margin-left:auto;font-style:normal;color:#8E9B88;font-family:'JetBrains Mono',monospace;font-size:12px;white-space:nowrap}
+.bar{height:26px;border-radius:8px;background:#141a12;border:1px solid #3c4a36;position:relative;overflow:hidden;margin-top:14px}
+.bar b{position:absolute;left:0;top:0;bottom:0;background:var(--volt)}
+.bar s{position:absolute;top:-4px;bottom:-4px;width:3px;background:#F2F2EE}
+.q{margin:10px 0}.q button{margin:4px 6px 4px 0}
+@media print{.bar b{background:#888!important}}
+
+.ck{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.ck input{width:22px;height:22px;accent-color:#D4FF00;flex:0 0 auto;margin-top:2px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center} .row input,.row select{min-width:0;width:170px;padding:10px;border-radius:8px;border:2px solid #2a2a2a;background:#141414;color:inherit;font:600 18px Inter,sans-serif}
+.out{margin-top:12px;font-size:18px;line-height:1.5} .out b{color:#D4FF00}
+table{width:100%;border-collapse:collapse} td{padding:10px;border-bottom:1px solid var(--line);vertical-align:top} th{text-align:left;padding:10px;font:700 13px 'JetBrains Mono',monospace;letter-spacing:1px;color:#D4FF00;border-bottom:2px solid #2a2a2a}
+.tw{overflow-x:auto} small{opacity:.75}
+.cheat{border:2px solid #D4FF00;border-radius:14px;padding:16px}
+@media print{body{background:#fff;color:#000} .box,.answer,.out,.cheat{background:#fff;color:#000;border-color:#999} .out b,th{color:#000} a{color:#000} .video,.toc,button{display:none} h1 span,h2 span{color:#000} input,select{background:#fff!important;color:#000!important;border:1px solid #999!important} .cheat,tr{break-inside:avoid}}
+input[type=number],select{width:100%;min-width:0;box-sizing:border-box;font:inherit;padding:12px;border-radius:10px;background:#141716;color:#F2F2EE;border:2px solid #3b4436;margin-top:6px} .row{display:flex;gap:14px;flex-wrap:wrap} .row>div{flex:1 1 140px;min-width:0} main,li,p,a,td{overflow-wrap:anywhere;word-break:break-word} main{max-width:100%;overflow-x:hidden} h1{overflow-wrap:break-word} th{overflow-wrap:normal!important;word-break:normal!important} .tel{font-family:"JetBrains Mono",monospace;font-size:30px;color:#D4FF00} .printonly{display:none} table td{word-break:normal!important;overflow-wrap:break-word!important;hyphens:auto} table td:first-child{min-width:7.5em} @media (max-width:480px){.row>div{flex:1 1 100%}} @media print{p,td,li{hyphens:manual!important} .box,.cheat,table,tr{break-inside:auto!important} h2{break-after:avoid;break-before:auto!important} input,button,select,.noprint,.tel{display:none!important} .printonly{display:block} .top{color:#222!important} label{color:#222!important} body{font-size:15px} .ck{break-inside:avoid} svg rect{fill:#fff} svg text{fill:#222!important}}
+</style>
+</head>
+<body><main>
+<a class="top" href="https://www.youtube.com/@EasyUnfold">EASY UNFOLD · HOW IT WAS BUILT</a>
+<h1>How were the pyramids <span>built?</span></h1>
+<p class="lead">The Great Pyramid of Giza in five steps: where every stone came from, how it moved, how it went up, and what is still a mystery. With two calculators to try the numbers yourself.</p>
+
+<div class="toc"><a href="#short">Short answer</a><a href="#steps">5 steps</a><a href="#map">Map of the stones</a><a href="#rate">Build-rate calculator</a><a href="#drag">Sledge calculator</a><a href="#ramps">Ramp theories</a><a href="#myths">Myths</a><a href="#words">Words</a><a href="easy-unfold-pyramids-built-guide.pdf" download>Download PDF</a></div>
+<div class="answer" id="short"><b>The short answer:</b> the Great Pyramid was built for King Khufu around 2560 BC, in about 20 years. Most of its roughly 2.3 million blocks came from a quarry right next to it. The far stones (white casing from Tura, granite from Aswan) came by boat on the Nile. On land, blocks rode on wooden sledges over wet sand, which roughly halves the pulling force, and ramps took them up. Tens of thousands of paid, well-fed workers did the job. The exact shape of the ramp is still debated.</div>
+
+<h2 id="steps">The <span>5 steps</span></h2>
+<div class="cheat"><p>Tick them off as you learn them.</p><label class="ck"><input type="checkbox" data-k="s0"> <span><b>1 · Cut the stone next door</b>: The Great Pyramid stands on a limestone plateau. Most of its core blocks came from a quarry just south of the pyramid. Workers cut deep grooves around a block with copper chisels, then broke it loose with wooden levers.</span></label><label class="ck"><input type="checkbox" data-k="s1"> <span><b>2 · Let the river carry it</b>: The fine white casing stone came from Tura, across the Nile, and the granite for the King&#x27;s Chamber from Aswan, more than 800 km south. Both came by boat. The Diary of Merer records a crew of about forty men shipping Tura limestone to Giza, trip after trip.</span></label><label class="ck"><input type="checkbox" data-k="s2"> <span><b>3 · Drag it on wet sand</b>: On land, blocks rode on wooden sledges pulled with ropes. Wetting the sand in front of the sledge with the right amount of water makes the sand firm and roughly halves the pulling force (University of Amsterdam, 2014).</span></label><label class="ck"><input type="checkbox" data-k="s3"> <span><b>4 · Pull it up a ramp</b>: Ramps of mud brick, rubble and limestone chips carried the blocks up. A ramp from Khufu&#x27;s time at the Hatnub quarry has stairs and post holes on both sides, so teams could haul sledges up a steep slope. The exact ramp at the Great Pyramid is still unknown.</span></label><label class="ck"><input type="checkbox" data-k="s4"> <span><b>5 · Finish the outside</b>: The core was covered in polished white Tura limestone. Most of that casing was stripped centuries later and reused in Cairo, which is why the pyramid looks stepped and rough today.</span></label><p class="noprint" style="margin-top:12px"><button onclick="clearK('s')">Clear</button></p></div>
+
+<h2 id="map">Where each stone <span>came from</span></h2>
+<div class="box"><svg viewBox="0 0 360 520" role="img" aria-label="Schematic map of Egypt: Giza, Tura and Aswan along the Nile" style="width:100%;max-width:420px;display:block;margin:10px auto">
+<rect width="360" height="520" rx="14" fill="#141716"/>
+<path d="M150 40 C 120 70, 200 90, 180 130 C 160 170, 190 200, 175 240 C 160 290, 205 330, 190 380 C 180 420, 215 450, 205 495" fill="none" stroke="#4A8FB5" stroke-width="7" stroke-linecap="round"/>
+<path d="M150 40 L 110 20 M150 40 L 190 18" stroke="#4A8FB5" stroke-width="5" stroke-linecap="round"/>
+<circle cx="176" cy="122" r="8" fill="#D4FF00"/><text x="98" y="118" fill="#F2F2EE" font-family="Inter,sans-serif" font-weight="700" font-size="17">GIZA</text>
+<text x="40" y="138" fill="#b8bfb2" font-family="Inter,sans-serif" font-size="12">core blocks: next door</text>
+<circle cx="196" cy="140" r="6" fill="#ECE6D6"/><text x="208" y="144" fill="#F2F2EE" font-family="Inter,sans-serif" font-weight="700" font-size="15">TURA</text>
+<text x="208" y="160" fill="#b8bfb2" font-family="Inter,sans-serif" font-size="12">white casing · ~13 km</text>
+<circle cx="205" cy="490" r="7" fill="#A0766A"/><text x="217" y="486" fill="#F2F2EE" font-family="Inter,sans-serif" font-weight="700" font-size="15">ASWAN</text>
+<text x="217" y="502" fill="#b8bfb2" font-family="Inter,sans-serif" font-size="12">granite · 800+ km</text>
+<text x="30" y="34" fill="#b8bfb2" font-family="Inter,sans-serif" font-size="12">Mediterranean ↑</text>
+<text x="250" y="300" fill="#4A8FB5" font-family="Inter,sans-serif" font-weight="700" font-size="14">NILE</text>
+<text x="20" y="510" fill="#6f776b" font-family="Inter,sans-serif" font-size="11">Schematic, not to scale</text></svg><div class="tw"><table><thead><tr><th>Stone</th><th>From</th><th>How far</th><th>Used for</th></tr></thead>
+<tr><td>Local limestone</td><td>Giza plateau, just south of the pyramid</td><td>a short trip</td><td>the core (most of the blocks)</td></tr>
+<tr><td>Fine white limestone</td><td>Tura, across the Nile</td><td>about 13 km</td><td>the smooth outer casing</td></tr>
+<tr><td>Granite</td><td>Aswan, in the far south</td><td>more than 800 km</td><td>the King's Chamber, beams of dozens of tonnes</td></tr></table></div></div>
+
+<h2 id="rate">Build-rate <span>calculator</span></h2>
+<div class="box"><p>How fast did the blocks have to go in? Change the numbers and see. The default is the common estimate of about 2.3 million blocks in about 20 years.</p>
+<p class="printonly">2.3 million blocks ÷ (20 years × 365 days) ≈ 315 blocks a day. With 10 working hours a day, that is about one block every 2 minutes.</p>
+<div class="row noprint"><div><label for="nb"><b>Blocks</b></label><input id="nb" type="number" value="2300000" min="1000" step="10000"></div>
+<div><label for="jr"><b>Years</b></label><input id="jr" type="number" value="20" min="1" max="60"></div>
+<div><label for="uu"><b>Working hours a day</b></label><input id="uu" type="number" value="10" min="1" max="24"></div>
+<div><label for="dg"><b>Working days a year</b></label><input id="dg" type="number" value="365" min="50" max="365"></div></div>
+<p class="out noprint" id="rout"></p></div>
+
+<h2 id="drag">Sledge <span>calculator</span></h2>
+<div class="box"><p>Roughly how many people does it take to drag one block on a sledge? This is an illustration with stated assumptions, not a measurement: we assume the sliding friction on dry desert sand is about half the load's weight, that the right amount of water halves that (as in the 2014 Amsterdam experiment), and that one person can keep pulling with about 30 kg of force.</p>
+<p class="printonly">Example: a 2.5-tonne block needs about 42 people on dry sand and about 21 on wet sand (with the assumptions above).</p>
+<div class="row noprint"><div><label for="wt"><b>Block weight (tonnes)</b></label><input id="wt" type="number" value="2.5" min="0.5" max="80" step="0.5"></div>
+<div><label for="mu"><b>Friction on dry sand</b></label><select id="mu"><option value="0.4">0.4 (firm)</option><option value="0.5" selected>0.5 (typical guess)</option><option value="0.6">0.6 (loose)</option></select></div></div>
+<p class="out noprint" id="dout"></p></div>
+
+<h2 id="ramps">The ramp <span>theories</span></h2>
+<div class="box tw"><table><thead><tr><th>Theory</th><th>For and against</th></tr></thead><tr><td><b>One long, straight ramp</b></td><td>Simple to build and use, but to reach the top it would have needed to be enormous, larger than the pyramid itself. Many experts think a straight ramp served only the lower part.</td></tr><tr><td><b>A ramp wrapped around the pyramid</b></td><td>Like a path up a mountain. Uses less material, but it would have covered the corners that the builders needed to measure.</td></tr><tr><td><b>A ramp inside the pyramid</b></td><td>Proposed by the French architect Jean-Pierre Houdin. Interesting, but not proven.</td></tr><tr><td><b>A mix, plus levers near the top</b></td><td>A big ramp for the lower part, where most of the stone goes, and smaller ramps or levers for the last few blocks. This fits the geometry.</td></tr></table>
+<p>Why the ramp matters less than you think: a pyramid is wide at the bottom and narrow at the top, so about half of all its stone sits in the lowest fifth of its height, and only about 4% sits in the top third. Most blocks never went very high.</p></div>
+
+<h2 id="myths">Myths and <span>facts</span></h2>
+<div class="box tw"><table><thead><tr><th>Myth</th><th>Fact</th></tr></thead><tr><td>Slaves built the pyramids.</td><td>Archaeologists found the workers&#x27; town, their bakeries and their own tombs right next to the pyramids. The workers were organized in named teams, fed well (lots of meat) and some received medical care. They were paid laborers, not slaves.</td></tr><tr><td>Nobody knows anything about how they were built.</td><td>We know a lot: the quarries, the tools, the boats (the Diary of Merer), the sledges, the workers&#x27; town. The open question is the exact shape of the ramp at the Great Pyramid.</td></tr><tr><td>The blocks were carried across the desert.</td><td>The heaviest and farthest stones came by boat on the Nile. A now-vanished branch of the Nile reached close to Giza in Khufu&#x27;s time, and archaeologists think canals and a harbor brought boats close to the site.</td></tr><tr><td>Every block had to be lifted high.</td><td>About half of all the stone in a pyramid sits in the lowest fifth of its height. Up near the top there is very little stone.</td></tr><tr><td>It must have needed machines or lost technology.</td><td>Copper chisels, harder stone pounders, wooden levers, sledges, ropes, ramps, boats and thousands of organized people are enough. No pulleys and no iron tools have been found from that time.</td></tr></table></div>
+
+<h2 id="words">Words you <span>might hear</span></h2>
+<div class="box tw"><table><tr><td><b>Khufu</b></td><td>The king (pharaoh) the Great Pyramid was built for, around 2560 BC.</td></tr><tr><td><b>Giza</b></td><td>The plateau west of Cairo where the Great Pyramid and the pyramids of Khafre and Menkaure stand.</td></tr><tr><td><b>Tura</b></td><td>Limestone quarries across the Nile from Giza. Source of the fine white casing stone.</td></tr><tr><td><b>Aswan</b></td><td>Granite quarries in the far south of Egypt, more than 800 km up the Nile.</td></tr><tr><td><b>Diary of Merer</b></td><td>Papyri found in 2013 at Wadi al-Jarf on the Red Sea coast: the logbook of an official named Merer, whose crew shipped limestone to Giza. The oldest papyri with writing ever found in Egypt.</td></tr><tr><td><b>Sledge</b></td><td>A wooden platform on runners, pulled with ropes. Used instead of wheels for very heavy loads.</td></tr><tr><td><b>Casing stone</b></td><td>The smooth outer layer of white limestone that once covered the pyramid.</td></tr><tr><td><b>Hatnub</b></td><td>An ancient Egyptian alabaster quarry, where a steep ramp from Khufu&#x27;s time was found in 2018.</td></tr></table></div>
+
+<h2>Sources</h2><ul><li><a href="https://www.smithsonianmag.com/history/ancient-egyptian-shipping-diary-reveals-how-great-pyramid-was-built-180966093/">Tallet, P. (2017), Les papyrus de la mer Rouge I: Le journal de Merer. IFAO; summary in Smithsonian Magazine</a></li><li><a href="https://doi.org/10.1073/pnas.2202530119">Sheisha et al. (2022), Nile waterscapes facilitated the construction of the Giza pyramids during the 3rd millennium BCE. PNAS 119(37)</a></li><li><a href="https://doi.org/10.1103/PhysRevLett.112.175502">Fall et al. (2014), Sliding friction on wet and dry sand. Physical Review Letters 112, 175502</a></li><li><a href="https://www.uva.nl/en/shared-content/faculteiten/en/faculteit-der-natuurwetenschappen-wiskunde-en-informatica/news/2014/05/ancient-egyptians-transported-pyramid-stones-over-wet-sand.html">University of Amsterdam (2014): Ancient Egyptians transported pyramid stones over wet sand</a></li><li><a href="https://www.livescience.com/64062-ancient-egyptian-pyramid-ramp.html">Live Science (2018): Ancient ramp system found at Hatnub quarry</a></li><li><a href="https://www.pbs.org/wgbh/nova/article/who-built-the-pyramids/">NOVA / PBS: Who built the pyramids? (Mark Lehner, Zahi Hawass)</a></li><li><a href="https://www.harvardmagazine.com/2003/07/who-built-the-pyramids-html">Harvard Magazine (2003): Who built the pyramids?</a></li><li><a href="https://egymonuments.gov.eg/monuments/workers-town-and-cemetery/">Egyptian Ministry of Tourism and Antiquities: Workers&#x27; town and cemetery</a></li><li><a href="https://aeraweb.org/lost-city-project/">Ancient Egypt Research Associates (AERA): The lost city of the pyramid builders</a></li><li><a href="https://archive.org/details/completepyramids00lehn">Lehner, M. (1997), The Complete Pyramids. Thames &amp; Hudson</a></li><li><a href="https://archive.org/details/elbersheh04newb">Newberry, P. E. (1895), El Bersheh I: The Tomb of Tehuti-hetep (the colossus transport scene)</a></li></ul>
+<h2>Footage and photos</h2><ul><li>&quot;Assuan Unvollendeter Obelisk 34&quot; by Olaf Tausch, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Assuan_Unvollendeter_Obelisk_34.jpg</li><li>&quot;Aswan Nile R23&quot; by Marc Ryckaert (MJJR), CC BY 3.0 (https://creativecommons.org/licenses/by/3.0), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Aswan_Nile_R23.jpg</li><li>&quot;Great Pyramid of Giza - Pyramid of Khufu&quot; by Douwe C. van der Zee, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Great_Pyramid_of_Giza_-_Pyramid_of_Khufu.jpg</li><li>&quot;ISS-32 Pyramids at Giza, Egypt&quot;: NASA, Public domain, via Wikimedia Commons</li><li>&quot;Lepsius-Projekt tw 1-1-52 Tourah&quot;: Lepsius-Projekt_tw_1-1-52.jpg: Karl Richard Lepsius (1810–1884) Jonathan Groß de, Public domain, via Wikimedia Commons</li><li>&quot;Model chisel MET 01.4.37 EGDP011642&quot;: unknown, CC0, via Wikimedia Commons</li><li>&quot;Pyramid of Cheops - side&quot; by kallerna, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Pyramid_of_Cheops_-_side.jpg</li><li>&quot;Pyramid of Khafre (50283854781)&quot; by Vincent Brown, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Pyramid_of_Khafre_(50283854781).jpg</li><li>&quot;The Great Pyramid of Giza from southeast corner&quot; by MusikAnimal, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:The_Great_Pyramid_of_Giza_from_southeast_corner.JPG</li><li>&quot;Tourah-lepsius&quot;: Karl Richard Lepsius, Public domain, via Wikimedia Commons</li><li>&quot;Transportation of statue of Djehutihotep II&quot;: Newberry, Percy E., Public domain, via Wikimedia Commons</li></ul>
+<p>The construction site, quarry, boats, sledges, ramps and workers' town in the video are 3D reconstructions made by Easy Unfold in Blender, based on the sources above; the diagrams are our own. Numbers such as the block count, the workforce and the build time are estimates. <a href="https://www.youtube.com/@EasyUnfold">More explainers on YouTube</a>.</p>
+</main>
+<script>
+const K='eu-pyramids', st=JSON.parse(localStorage.getItem(K)||'{}');
+document.querySelectorAll('.ck input').forEach(x=>{const k=x.dataset.k;x.checked=!!st[k];x.onchange=()=>{st[k]=x.checked;localStorage.setItem(K,JSON.stringify(st))}});
+function clearK(p){document.querySelectorAll('.ck input').forEach(x=>{if(x.dataset.k[0]===p){x.checked=false;delete st[x.dataset.k]}});localStorage.setItem(K,JSON.stringify(st))}
+const v=id=>Math.max(0,parseFloat(document.getElementById(id).value)||0), f=n=>n.toLocaleString('en-US',{maximumFractionDigits:1});
+function rate(){const b=v('nb'),y=v('jr'),h=v('uu'),d=v('dg');if(!(b&&y&&h&&d))return;const perDag=b/(y*d),min=h*60/perDag;
+ document.getElementById('rout').innerHTML='<b>'+f(Math.round(perDag))+'</b> blocks a day · one block every <b>'+(min<1?f(min*60)+' seconds':f(min)+' minutes')+'</b> of work time.'}
+function drag(){const t=v('wt'),mu=parseFloat(document.getElementById('mu').value);if(!t)return;const kg=t*1000,dry=Math.ceil(kg*mu/30),wet=Math.ceil(kg*mu/2/30);
+ document.getElementById('dout').innerHTML='Dry sand: about <b>'+dry+'</b> people · wet sand: about <b>'+wet+'</b> people.'}
+['nb','jr','uu','dg'].forEach(i=>document.getElementById(i).oninput=rate);['wt','mu'].forEach(i=>document.getElementById(i).oninput=drag);
+document.getElementById('mu').onchange=drag;rate();drag();
+</script>
+</body></html>

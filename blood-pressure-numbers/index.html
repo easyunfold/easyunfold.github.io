@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Blood Pressure Numbers Explained: Ranges Chart, Reading Checker and 7-Day Log · Easy Unfold</title>
+<meta name="description" content="What do blood pressure numbers mean? The top number is the push of a heartbeat, the bottom number the pressure while the heart rests. Free reading checker, ranges chart (AHA and UK/Europe), 8-step home measuring checklist and a printable 7-day log.">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0A0A0A;--paper:#F2F2EE;--volt:#D4FF00;--red:#FF5A4E;--card:#141414;--line:#2a2a2a;--mute:#b9bab0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink);color:var(--paper);font-family:Inter,system-ui,sans-serif;line-height:1.55}
+main{max-width:880px;margin:0 auto;padding:28px 16px 64px}
+a{color:var(--volt)}
+.top{display:flex;align-items:center;gap:10px;font:700 13px 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--volt);text-decoration:none}
+h1,h2{font-family:Archivo,sans-serif;font-weight:900;line-height:.98;letter-spacing:-.01em}
+h1{font-size:clamp(36px,8vw,64px);margin:22px 0 14px}
+h1 span,h2 span{color:var(--volt)}
+h2{font-size:clamp(28px,5vw,40px);margin:56px 0 14px}
+h3{font-family:Archivo,sans-serif;font-weight:900;font-size:24px;margin:0 0 8px;line-height:1.05}
+.lead{font-size:19px;color:#d9dad2;max-width:680px}
+.video{position:relative;padding-top:56.25%;margin:26px 0 8px;border-radius:14px;overflow:hidden;background:#111;border:1px solid var(--line)}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.toc a{font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;padding:8px 12px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--paper)}
+.answer{margin:30px 0 0;padding:22px 24px;border-left:4px solid var(--volt);background:var(--card);border-radius:0 14px 14px 0}
+.box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;margin-top:16px;min-width:0}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end}
+.row label{display:flex;flex-direction:column;gap:6px;font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);flex:1 1 150px;min-width:0}
+input[type=number],select{min-width:0;width:100%;font:600 18px Inter,sans-serif;padding:10px 12px;border-radius:10px;border:1px solid #444;background:#0d0d0d;color:var(--paper)}
+.out{margin-top:16px;padding:16px;border-radius:12px;background:#0d0d0d;border:1px solid #333;min-height:70px}
+.big{font:900 54px Archivo,sans-serif;color:var(--volt);line-height:1}
+.scale{position:relative;height:16px;border-radius:9px;background:#2a2f28;margin:26px 0 30px}
+.scale i{position:absolute;top:0;height:100%;border-radius:9px;background:var(--volt);opacity:.55}
+.scale b{position:absolute;top:-10px;width:4px;height:36px;background:var(--paper);border-radius:2px}
+.scale span{position:absolute;top:24px;font:700 11px 'JetBrains Mono',monospace;color:var(--mute);transform:translateX(-50%)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:16px}
+.grid .box{margin:0}
+.blocks{display:flex;align-items:flex-end;gap:4px;height:120px;margin-top:14px}
+.blocks div{border-radius:6px 6px 0 0;font:700 11px 'JetBrains Mono',monospace;color:var(--ink);display:flex;align-items:flex-start;justify-content:center;padding-top:4px;min-width:0}
+.weeks{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-top:14px}
+.weeks label{display:flex;gap:10px;align-items:center;background:#0d0d0d;border:1px solid var(--line);border-radius:10px;padding:10px 12px;cursor:pointer;font-size:15px}
+.weeks input{width:22px;height:22px;accent-color:var(--volt);flex:0 0 22px}
+.weeks input:checked+span{opacity:.5;text-decoration:line-through}
+.bar{height:8px;background:#222;border-radius:9px;margin-top:12px;overflow:hidden}.bar i{display:block;height:100%;background:var(--volt);width:0}
+button{font:700 13px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;background:transparent;color:var(--paper);border:1px solid #444;border-radius:999px;padding:10px 14px;cursor:pointer;margin:6px 6px 0 0}
+button:hover{border-color:var(--volt);color:var(--volt)}
+.warn{border:2px solid var(--red);border-radius:14px;padding:16px 18px;margin-top:16px;background:#1d0e0d}
+.warn b{color:var(--red)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+.tw{overflow-x:auto}
+td,th{text-align:left;padding:10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+svg.tr{width:100%;height:auto;margin-top:12px;border-radius:12px;background:#0d0d0d;border:1px solid #333}
+footer{margin-top:60px;color:var(--mute);font-size:14px}
+footer li{margin-bottom:6px;overflow-wrap:anywhere}
+@media print{
+  body{background:#fff;color:#000} .video,.toc,button,.noprint{display:none!important}
+  .box,.answer,.weeks label{background:#fff;border-color:#999;color:#000} .lead{color:#333}
+  h1 span,h2 span,a,.big{color:#000} .warn{background:#fff} .out{background:#fff;color:#000;border-color:#999}
+  input[type=number],select{background:#fff;color:#000} h2{margin-top:28px} .box{page-break-inside:avoid} footer,footer a{color:#222!important}
+  .blocks div{border:1px solid #000}
+}
+
+.row input,.row select{min-width:0;width:100%;box-sizing:border-box}
+.grid .box,.mf .box{min-width:0}
+.big{font:900 56px Archivo,sans-serif;color:var(--volt);line-height:1}
+.steps{padding-left:0}
+.steps li{list-style:none;margin:10px 0;display:flex;gap:12px;align-items:flex-start}
+.steps input{transform:scale(1.4);margin-top:5px;flex:0 0 auto}
+.steps b{color:var(--volt)}
+.steps .done{opacity:.55;text-decoration:line-through}
+.mf{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:16px}
+.mf .box{margin:0}.mf .m{color:var(--red);font-weight:700}
+.starwrap{display:flex;gap:20px;flex-wrap:wrap;align-items:center}
+.starwrap svg{width:260px;max-width:100%;height:auto}
+.card{border:2px dashed #8E9B88;border-radius:14px;padding:18px;margin-top:16px}
+.card ol{margin:8px 0 0 18px;padding:0}.card li{margin:4px 0}
+.printonly{display:none}
+@media print{.noprint,.video{display:none!important}.printonly{display:block!important}.card{border-color:#444;break-inside:avoid}.box{break-inside:avoid}.steps input{transform:none}.big{color:#222!important}}
+
+.aps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:8px;margin-top:10px}
+.ap{display:flex;gap:10px;align-items:center;border:1px solid #3c4a36;border-radius:10px;padding:10px 12px;min-width:0}
+.ap i{margin-left:auto;font-style:normal;color:#8E9B88;font-family:'JetBrains Mono',monospace;font-size:12px;white-space:nowrap}
+.bar{height:26px;border-radius:8px;background:#141a12;border:1px solid #3c4a36;position:relative;overflow:hidden;margin-top:14px}
+.bar b{position:absolute;left:0;top:0;bottom:0;background:var(--volt)}
+.bar s{position:absolute;top:-4px;bottom:-4px;width:3px;background:#F2F2EE}
+.q{margin:10px 0}.q button{margin:4px 6px 4px 0}
+@media print{.bar b{background:#888!important}}
+
+.ck{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.ck input{width:22px;height:22px;accent-color:#D4FF00;flex:0 0 auto;margin-top:2px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center} .row input,.row select{min-width:0;width:170px;padding:10px;border-radius:8px;border:2px solid #2a2a2a;background:#141414;color:inherit;font:600 18px Inter,sans-serif}
+.out{margin-top:12px;font-size:18px;line-height:1.5} .out b{color:#D4FF00}
+table{width:100%;border-collapse:collapse} td{padding:10px;border-bottom:1px solid var(--line);vertical-align:top} th{text-align:left;padding:10px;font:700 13px 'JetBrains Mono',monospace;letter-spacing:1px;color:#D4FF00;border-bottom:2px solid #2a2a2a}
+.tw{overflow-x:auto} small{opacity:.75}
+.cheat{border:2px solid #D4FF00;border-radius:14px;padding:16px}
+@media print{body{background:#fff;color:#000} .box,.answer,.out,.cheat{background:#fff;color:#000;border-color:#999} .out b,th{color:#000} a{color:#000} .video,.toc,button{display:none} h1 span,h2 span{color:#000} input,select{background:#fff!important;color:#000!important;border:1px solid #999!important} .cheat,tr{break-inside:avoid}}
+input[type=number],input[type=date],select{width:100%;min-width:0;box-sizing:border-box;font:inherit;padding:12px;border-radius:10px;background:#141716;color:#F2F2EE;border:2px solid #3b4436;margin-top:6px} .row{display:flex;gap:14px;flex-wrap:wrap} .row>div{flex:1 1 120px;min-width:0} main,li,p,a,td{overflow-wrap:anywhere;word-break:break-word} main{max-width:100%;overflow-x:hidden} h1{overflow-wrap:break-word} .log{width:100%} .printrij{display:none} th{overflow-wrap:normal!important;word-break:normal!important} .uitslag{font-family:"JetBrains Mono",monospace;font-size:26px;color:#D4FF00;margin-top:14px} .tel{font-family:"JetBrains Mono",monospace;font-size:30px;color:#D4FF00} .printonly{display:none} table td{word-break:normal!important;overflow-wrap:break-word!important;hyphens:auto} table td:first-child{min-width:7.5em} @media (max-width:480px){.row>div{flex:1 1 100%}} @media print{p,td,li{hyphens:manual!important} .box,.cheat,table,tr{break-inside:auto!important} h2{break-after:avoid;break-before:auto!important} input,button,select,.noprint,.uitslag,.tel{display:none!important} .printonly{display:block} .top{color:#222!important} label{color:#222!important} body{font-size:15px} .printrij{display:table-row} .printrij td{height:34px;border-bottom:1px solid #999} #log{break-before:page} .logbox{break-inside:avoid!important} .logbox table,.logbox tr{break-inside:avoid!important} .ck{break-inside:avoid}}
+</style>
+</head>
+<body><main>
+<a class="top" href="https://www.youtube.com/@EasyUnfold">EASY UNFOLD · YOUR BODY, EXPLAINED</a>
+<h1>Blood pressure numbers, <span>explained</span></h1>
+<p class="lead">What the two numbers mean, which range you are in, and how to measure at home so the number is true. With a reading checker on the web page and a 7-day log you can print for your doctor.</p>
+
+<div class="toc"><a href="#short">Short answer</a><a href="#check">Reading checker</a><a href="#ranges">Ranges</a><a href="#measure">Measure right</a><a href="#log">7-day log</a><a href="#myths">Myths</a><a href="#words">Words</a><a href="easy-unfold-blood-pressure-numbers-guide.pdf" download>Download PDF</a></div>
+<div class="answer" id="short"><b>The short answer:</b> a reading like 120/80 is two moments of one heartbeat. The top number (systolic) is the peak pressure when the heart squeezes; the bottom number (diastolic) is the pressure left in your arteries while the heart rests. Both count: if either number is in a higher range, the whole reading is in that range. And because the numbers react to almost everything, even talking, how you measure matters as much as the result.</div>
+
+<h2 id="check" class="noprint">Reading <span>checker</span></h2>
+<div class="box noprint"><p>Type a reading. The checker uses the American Heart Association ranges and also tells you how UK/European guidelines see it. It is general information, not a diagnosis: one reading never is.</p>
+<div class="row noprint"><div><label for="sy"><b>Top number</b></label><input id="sy" type="number" inputmode="numeric" value="125" min="50" max="260"></div><div><label for="di"><b>Bottom number</b></label><input id="di" type="number" inputmode="numeric" value="85" min="30" max="160"></div></div>
+<div class="uitslag" id="uit"></div><p id="uitu" class="noprint"></p></div>
+
+<h2 id="ranges">The <span>ranges</span></h2>
+<div class="box tw"><table><thead><tr><th>Range (AHA, adults)</th><th>Top</th><th></th><th>Bottom</th></tr></thead><tr><td><span style="display:inline-block;width:12px;height:12px;border-radius:3px;background:#7FD18B;margin-right:8px"></span><b>Normal</b></td><td>under 120</td><td>and</td><td>under 80</td></tr><tr><td><span style="display:inline-block;width:12px;height:12px;border-radius:3px;background:#E7D35A;margin-right:8px"></span><b>Elevated</b></td><td>120-129</td><td>and</td><td>under 80</td></tr><tr><td><span style="display:inline-block;width:12px;height:12px;border-radius:3px;background:#F2A33A;margin-right:8px"></span><b>High, stage 1</b></td><td>130-139</td><td>or</td><td>80-89</td></tr><tr><td><span style="display:inline-block;width:12px;height:12px;border-radius:3px;background:#FF5A4E;margin-right:8px"></span><b>High, stage 2</b></td><td>140 or higher</td><td>or</td><td>90 or higher</td></tr><tr><td><span style="display:inline-block;width:12px;height:12px;border-radius:3px;background:#FF2E4D;margin-right:8px"></span><b>Severe: measure again after 1 minute; still this high = contact a doctor now</b></td><td>above 180</td><td>and/or</td><td>above 120</td></tr></table>
+<p><b>The higher range wins.</b> If the two numbers fall in different ranges, the reading belongs to the higher one.</p>
+<p><b>UK and most of Europe:</b> high blood pressure starts at 140/90 measured at the clinic (NHS: 135/85 for home readings). <b>Low:</b> under 90/60 is usually called low; it matters mainly with dizziness or fainting.</p>
+<p><b>Emergency:</b> a very high reading together with chest pain, shortness of breath, back pain, numbness, weakness, a change in vision or trouble speaking: call emergency services.</p></div>
+
+<h2 id="measure">Measure it <span>right: 8 steps</span></h2>
+<div class="cheat"><p>Tick them off before your next reading.</p><label class="ck"><input type="checkbox" data-k="s0"> <span><b>1 · Half an hour of calm</b>: No coffee, no exercise and no smoking in the 30 minutes before. Empty your bladder first.</span></label><label class="ck"><input type="checkbox" data-k="s1"> <span><b>2 · Rest for five minutes</b>: Sit down and do nothing for five minutes before the first reading.</span></label><label class="ck"><input type="checkbox" data-k="s2"> <span><b>3 · Sit the right way</b>: Back against the chair, both feet flat on the floor, legs not crossed.</span></label><label class="ck"><input type="checkbox" data-k="s3"> <span><b>4 · Arm at heart level</b>: Rest your arm on a table so the cuff is level with your heart. An arm that hangs down reads too high.</span></label><label class="ck"><input type="checkbox" data-k="s4"> <span><b>5 · Cuff on bare skin</b>: Not over a sleeve, and no tight rolled-up sleeve above it. The bottom edge about two fingers (2-3 cm) above the bend of the elbow.</span></label><label class="ck"><input type="checkbox" data-k="s5"> <span><b>6 · The right cuff size</b>: A cuff that is too small for your arm reads too high. Check the size range printed on the cuff.</span></label><label class="ck"><input type="checkbox" data-k="s6"> <span><b>7 · Stay quiet</b>: No talking, no phone calls, no TV during the reading.</span></label><label class="ck"><input type="checkbox" data-k="s7"> <span><b>8 · Measure twice, write both down</b>: Two readings, one minute apart. Morning and evening, for seven days. Your doctor can use the averages.</span></label><p class="noprint" style="margin-top:12px"><button onclick="clearK('s')">Clear</button></p>
+<p>Each step looks too small to matter, but skipping one can push the reading up: talking, a full bladder, a hanging arm, a cuff over a sleeve and a cuff that is too small all make it read higher.</p></div>
+
+<h2 id="log">7-day <span>log</span></h2>
+<div class="box logbox"><p>Two readings, one minute apart, morning and evening. Take the filled-in log to your doctor.<span class="noprint"> Saved in this browser only; print this page for a paper version.</span></p>
+<div class="noprint"><div class="row"><div><label for="ld"><b>Date</b></label><input id="ld" type="date"></div><div><label for="lt"><b>Time of day</b></label><select id="lt"><option>Morning</option><option>Evening</option></select></div></div>
+<div class="row"><div><label for="s1"><b>Reading 1</b> top</label><input id="s1" type="number" inputmode="numeric"></div><div><label for="d1">bottom</label><input id="d1" type="number" inputmode="numeric"></div><div><label for="s2"><b>Reading 2</b> top</label><input id="s2" type="number" inputmode="numeric"></div><div><label for="d2">bottom</label><input id="d2" type="number" inputmode="numeric"></div></div>
+<p><button onclick="logAdd()">Save</button> Average of the last 7 days: <span class="tel" id="gem">-</span></p></div>
+<div class="tw"><table class="log"><thead><tr><th>Date</th><th>Time</th><th>Reading 1</th><th>Reading 2</th></tr></thead><tbody id="lb"></tbody><tbody><tr class="printrij"><td>Day 1</td><td>Morning</td><td>&nbsp;&nbsp;&nbsp;/</td><td>&nbsp;&nbsp;&nbsp;/</td></tr><tr class="printrij"><td>Day 1</td><td>Evening</td><td>&nbsp;&nbsp;&nbsp;/</td><td>&nbsp;&nbsp;&nbsp;/</td></tr><tr class="printrij"><td>Day 2</td><td>Morning</td><td>&nbsp;&nbsp;&nbsp;/</td><td>&nbsp;&nbsp;&nbsp;/</td></tr><tr class="printrij"><td>Day 2</td><td>Evening</td><td>&nbsp;&nbsp;&nbsp;/</td><td>&nbsp;&nbsp;&nbsp;/</td></tr><tr class="printrij"><td>Day 3</td><td>Morning</td><td>&nbsp;&nbsp;&nbsp;/</td><td>&nbsp;&nbsp;&nbsp;/</td></tr><tr class="printrij"><td>Day 3</td><td>Evening</td><td>&nbsp;&nbsp;&nbsp;/</td><td>&nbsp;&nbsp;&nbsp;/</td></tr><tr class="printrij"><td>Day 4</td><td>Morning</td><td>&nbsp;&nbsp;&nbsp;/</td><td>&nbsp;&nbsp;&nbsp;/</td></tr><tr class="printrij"><td>Day 4</td><td>Evening</td><td>&nbsp;&nbsp;&nbsp;/</td><td>&nbsp;&nbsp;&nbsp;/</td></tr><tr class="printrij"><td>Day 5</td><td>Morning</td><td>&nbsp;&nbsp;&nbsp;/</td><td>&nbsp;&nbsp;&nbsp;/</td></tr><tr class="printrij"><td>Day 5</td><td>Evening</td><td>&nbsp;&nbsp;&nbsp;/</td><td>&nbsp;&nbsp;&nbsp;/</td></tr><tr class="printrij"><td>Day 6</td><td>Morning</td><td>&nbsp;&nbsp;&nbsp;/</td><td>&nbsp;&nbsp;&nbsp;/</td></tr><tr class="printrij"><td>Day 6</td><td>Evening</td><td>&nbsp;&nbsp;&nbsp;/</td><td>&nbsp;&nbsp;&nbsp;/</td></tr><tr class="printrij"><td>Day 7</td><td>Morning</td><td>&nbsp;&nbsp;&nbsp;/</td><td>&nbsp;&nbsp;&nbsp;/</td></tr><tr class="printrij"><td>Day 7</td><td>Evening</td><td>&nbsp;&nbsp;&nbsp;/</td><td>&nbsp;&nbsp;&nbsp;/</td></tr></tbody></table></div>
+<p class="noprint"><button onclick="logClear()">Clear log</button></p></div>
+
+<h2 id="myths">Myths and <span>facts</span></h2>
+<div class="box tw"><table><thead><tr><th>Myth</th><th>Fact</th></tr></thead><tr><td>Only the top number matters.</td><td>Both count. If either number falls in a higher range, the reading belongs to that range. 125/85 is stage 1 under the AHA ranges because of the 85.</td></tr><tr><td>You would feel it if your blood pressure were high.</td><td>High blood pressure almost never causes symptoms. That is why measuring is the only way to know.</td></tr><tr><td>One high reading means you have high blood pressure.</td><td>No. Blood pressure changes all day. A diagnosis needs several readings on different days, ideally including home readings.</td></tr><tr><td>Readings at the doctor are always the most accurate.</td><td>Some people read higher at the clinic because they are nervous (the white coat effect). Home readings taken the right way help your doctor see the real picture.</td></tr><tr><td>Low blood pressure is always a problem.</td><td>Many healthy people simply run low. It mainly matters if you feel dizzy or faint, or if it drops suddenly.</td></tr><tr><td>Monitors still contain mercury.</td><td>Almost no home monitor does. The unit, millimetres of mercury (mmHg), stayed from the first practical meters.</td></tr></table></div>
+
+<h2>Why a few <span>points matter</span></h2>
+<div class="box"><p>About a third of adults aged 30 to 79 worldwide have high blood pressure, and nearly half of them (44%) don't know it (WHO, 2025). The extra pressure works on the artery walls with every beat; over years they stiffen and the heart works harder, which raises the risk of stroke, heart attack and kidney damage. It works the other way too: in a large meta-analysis of blood pressure trials, every 10 mmHg lower top number cut serious cardiovascular events by about a fifth (Ettehad et al., 2016).</p></div>
+
+<h2 id="words">Words you <span>might hear</span></h2>
+<div class="box tw"><table><tr><td><b>Systolic (top number)</b></td><td>The peak pressure in your arteries when the heart squeezes.</td></tr><tr><td><b>Diastolic (bottom number)</b></td><td>The lowest pressure, just before the next beat, while the heart relaxes and refills.</td></tr><tr><td><b>mmHg</b></td><td>Millimetres of mercury. 120 mmHg is enough pressure to push a column of mercury 12 cm high.</td></tr><tr><td><b>Hypertension</b></td><td>The medical word for high blood pressure.</td></tr><tr><td><b>Korotkoff sounds</b></td><td>The tapping sounds a doctor hears through a stethoscope as the cuff lets air out. The first tap marks the top number; when the taps stop, that is the bottom number.</td></tr><tr><td><b>Oscillometric monitor</b></td><td>A home monitor that feels the pulses as tiny pressure wobbles in the cuff instead of listening for them.</td></tr><tr><td><b>White coat effect</b></td><td>Higher readings at the clinic than at home, often from nerves.</td></tr></table></div>
+
+<h2>Sources</h2><ul><li><a href="https://www.heart.org/en/health-topics/high-blood-pressure/understanding-blood-pressure-readings">American Heart Association: Understanding blood pressure readings</a></li><li><a href="https://www.heart.org/en/health-topics/high-blood-pressure/understanding-blood-pressure-readings/monitoring-your-blood-pressure-at-home">American Heart Association: Monitoring your blood pressure at home</a></li><li><a href="https://www.nhs.uk/conditions/high-blood-pressure/">NHS: High blood pressure (hypertension)</a></li><li><a href="https://www.nhs.uk/conditions/low-blood-pressure-hypotension/">NHS: Low blood pressure (hypotension)</a></li><li><a href="https://www.who.int/news-room/fact-sheets/detail/hypertension">WHO fact sheet: Hypertension (2025)</a></li><li><a href="https://doi.org/10.1016/S0140-6736(15)01225-8">Ettehad et al. (2016), Blood pressure lowering for prevention of cardiovascular disease and death: a systematic review and meta-analysis. The Lancet 387:957-967</a></li><li><a href="https://doi.org/10.1093/eurheartj/ehae178">2024 ESC Guidelines for the management of elevated blood pressure and hypertension</a></li><li><a href="https://doi.org/10.1161/HYP.0000000000000087">Muntner et al. (2019), Measurement of blood pressure in humans: a scientific statement from the American Heart Association. Hypertension 73:e35-e66</a></li></ul>
+<h2>Footage and photos</h2><ul><li>&quot;1sphygmomanometer- Bp apparatus&quot; by Parvathisri, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:1sphygmomanometer-_Bp_apparatus.jpg</li><li>&quot;Checking blood pressure at home&quot;: Beendy234, CC0, via Wikimedia Commons</li><li>&quot;Coffee Cup on Modern Table&quot;: Genaro35, CC0, via Wikimedia Commons</li><li>&quot;Exam room in a doctor&#x27;s office&quot; by Harrison Keely, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Exam_room_in_a_doctor%27s_office.jpg</li></ul>
+<p>The heart, artery, arm and cuff in the video are schematic 3D scenes made by Easy Unfold in Blender (3D reconstruction); the diagrams are our own. This guide is general information, not medical advice: your doctor decides what your readings mean for you. <a href="https://www.youtube.com/@EasyUnfold">More explainers on YouTube</a>.</p>
+</main>
+<script>
+const K='eu-bp', st=JSON.parse(localStorage.getItem(K)||'{}');
+document.querySelectorAll('.ck input').forEach(x=>{const k=x.dataset.k;x.checked=!!st[k];x.onchange=()=>{st[k]=x.checked;localStorage.setItem(K,JSON.stringify(st))}});
+function clearK(p){document.querySelectorAll('.ck input').forEach(x=>{if(x.dataset.k[0]===p){x.checked=false;delete st[x.dataset.k]}});localStorage.setItem(K,JSON.stringify(st))}
+const NAMEN=['Low','Normal','Elevated','High, stage 1','High, stage 2','Severe'];
+function rs(s){return s>180?5:s>=140?4:s>=130?3:s>=120?2:s<90?0:1}
+function rd(d){return d>120?5:d>=90?4:d>=80?3:d<60?0:1}
+function check(){const s=+document.getElementById('sy').value, d=+document.getElementById('di').value; const u=document.getElementById('uit'), t=document.getElementById('uitu');
+ if(!s||!d){u.textContent='';t.textContent='';return}
+ let a=rs(s), b=rd(d), r;
+ if(a===0||b===0){ r=(Math.max(a,b)>=2)?Math.max(a,b):0 } else r=Math.max(a,b);
+ if(r===1&&a===2) r=2;
+ u.textContent=s+'/'+d+' → '+NAMEN[r];
+ let why = r>=2&&a!==b&&a>0&&b>0 ? ('Top number alone: '+NAMEN[a]+'. Bottom number alone: '+NAMEN[b]+'. The higher range wins. ') : '';
+ let eu = (s>=140||d>=90) ? 'UK/Europe: also high (140/90 or more at the clinic; 135/85 or more at home).' : (s>=135||d>=85) ? 'UK/Europe: below the 140/90 line for clinic readings, but as a home reading 135/85 or more already counts as high (NHS).' : 'UK/Europe: below the 140/90 clinic line and the 135/85 home line.';
+ let extra = r===5 ? ' Wait one minute and measure again. Still this high: contact a doctor now. With chest pain, shortness of breath, numbness, weakness, vision changes or trouble speaking: call emergency services.' : r===0 ? ' Low readings are often normal; they matter mainly with dizziness or fainting.' : '';
+ t.textContent=why+eu+extra}
+['sy','di'].forEach(i=>document.getElementById(i).oninput=check);check();
+const LK='eu-bp-log';
+document.getElementById('ld').valueAsDate=new Date();
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function logDraw(){const L=JSON.parse(localStorage.getItem(LK)||'[]');document.getElementById('lb').innerHTML=L.slice().reverse().map(r=>'<tr><td>'+esc(r.d)+'</td><td>'+esc(r.t)+'</td><td>'+esc(r.s1+'/'+r.d1)+'</td><td>'+esc(r.s2?r.s2+'/'+r.d2:'')+'</td></tr>').join('');
+ const w=Date.now()-7*864e5, R=L.filter(r=>new Date(r.d).getTime()>=w-864e5); let ss=0,dd=0,n=0; R.forEach(r=>{[[r.s1,r.d1],[r.s2,r.d2]].forEach(([a,b])=>{if(+a&&+b){ss+=+a;dd+=+b;n++}})});
+ document.getElementById('gem').textContent=n?Math.round(ss/n)+'/'+Math.round(dd/n)+' ('+n+' readings)':'-'}
+function logAdd(){const g=i=>document.getElementById(i).value; if(!+g('s1')||!+g('d1'))return; const L=JSON.parse(localStorage.getItem(LK)||'[]');
+ L.push({d:g('ld'),t:g('lt'),s1:g('s1'),d1:g('d1'),s2:g('s2'),d2:g('d2')});localStorage.setItem(LK,JSON.stringify(L));['s1','d1','s2','d2'].forEach(i=>document.getElementById(i).value='');logDraw()}
+function logClear(){if(confirm('Clear all saved readings?')){localStorage.removeItem(LK);logDraw()}}
+logDraw();
+</script>
+</body></html>
