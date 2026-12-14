@@ -1,6 +1,6 @@
 {
  "_uitleg": "Mappen die gidsen.mjs beheert (gidsen, /guides/, aliassen). Niet met de hand aanpassen.",
- "bijgewerkt": "2026-12-14T20:35:16.297Z",
+ "bijgewerkt": "2026-12-14T23:31:08.037Z",
  "mappen": [
   "2x2",
   "4x4",
@@ -75,6 +75,7 @@
   "how-heat-pumps-work",
   "how-to-change-a-tire",
   "how-to-jump-start-a-car",
+  "how-to-meditate",
   "how-to-play-chess",
   "how-to-reset-a-breaker",
   "how-to-stop-hiccups",
@@ -93,6 +94,7 @@
   "magnetic-field",
   "magnetic-field-flip",
   "mahjong",
+  "meditate",
   "phone-sales",
   "phones",
   "play-mahjong",
