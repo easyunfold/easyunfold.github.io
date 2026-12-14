@@ -1,6 +1,6 @@
 {
  "_uitleg": "Mappen die gidsen.mjs beheert (gidsen, /guides/, aliassen). Niet met de hand aanpassen.",
- "bijgewerkt": "2026-12-13T09:57:59.364Z",
+ "bijgewerkt": "2026-12-14T12:43:13.946Z",
  "mappen": [
   "2x2",
   "4x4",
@@ -57,6 +57,8 @@
   "gps",
   "gps-cheat-sheet",
   "gps-works",
+  "grand-canyon",
+  "grand-canyon-formed",
   "green-sahara",
   "guides",
   "handedness-test",

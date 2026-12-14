@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How Was the Grand Canyon Formed? 5 Steps, Layer Chart and Rim Checklist · Easy Unfold</title>
+<meta name="description" content="How was the Grand Canyon formed? The rock is up to 1.8 billion years old, the canyon about 6 million. The 5 steps, an interactive chart of every layer from rim to river, a river-cutting calculator and a checklist for your visit.">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0A0A0A;--paper:#F2F2EE;--volt:#D4FF00;--red:#FF5A4E;--card:#141414;--line:#2a2a2a;--mute:#b9bab0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink);color:var(--paper);font-family:Inter,system-ui,sans-serif;line-height:1.55}
+main{max-width:880px;margin:0 auto;padding:28px 16px 64px}
+a{color:var(--volt)}
+.top{display:flex;align-items:center;gap:10px;font:700 13px 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--volt);text-decoration:none}
+h1,h2{font-family:Archivo,sans-serif;font-weight:900;line-height:.98;letter-spacing:-.01em}
+h1{font-size:clamp(36px,8vw,64px);margin:22px 0 14px}
+h1 span,h2 span{color:var(--volt)}
+h2{font-size:clamp(28px,5vw,40px);margin:56px 0 14px}
+h3{font-family:Archivo,sans-serif;font-weight:900;font-size:24px;margin:0 0 8px;line-height:1.05}
+.lead{font-size:19px;color:#d9dad2;max-width:680px}
+.video{position:relative;padding-top:56.25%;margin:26px 0 8px;border-radius:14px;overflow:hidden;background:#111;border:1px solid var(--line)}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.toc a{font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;padding:8px 12px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--paper)}
+.answer{margin:30px 0 0;padding:22px 24px;border-left:4px solid var(--volt);background:var(--card);border-radius:0 14px 14px 0}
+.box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;margin-top:16px;min-width:0}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end}
+.row label{display:flex;flex-direction:column;gap:6px;font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);flex:1 1 150px;min-width:0}
+input[type=number],select{min-width:0;width:100%;font:600 18px Inter,sans-serif;padding:10px 12px;border-radius:10px;border:1px solid #444;background:#0d0d0d;color:var(--paper)}
+.out{margin-top:16px;padding:16px;border-radius:12px;background:#0d0d0d;border:1px solid #333;min-height:70px}
+.big{font:900 54px Archivo,sans-serif;color:var(--volt);line-height:1}
+.scale{position:relative;height:16px;border-radius:9px;background:#2a2f28;margin:26px 0 30px}
+.scale i{position:absolute;top:0;height:100%;border-radius:9px;background:var(--volt);opacity:.55}
+.scale b{position:absolute;top:-10px;width:4px;height:36px;background:var(--paper);border-radius:2px}
+.scale span{position:absolute;top:24px;font:700 11px 'JetBrains Mono',monospace;color:var(--mute);transform:translateX(-50%)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:16px}
+.grid .box{margin:0}
+.blocks{display:flex;align-items:flex-end;gap:4px;height:120px;margin-top:14px}
+.blocks div{border-radius:6px 6px 0 0;font:700 11px 'JetBrains Mono',monospace;color:var(--ink);display:flex;align-items:flex-start;justify-content:center;padding-top:4px;min-width:0}
+.weeks{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-top:14px}
+.weeks label{display:flex;gap:10px;align-items:center;background:#0d0d0d;border:1px solid var(--line);border-radius:10px;padding:10px 12px;cursor:pointer;font-size:15px}
+.weeks input{width:22px;height:22px;accent-color:var(--volt);flex:0 0 22px}
+.weeks input:checked+span{opacity:.5;text-decoration:line-through}
+.bar{height:8px;background:#222;border-radius:9px;margin-top:12px;overflow:hidden}.bar i{display:block;height:100%;background:var(--volt);width:0}
+button{font:700 13px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;background:transparent;color:var(--paper);border:1px solid #444;border-radius:999px;padding:10px 14px;cursor:pointer;margin:6px 6px 0 0}
+button:hover{border-color:var(--volt);color:var(--volt)}
+.warn{border:2px solid var(--red);border-radius:14px;padding:16px 18px;margin-top:16px;background:#1d0e0d}
+.warn b{color:var(--red)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+.tw{overflow-x:auto}
+td,th{text-align:left;padding:10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+svg.tr{width:100%;height:auto;margin-top:12px;border-radius:12px;background:#0d0d0d;border:1px solid #333}
+footer{margin-top:60px;color:var(--mute);font-size:14px}
+footer li{margin-bottom:6px;overflow-wrap:anywhere}
+@media print{
+  body{background:#fff;color:#000} .video,.toc,button,.noprint{display:none!important}
+  .box,.answer,.weeks label{background:#fff;border-color:#999;color:#000} .lead{color:#333}
+  h1 span,h2 span,a,.big{color:#000} .warn{background:#fff} .out{background:#fff;color:#000;border-color:#999}
+  input[type=number],select{background:#fff;color:#000} h2{margin-top:28px} .box{page-break-inside:avoid} footer,footer a{color:#222!important}
+  .blocks div{border:1px solid #000}
+}
+
+.row input,.row select{min-width:0;width:100%;box-sizing:border-box}
+.grid .box,.mf .box{min-width:0}
+.big{font:900 56px Archivo,sans-serif;color:var(--volt);line-height:1}
+.steps{padding-left:0}
+.steps li{list-style:none;margin:10px 0;display:flex;gap:12px;align-items:flex-start}
+.steps input{transform:scale(1.4);margin-top:5px;flex:0 0 auto}
+.steps b{color:var(--volt)}
+.steps .done{opacity:.55;text-decoration:line-through}
+.mf{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:16px}
+.mf .box{margin:0}.mf .m{color:var(--red);font-weight:700}
+.starwrap{display:flex;gap:20px;flex-wrap:wrap;align-items:center}
+.starwrap svg{width:260px;max-width:100%;height:auto}
+.card{border:2px dashed #8E9B88;border-radius:14px;padding:18px;margin-top:16px}
+.card ol{margin:8px 0 0 18px;padding:0}.card li{margin:4px 0}
+.printonly{display:none}
+@media print{.noprint,.video{display:none!important}.printonly{display:block!important}.card{border-color:#444;break-inside:avoid}.box{break-inside:avoid}.steps input{transform:none}.big{color:#222!important}}
+
+.aps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:8px;margin-top:10px}
+.ap{display:flex;gap:10px;align-items:center;border:1px solid #3c4a36;border-radius:10px;padding:10px 12px;min-width:0}
+.ap i{margin-left:auto;font-style:normal;color:#8E9B88;font-family:'JetBrains Mono',monospace;font-size:12px;white-space:nowrap}
+.bar{height:26px;border-radius:8px;background:#141a12;border:1px solid #3c4a36;position:relative;overflow:hidden;margin-top:14px}
+.bar b{position:absolute;left:0;top:0;bottom:0;background:var(--volt)}
+.bar s{position:absolute;top:-4px;bottom:-4px;width:3px;background:#F2F2EE}
+.q{margin:10px 0}.q button{margin:4px 6px 4px 0}
+@media print{.bar b{background:#888!important}}
+
+.ck{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.ck input{width:22px;height:22px;accent-color:#D4FF00;flex:0 0 auto;margin-top:2px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center} .row input,.row select{min-width:0;width:170px;padding:10px;border-radius:8px;border:2px solid #2a2a2a;background:#141414;color:inherit;font:600 18px Inter,sans-serif}
+.out{margin-top:12px;font-size:18px;line-height:1.5} .out b{color:#D4FF00}
+table{width:100%;border-collapse:collapse} td{padding:10px;border-bottom:1px solid var(--line);vertical-align:top} th{text-align:left;padding:10px;font:700 13px 'JetBrains Mono',monospace;letter-spacing:1px;color:#D4FF00;border-bottom:2px solid #2a2a2a}
+.tw{overflow-x:auto} small{opacity:.75}
+.cheat{border:2px solid #D4FF00;border-radius:14px;padding:16px}
+@media print{body{background:#fff;color:#000} .box,.answer,.out,.cheat{background:#fff;color:#000;border-color:#999} .out b,th{color:#000} a{color:#000} .video,.toc,button{display:none} h1 span,h2 span{color:#000} input,select{background:#fff!important;color:#000!important;border:1px solid #999!important} .cheat,tr{break-inside:avoid}}
+input[type=number],select{width:100%;min-width:0;box-sizing:border-box;font:inherit;padding:12px;border-radius:10px;background:#141716;color:#F2F2EE;border:2px solid #3b4436;margin-top:6px} .row{display:flex;gap:14px;flex-wrap:wrap} .row>div{flex:1 1 140px;min-width:0} main,li,p,a,td{overflow-wrap:anywhere;word-break:break-word} main{max-width:100%;overflow-x:hidden} th{overflow-wrap:normal!important;word-break:normal!important} table td{word-break:normal!important;overflow-wrap:break-word!important} .uitslag{font-family:"JetBrains Mono",monospace;font-size:26px;color:#D4FF00;margin-top:14px} .wand{display:flex;gap:18px;flex-wrap:wrap} .kolom{flex:1 1 260px;min-width:0;display:flex;flex-direction:column;border-radius:12px;overflow:hidden;border:2px solid #3b4436} .laag{border:0;text-align:left;padding:0 12px;font:inherit;font-size:14px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:8px} .laag span{font-family:"JetBrains Mono",monospace;font-size:12px;opacity:.85} .laag.aan{outline:4px solid #D4FF00;outline-offset:-4px} .info{flex:1 1 260px;min-width:0} .info h3{margin:0 0 6px} .stap{border-left:4px solid #D4FF00;padding:6px 0 6px 14px;margin:12px 0} .stap p{margin:4px 0 0} .printonly{display:none} @media print{.noprint,input,button,select,.uitslag{display:none!important} .printonly{display:block} label{color:#222!important} .top{color:#222!important} body{font-size:15px} .box,.cheat{break-inside:auto!important} tr,.stap{break-inside:avoid} h2{break-after:avoid} .ck{break-inside:avoid}}
+</style>
+</head>
+<body><main>
+<a class="top" href="https://www.youtube.com/@EasyUnfold">EASY UNFOLD · EARTH'S HIDDEN SECRETS</a>
+<h1>How was the Grand Canyon <span>formed?</span></h1>
+<p class="lead">Old rock, young canyon. The five steps that made it, a chart of every layer from rim to river, and a checklist to read the walls yourself at the rim.</p>
+
+<div class="toc"><a href="#short">Short answer</a><a href="#steps">5 steps</a><a href="#wall">Layer chart</a><a href="#calc">River calculator</a><a href="#spot">Rim checklist</a><a href="#myths">Myths</a><a href="#words">Words</a><a href="easy-unfold-grand-canyon-formed-guide.pdf" download>Download PDF</a></div>
+<div class="answer" id="short"><b>The short answer:</b> the rock at the bottom of the Grand Canyon is up to about 1.8 billion years old, but the canyon itself is only about 5 to 6 million years old. First, seas, deserts and rivers stacked flat layers of rock. Then the whole region was lifted more than a mile. When the Colorado River finally found a steep path down to the sea, it used sand, gravel and floods to saw through that height. Rain, frost and rockfalls then pulled the walls back into the wide staircase you see today.</div>
+
+<h2 id="steps">The <span>5 steps</span></h2>
+<div class="cheat"><div class="stap"><b>Step 1 · Stack the layers</b><p>For hundreds of millions of years, seas, deserts and rivers laid down sand, mud and shells in flat layers. The oldest are at the bottom.</p></div><div class="stap"><b>Step 2 · Lift the land</b><p>Starting around 70 million years ago, the movement of Earth&#x27;s plates pushed the whole Colorado Plateau upward. It rose as one block, so the layers stayed almost flat. The rim rock formed in a sea; today it is more than a mile (2 km) above sea level.</p></div><div class="stap"><b>Step 3 · Give the river a drop</b><p>About 5 to 6 million years ago, the Colorado River found a way off the plateau and soon flowed all the way to the Gulf of California. Suddenly it had more than a mile of height to fall.</p></div><div class="stap"><b>Step 4 · Add sand, and wait</b><p>Sand, gravel and boulders carried by the river scrub the bed like sandpaper, mostly during floods. On average the river cut about a quarter of a millimetre a year: a mile in about six million years.</p></div><div class="stap"><b>Step 5 · Let the walls fall</b><p>Rain, snowmelt, storms and frost carve side canyons and break pieces off the walls. The river carries them away. That is why the canyon is up to 18 miles (29 km) wide but only about a mile deep.</p></div></div>
+
+<h2 id="wall">Every layer, <span>rim to river</span></h2>
+<div class="box"><p class="noprint">Tap a layer to see how old it is, what it was, and how to spot it. Thickness is roughly to scale.</p>
+<div class="wand noprint"><div class="kolom"><button class="laag" data-i="0" style="background:#D9D2C1;color:#0A0A0A;height:40px"><b>Kaibab Formation</b> <span>≈ 270 million years</span></button><button class="laag" data-i="1" style="background:#C9BCA4;color:#0A0A0A;height:30px"><b>Toroweap Formation</b> <span>≈ 273 million years</span></button><button class="laag" data-i="2" style="background:#E8DDC4;color:#0A0A0A;height:44px"><b>Coconino Sandstone</b> <span>≈ 275 million years</span></button><button class="laag" data-i="3" style="background:#A8523C;color:#F2F2EE;height:40px"><b>Hermit Formation</b> <span>≈ 280 million years</span></button><button class="laag" data-i="4" style="background:#B4634A;color:#0A0A0A;height:60px"><b>Supai Group</b> <span>≈ 285-315 million years</span></button><button class="laag" data-i="5" style="background:#93564A;color:#F2F2EE;height:62px"><b>Redwall Limestone</b> <span>≈ 340 million years</span></button><button class="laag" data-i="6" style="background:#9A9488;color:#0A0A0A;height:32px"><b>Muav Limestone</b> <span>≈ 505 million years</span></button><button class="laag" data-i="7" style="background:#7E8A6C;color:#0A0A0A;height:44px"><b>Bright Angel Shale</b> <span>≈ 507 million years</span></button><button class="laag" data-i="8" style="background:#7A5A42;color:#F2F2EE;height:34px"><b>Tapeats Sandstone</b> <span>≈ 508 million years</span></button><button class="laag" data-i="9" style="background:#3A3532;color:#F2F2EE;height:70px"><b>Vishnu basement rocks</b> <span>≈ 1.7-1.8 billion years</span></button></div><div class="info" id="info"></div></div>
+<div class="tw"><table><thead><tr><th>Layer</th><th>Age</th><th>What it was</th><th>Shape in the wall</th></tr></thead><tr><td><span style="display:inline-block;width:12px;height:12px;border-radius:3px;background:#D9D2C1;margin-right:8px"></span><b>Kaibab Formation</b><br><small>limestone</small></td><td>≈ 270 million years</td><td>A shallow, warm sea</td><td>Cliff</td></tr><tr><td><span style="display:inline-block;width:12px;height:12px;border-radius:3px;background:#C9BCA4;margin-right:8px"></span><b>Toroweap Formation</b><br><small>limestone, sandstone</small></td><td>≈ 273 million years</td><td>A coast and a shallow sea</td><td>Ledges and slope</td></tr><tr><td><span style="display:inline-block;width:12px;height:12px;border-radius:3px;background:#E8DDC4;margin-right:8px"></span><b>Coconino Sandstone</b><br><small>sandstone</small></td><td>≈ 275 million years</td><td>A desert of sand dunes</td><td>Cliff</td></tr><tr><td><span style="display:inline-block;width:12px;height:12px;border-radius:3px;background:#A8523C;margin-right:8px"></span><b>Hermit Formation</b><br><small>shale, siltstone</small></td><td>≈ 280 million years</td><td>Muddy river plains</td><td>Slope</td></tr><tr><td><span style="display:inline-block;width:12px;height:12px;border-radius:3px;background:#B4634A;margin-right:8px"></span><b>Supai Group</b><br><small>sandstone, shale</small></td><td>≈ 285-315 million years</td><td>A coastal plain at the edge of the sea</td><td>Stair-steps of ledges and slopes</td></tr><tr><td><span style="display:inline-block;width:12px;height:12px;border-radius:3px;background:#93564A;margin-right:8px"></span><b>Redwall Limestone</b><br><small>limestone</small></td><td>≈ 340 million years</td><td>A warm, clear sea</td><td>Cliff (one of the biggest)</td></tr><tr><td><span style="display:inline-block;width:12px;height:12px;border-radius:3px;background:#9A9488;margin-right:8px"></span><b>Muav Limestone</b><br><small>limestone</small></td><td>≈ 505 million years</td><td>A sea</td><td>Cliff</td></tr><tr><td><span style="display:inline-block;width:12px;height:12px;border-radius:3px;background:#7E8A6C;margin-right:8px"></span><b>Bright Angel Shale</b><br><small>shale</small></td><td>≈ 507 million years</td><td>Mud on a sea floor</td><td>Slope</td></tr><tr><td><span style="display:inline-block;width:12px;height:12px;border-radius:3px;background:#7A5A42;margin-right:8px"></span><b>Tapeats Sandstone</b><br><small>sandstone</small></td><td>≈ 508 million years</td><td>A beach and shoreline</td><td>Cliff</td></tr><tr><td><span style="display:inline-block;width:12px;height:12px;border-radius:3px;background:#3A3532;margin-right:8px"></span><b>Vishnu basement rocks</b><br><small>schist, granite</small></td><td>≈ 1.7-1.8 billion years</td><td>Rock cooked and folded deep inside old mountains</td><td>Steep, dark inner gorge</td></tr></table></div>
+<p>Ages are rounded, from the National Park Service. Between the Tapeats and the Vishnu rocks, more than a billion years of rock is missing in most places: a gap geologists call the Great Unconformity.</p></div>
+
+<h2 id="calc">How deep does the <span>river cut?</span></h2>
+<div class="box noprint"><p>On average, the Colorado cut about a quarter of a millimetre a year (a mile in about six million years). Pick a time span:</p>
+<div class="row"><div><label for="jr"><b>Years</b></label><input id="jr" type="number" inputmode="numeric" value="80" min="1"></div><div><label for="rt"><b>Rate</b></label><select id="rt"><option value="0.25">Average: 0.25 mm a year</option><option value="0.15">Slow stretch: 0.15 mm a year</option><option value="0.4">Fast stretch: 0.4 mm a year</option></select></div></div>
+<div class="uitslag" id="uit"></div><p id="uitu"></p></div>
+<p class="printonly">River cutting at about 0.25 mm a year: 80 years ≈ 2 cm · 10,000 years ≈ 2.5 m · 1 million years ≈ 250 m · 6 million years ≈ 1.5 km (about a mile).</p>
+
+<h2 id="spot">Read the walls: <span>rim checklist</span></h2>
+<div class="cheat"><p>Tick them off from a viewpoint like Mather Point or Lipan Point.</p><label class="ck"><input type="checkbox" data-k="p0"> <span><b>Fossils in the rim rock</b>: Kaibab: shells, sponges, sea lilies</span></label><label class="ck"><input type="checkbox" data-k="p1"> <span><b>The white band</b>: Coconino Sandstone, an old desert</span></label><label class="ck"><input type="checkbox" data-k="p2"> <span><b>The big red cliff</b>: Redwall Limestone, actually grey inside</span></label><label class="ck"><input type="checkbox" data-k="p3"> <span><b>The green-grey shelf</b>: Bright Angel Shale / Tonto Platform</span></label><label class="ck"><input type="checkbox" data-k="p4"> <span><b>The dark inner gorge</b>: Vishnu basement rocks, ≈ 1.7-1.8 billion years</span></label><label class="ck"><input type="checkbox" data-k="p5"> <span><b>The river itself</b>: Often green and clear today (the dam upstream traps the mud)</span></label><label class="ck"><input type="checkbox" data-k="p6"> <span><b>A side canyon</b>: Carved by storms and snowmelt, widening the canyon</span></label><label class="ck"><input type="checkbox" data-k="p7"> <span><b>Cliff, slope, cliff, slope</b>: Hard layers stand, soft layers crumble</span></label><p class="noprint" style="margin-top:12px"><button onclick="clearK('p')">Clear</button></p></div>
+
+<h2 id="myths">Myths and <span>facts</span></h2>
+<div class="box tw"><table><thead><tr><th>Myth</th><th>Fact</th></tr></thead><tr><td>The Grand Canyon is as old as its rocks.</td><td>No. The rocks are up to about 1.8 billion years old, but the canyon as one long canyon was cut in roughly the last 5 to 6 million years.</td></tr><tr><td>The river slowly dug down for billions of years.</td><td>The land rose first. Once the Colorado found a steep path to the sea, it cut through that height in a few million years.</td></tr><tr><td>Water alone carved the rock.</td><td>Clear water barely scratches rock. Sand, gravel and boulders carried by the river do the cutting, mostly in floods.</td></tr><tr><td>The river made the canyon as wide as it is.</td><td>The river only cuts a narrow slot. Rain, frost, side canyons and rockfalls pulled the walls back to make it wide.</td></tr><tr><td>Scientists agree on every date.</td><td>Most agree the canyon became one canyon 5 to 6 million years ago. Some stretches may be older, cut by earlier rivers; that is still debated.</td></tr><tr><td>The Colorado has always been green.</td><td>Its name is Spanish for reddish, from the mud it carried. Since Glen Canyon Dam upstream started trapping most of the mud upstream, it often runs green and clear.</td></tr></table></div>
+
+<h2 id="words">Words you <span>might hear</span></h2>
+<div class="box tw"><table><tr><td><b>Colorado Plateau</b></td><td>A high, flat region of about 337,000 km² (130,000 sq mi) around the Four Corners, raised as one block.</td></tr><tr><td><b>Uplift</b></td><td>Land being pushed upward by forces in the Earth.</td></tr><tr><td><b>Base level</b></td><td>The lowest level a river can cut down to: the lake or sea it ends in.</td></tr><tr><td><b>Downcutting</b></td><td>A river deepening its bed, mostly by scraping with the sand and stones it carries.</td></tr><tr><td><b>Side canyon</b></td><td>A smaller canyon cut by a side stream, storms or snowmelt, joining the main canyon.</td></tr><tr><td><b>Schist</b></td><td>Rock that was squeezed and heated deep underground until its minerals lined up in shiny layers.</td></tr><tr><td><b>Myr / Ma</b></td><td>Million years / million years ago.</td></tr></table></div>
+
+<h2>Sources</h2><ul><li><a href="https://www.nps.gov/grca/learn/nature/grca-geology.htm">National Park Service: Grand Canyon geology</a></li><li><a href="https://www.nps.gov/grca/learn/nature/geologicformations.htm">National Park Service: Geologic formations of Grand Canyon</a></li><li><a href="https://www.nps.gov/articles/000/grcatime-numeric-ages.htm">National Park Service: Numeric ages of Grand Canyon rocks</a></li><li><a href="https://www.usgs.gov/geology-and-ecology-of-national-parks/grand-canyon-geology">US Geological Survey: Grand Canyon geology</a></li><li><a href="https://doi.org/10.1038/ngeo2065">Karlstrom et al. (2014), Formation of the Grand Canyon 5 to 6 million years ago through integration of older palaeocanyons. Nature Geoscience 7:239-244</a></li><li><a href="https://doi.org/10.1126/science.1229390">Flowers &amp; Farley (2012), Apatite 4He/3He and (U-Th)/He evidence for an ancient Grand Canyon. Science 338:1616-1619</a></li><li><a href="https://pubs.usgs.gov/publication/70223864">USGS (2021): Redefining the age of the lower Colorado River, southwestern United States</a></li></ul>
+<h2>Footage and photos</h2><ul><li>&quot;Colorado River as Seen from Plateau Point off the Bright Angel Trail, Grand Canyon National Park&quot; by Grand Canyon NPS, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Colorado_River_as_Seen_from_Plateau_Point_off_the_Bright_Angel_Trail_-_Grand_Canyon_National_Park_2130.jpg</li><li>&quot;Grand Canyon National Park GRCA 11326, Fossil Spirifer sp.&quot;: Grand Canyon National Park, Public domain, via Wikimedia Commons</li><li>&quot;Grand Canyon National Park, Colorado River Nankoweap Granaries 3516&quot;: Grand Canyon National Park, Public domain, via Wikimedia Commons</li><li>&quot;Grand Canyon National Park. North Kaibab Trail in the Box 1043 (6921737573)&quot; by Grand Canyon National Park, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Grand_Canyon_National_Park._North_Kaibab_Trail_in_the_Box_1043_(6921737573).jpg</li><li>&quot;Grand Canyon layers&quot;: Mx. Granger, CC0, via Wikimedia Commons</li><li>&quot;Grand Canyon, Colorado River (3467675993)&quot; by Alex Proimos from Sydney, Australia, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Grand_Canyon,_Colorado_River_(3467675993).jpg</li><li>&quot;Grand Canyon- Improved Mather Point - Aerial 021 (5971962807)&quot;: Grand Canyon National Park, Public domain, via Wikimedia Commons</li><li>Maps: NASA Blue Marble (public domain), USGS physiographic provinces, Natural Earth (public domain).</li></ul>
+<p>The canyon flight uses real USGS elevation data; the block diagrams and maps in the video are our own (3D reconstruction). <a href="https://www.youtube.com/@EasyUnfold">More explainers on YouTube</a>.</p>
+</main>
+<script>
+const K='eu-gc', st=JSON.parse(localStorage.getItem(K)||'{}');
+document.querySelectorAll('.ck input').forEach(x=>{const k=x.dataset.k;x.checked=!!st[k];x.onchange=()=>{st[k]=x.checked;localStorage.setItem(K,JSON.stringify(st))}});
+function clearK(p){document.querySelectorAll('.ck input').forEach(x=>{if(x.dataset.k[0]===p){x.checked=false;delete st[x.dataset.k]}});localStorage.setItem(K,JSON.stringify(st))}
+const L=[{"n": "Kaibab Formation", "r": "limestone", "a": "\u2248 270 million years", "w": "A shallow, warm sea", "c": "Cliff", "s": "The cream-grey rim rock you stand on. Look for fossil shells, sponges and sea lilies in the rocks along the rim trail."}, {"n": "Toroweap Formation", "r": "limestone, sandstone", "a": "\u2248 273 million years", "w": "A coast and a shallow sea", "c": "Ledges and slope", "s": "Greyish ledges just below the rim, a little softer than the Kaibab."}, {"n": "Coconino Sandstone", "r": "sandstone", "a": "\u2248 275 million years", "w": "A desert of sand dunes", "c": "Cliff", "s": "The bright cream-white band near the top. Up close: sloping lines from old dunes, and sometimes fossil footprints."}, {"n": "Hermit Formation", "r": "shale, siltstone", "a": "\u2248 280 million years", "w": "Muddy river plains", "c": "Slope", "s": "A deep red, crumbly slope right under the white Coconino band."}, {"n": "Supai Group", "r": "sandstone, shale", "a": "\u2248 285-315 million years", "w": "A coastal plain at the edge of the sea", "c": "Stair-steps of ledges and slopes", "s": "Many thin red ledges and slopes, like a staircase in red."}, {"n": "Redwall Limestone", "r": "limestone", "a": "\u2248 340 million years", "w": "A warm, clear sea", "c": "Cliff (one of the biggest)", "s": "A huge sheer cliff, often 150 metres (500 ft) tall. The rock is grey; red mud washed down from above stains it red."}, {"n": "Muav Limestone", "r": "limestone", "a": "\u2248 505 million years", "w": "A sea", "c": "Cliff", "s": "Grey ledgy cliffs below the Redwall."}, {"n": "Bright Angel Shale", "r": "shale", "a": "\u2248 507 million years", "w": "Mud on a sea floor", "c": "Slope", "s": "A soft greenish-grey slope. It forms the wide, flat-ish shelf (the Tonto Platform) above the inner gorge."}, {"n": "Tapeats Sandstone", "r": "sandstone", "a": "\u2248 508 million years", "w": "A beach and shoreline", "c": "Cliff", "s": "A dark brown cliff at the top of the inner gorge."}, {"n": "Vishnu basement rocks", "r": "schist, granite", "a": "\u2248 1.7-1.8 billion years", "w": "Rock cooked and folded deep inside old mountains", "c": "Steep, dark inner gorge", "s": "Dark, twisted rock with pink granite streaks, down by the river. The oldest rock in the canyon."}];
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function toon(i){const l=L[i];document.querySelectorAll('.laag').forEach(b=>b.classList.toggle('aan',+b.dataset.i===i));
+ document.getElementById('info').innerHTML='<h3>'+esc(l.n)+'</h3><p class="uitslag" style="margin:0 0 8px">'+esc(l.a)+'</p><p><b>Rock:</b> '+esc(l.r)+'<br><b>Was once:</b> '+esc(l.w)+'<br><b>In the wall:</b> '+esc(l.c)+'</p><p>'+esc(l.s)+'</p>'}
+document.querySelectorAll('.laag').forEach(b=>b.onclick=()=>toon(+b.dataset.i));toon(0);
+function fmt(mm){return mm<10?mm.toFixed(1)+' mm':mm<1000?(mm/10).toFixed(1)+' cm':mm<1e6?(mm/1000).toFixed(mm<1e4?2:0)+' m':(mm/1e6).toFixed(2)+' km'}
+function calc(){const j=+document.getElementById('jr').value, r=+document.getElementById('rt').value; if(!j){return}
+ const mm=j*r; document.getElementById('uit').textContent=j.toLocaleString('en-US')+' years → '+fmt(mm);
+ const mile=1609344; document.getElementById('uitu').textContent= mm>=mile ? 'That is '+(mm/mile).toFixed(1)+' miles: deeper than the Grand Canyon.' : 'A mile takes about '+Math.round(mile/r/1e5)/10+' million years at this rate.'}
+['jr','rt'].forEach(i=>document.getElementById(i).oninput=calc);calc();
+</script>
+</body></html>
