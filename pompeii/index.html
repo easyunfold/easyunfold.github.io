@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What Happened to Pompeii? Hour-by-Hour Timeline and Layer Chart · Easy Unfold</title>
+<meta name="description" content="What happened to Pompeii in 79 AD? No lava: first pumice, then hot clouds. The eruption hour by hour, a chart of the layers from the Roman street up, lava vs pumice vs pyroclastic flow, the date debate and Vesuvius today.">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0A0A0A;--paper:#F2F2EE;--volt:#D4FF00;--red:#FF5A4E;--card:#141414;--line:#2a2a2a;--mute:#b9bab0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink);color:var(--paper);font-family:Inter,system-ui,sans-serif;line-height:1.55}
+main{max-width:880px;margin:0 auto;padding:28px 16px 64px}
+a{color:var(--volt)}
+.top{display:flex;align-items:center;gap:10px;font:700 13px 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--volt);text-decoration:none}
+h1,h2{font-family:Archivo,sans-serif;font-weight:900;line-height:.98;letter-spacing:-.01em}
+h1{font-size:clamp(36px,8vw,64px);margin:22px 0 14px}
+h1 span,h2 span{color:var(--volt)}
+h2{font-size:clamp(28px,5vw,40px);margin:56px 0 14px}
+h3{font-family:Archivo,sans-serif;font-weight:900;font-size:24px;margin:0 0 8px;line-height:1.05}
+.lead{font-size:19px;color:#d9dad2;max-width:680px}
+.video{position:relative;padding-top:56.25%;margin:26px 0 8px;border-radius:14px;overflow:hidden;background:#111;border:1px solid var(--line)}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.toc a{font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;padding:8px 12px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--paper)}
+.answer{margin:30px 0 0;padding:22px 24px;border-left:4px solid var(--volt);background:var(--card);border-radius:0 14px 14px 0}
+.box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;margin-top:16px;min-width:0}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end}
+.row label{display:flex;flex-direction:column;gap:6px;font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);flex:1 1 150px;min-width:0}
+input[type=number],select{min-width:0;width:100%;font:600 18px Inter,sans-serif;padding:10px 12px;border-radius:10px;border:1px solid #444;background:#0d0d0d;color:var(--paper)}
+.out{margin-top:16px;padding:16px;border-radius:12px;background:#0d0d0d;border:1px solid #333;min-height:70px}
+.big{font:900 54px Archivo,sans-serif;color:var(--volt);line-height:1}
+.scale{position:relative;height:16px;border-radius:9px;background:#2a2f28;margin:26px 0 30px}
+.scale i{position:absolute;top:0;height:100%;border-radius:9px;background:var(--volt);opacity:.55}
+.scale b{position:absolute;top:-10px;width:4px;height:36px;background:var(--paper);border-radius:2px}
+.scale span{position:absolute;top:24px;font:700 11px 'JetBrains Mono',monospace;color:var(--mute);transform:translateX(-50%)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:16px}
+.grid .box{margin:0}
+.blocks{display:flex;align-items:flex-end;gap:4px;height:120px;margin-top:14px}
+.blocks div{border-radius:6px 6px 0 0;font:700 11px 'JetBrains Mono',monospace;color:var(--ink);display:flex;align-items:flex-start;justify-content:center;padding-top:4px;min-width:0}
+.weeks{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-top:14px}
+.weeks label{display:flex;gap:10px;align-items:center;background:#0d0d0d;border:1px solid var(--line);border-radius:10px;padding:10px 12px;cursor:pointer;font-size:15px}
+.weeks input{width:22px;height:22px;accent-color:var(--volt);flex:0 0 22px}
+.weeks input:checked+span{opacity:.5;text-decoration:line-through}
+.bar{height:8px;background:#222;border-radius:9px;margin-top:12px;overflow:hidden}.bar i{display:block;height:100%;background:var(--volt);width:0}
+button{font:700 13px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;background:transparent;color:var(--paper);border:1px solid #444;border-radius:999px;padding:10px 14px;cursor:pointer;margin:6px 6px 0 0}
+button:hover{border-color:var(--volt);color:var(--volt)}
+.warn{border:2px solid var(--red);border-radius:14px;padding:16px 18px;margin-top:16px;background:#1d0e0d}
+.warn b{color:var(--red)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+.tw{overflow-x:auto}
+td,th{text-align:left;padding:10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+svg.tr{width:100%;height:auto;margin-top:12px;border-radius:12px;background:#0d0d0d;border:1px solid #333}
+footer{margin-top:60px;color:var(--mute);font-size:14px}
+footer li{margin-bottom:6px;overflow-wrap:anywhere}
+@media print{
+  body{background:#fff;color:#000} .video,.toc,button,.noprint{display:none!important}
+  .box,.answer,.weeks label{background:#fff;border-color:#999;color:#000} .lead{color:#333}
+  h1 span,h2 span,a,.big{color:#000} .warn{background:#fff} .out{background:#fff;color:#000;border-color:#999}
+  input[type=number],select{background:#fff;color:#000} h2{margin-top:28px} .box{page-break-inside:avoid} footer,footer a{color:#222!important}
+  .blocks div{border:1px solid #000}
+}
+
+.row input,.row select{min-width:0;width:100%;box-sizing:border-box}
+.grid .box,.mf .box{min-width:0}
+.big{font:900 56px Archivo,sans-serif;color:var(--volt);line-height:1}
+.steps{padding-left:0}
+.steps li{list-style:none;margin:10px 0;display:flex;gap:12px;align-items:flex-start}
+.steps input{transform:scale(1.4);margin-top:5px;flex:0 0 auto}
+.steps b{color:var(--volt)}
+.steps .done{opacity:.55;text-decoration:line-through}
+.mf{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:16px}
+.mf .box{margin:0}.mf .m{color:var(--red);font-weight:700}
+.starwrap{display:flex;gap:20px;flex-wrap:wrap;align-items:center}
+.starwrap svg{width:260px;max-width:100%;height:auto}
+.card{border:2px dashed #8E9B88;border-radius:14px;padding:18px;margin-top:16px}
+.card ol{margin:8px 0 0 18px;padding:0}.card li{margin:4px 0}
+.printonly{display:none}
+@media print{.noprint,.video{display:none!important}.printonly{display:block!important}.card{border-color:#444;break-inside:avoid}.box{break-inside:avoid}.steps input{transform:none}.big{color:#222!important}}
+
+.aps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:8px;margin-top:10px}
+.ap{display:flex;gap:10px;align-items:center;border:1px solid #3c4a36;border-radius:10px;padding:10px 12px;min-width:0}
+.ap i{margin-left:auto;font-style:normal;color:#8E9B88;font-family:'JetBrains Mono',monospace;font-size:12px;white-space:nowrap}
+.bar{height:26px;border-radius:8px;background:#141a12;border:1px solid #3c4a36;position:relative;overflow:hidden;margin-top:14px}
+.bar b{position:absolute;left:0;top:0;bottom:0;background:var(--volt)}
+.bar s{position:absolute;top:-4px;bottom:-4px;width:3px;background:#F2F2EE}
+.q{margin:10px 0}.q button{margin:4px 6px 4px 0}
+@media print{.bar b{background:#888!important}}
+
+.ck{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.ck input{width:22px;height:22px;accent-color:#D4FF00;flex:0 0 auto;margin-top:2px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center} .row input,.row select{min-width:0;width:170px;padding:10px;border-radius:8px;border:2px solid #2a2a2a;background:#141414;color:inherit;font:600 18px Inter,sans-serif}
+.out{margin-top:12px;font-size:18px;line-height:1.5} .out b{color:#D4FF00}
+table{width:100%;border-collapse:collapse} td{padding:10px;border-bottom:1px solid var(--line);vertical-align:top} th{text-align:left;padding:10px;font:700 13px 'JetBrains Mono',monospace;letter-spacing:1px;color:#D4FF00;border-bottom:2px solid #2a2a2a}
+.tw{overflow-x:auto} small{opacity:.75}
+.cheat{border:2px solid #D4FF00;border-radius:14px;padding:16px}
+@media print{body{background:#fff;color:#000} .box,.answer,.out,.cheat{background:#fff;color:#000;border-color:#999} .out b,th{color:#000} a{color:#000} .video,.toc,button{display:none} h1 span,h2 span{color:#000} input,select{background:#fff!important;color:#000!important;border:1px solid #999!important} .cheat,tr{break-inside:avoid}}
+input[type=range]{width:100%;min-width:0;accent-color:#D4FF00;margin:10px 0} main,li,p,a,td{overflow-wrap:anywhere;word-break:break-word} main{max-width:100%;overflow-x:hidden} th{overflow-wrap:normal!important;word-break:normal!important} table td{word-break:normal!important;overflow-wrap:break-word!important} .uitslag{font-family:"JetBrains Mono",monospace;font-size:26px;color:#D4FF00;margin-top:8px} .wand{display:flex;gap:18px;flex-wrap:wrap} .kolom{flex:1 1 240px;min-width:0;display:flex;flex-direction:column;border-radius:12px;overflow:hidden;border:2px solid #3b4436} .laag{border:0;text-align:left;padding:0 12px;font:inherit;font-size:14px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:8px} .laag span{font-family:"JetBrains Mono",monospace;font-size:12px;opacity:.85} .laag.aan{outline:4px solid #D4FF00;outline-offset:-4px} .info{flex:1 1 260px;min-width:0} .info h3{margin:0 0 6px} .stap{border-left:4px solid #D4FF00;padding:6px 0 6px 14px;margin:12px 0} .stap p{margin:4px 0 0} .stap.aan{background:#1d2310;border-radius:0 10px 10px 0} .tijd{font-family:"JetBrains Mono",monospace;color:#D4FF00} .printonly{display:none} @media print{.noprint,input,button,.uitslag{display:none!important} .printonly{display:block} .top{color:#222!important} .tijd{color:#000} body{font-size:14px} .box,.cheat{break-inside:auto!important} tr,.stap{break-inside:avoid} h2{break-after:avoid;margin-top:34px} .stap.aan{background:#fff}}
+</style>
+</head>
+<body><main>
+<a class="top" href="https://www.youtube.com/@EasyUnfold">EASY UNFOLD · EARTH'S HIDDEN SECRETS</a>
+<h1>What happened to <span>Pompeii?</span></h1>
+<p class="lead">No lava ever reached Pompeii. The whole day hour by hour, the layers it left from the street up, and why the volcano is still watched today.</p>
+
+<div class="toc"><a href="#short">Short answer</a><a href="#day">Hour by hour</a><a href="#layers">Layer chart</a><a href="#compare">Lava vs pumice</a><a href="#date">Which date?</a><a href="#after">After 79</a><a href="#today">Vesuvius today</a><a href="#words">Words</a><a href="easy-unfold-pompeii-guide.pdf" download>Download PDF</a></div>
+<div class="answer" id="short"><b>The short answer:</b> Pompeii was buried twice in less than a day, in 79 AD. From about 13:00, Vesuvius blasted a column more than 30 km high, and about 2.5 metres of light pumice rained on the town all afternoon and night. That gave most people time to leave. Then the column collapsed, and from about 07:30 the next morning hot clouds of gas and ash (pyroclastic flows) swept through the town. In total about 4 to 5 metres of pumice and ash covered it. The same ash that ended Pompeii kept it safe for us.</div>
+
+<h2 id="day">The day, <span>hour by hour</span></h2>
+<div class="box noprint"><p>Slide to any time of the day and see what was happening in Pompeii. Times are approximate.</p>
+<input id="klok" type="range" min="0" max="19" step="0.5" value="0" aria-label="Time of day">
+<div class="uitslag" id="kt"></div><p id="kx"></p></div>
+<div class="cheat"><div class="stap" data-u=""><b><span class="tijd">62 AD</span> · The warning</b><p>A strong earthquake cracks temples and houses all over Pompeii (5 February 62; the writer Seneca gives 63). Seventeen years later, builders are still repairing some of the damage. Vesuvius itself looks like a quiet green mountain with vineyards; the geographer Strabo only noted that its top looked ash-grey and burnt. Most people have no idea it is a volcano.</p></div><div class="stap" data-u="0"><b><span class="tijd">≈ 13:00</span> · The cap comes off</b><p>Around one in the afternoon (&quot;about the seventh hour&quot;, wrote Pliny the Younger), Vesuvius explodes. Gas blasts shattered rock upward in a column that grows from about 27 to 33 km high: more than 30 km, about three times higher than a passenger jet flies. From Misenum, across the bay, 17-year-old Pliny sees a cloud shaped like a pine tree. His letters are the only eyewitness account that survives. His uncle, Pliny the Elder, died at Stabiae during the eruption.</p></div><div class="stap" data-u="0.5"><b><span class="tijd">Afternoon</span> · White pumice falls</b><p>The wind bends the cloud to the south-east, straight over Pompeii. For about seven hours, white pumice rains on the town. Most pieces are smaller than a walnut, but they keep piling up.</p></div><div class="stap" data-u="7"><b><span class="tijd">Evening and night</span> · Grey pumice, roofs give way</b><p>For about five more hours, grey pumice falls. By the end it lies about 2.5 metres deep, deeper than a person is tall. Roofs collapse under the weight. Because the pumice falls slowly enough to see it coming, most people leave.</p></div><div class="stap" data-u="12"><b><span class="tijd">≈ 01:00</span> · The column falls</b><p>The eruption can no longer hold the column up. It collapses and pours down the mountain as pyroclastic flows: avalanches of hot gas and ash that hug the ground. The first reach Herculaneum, a smaller town closer to the volcano. Pompeii, farther away, is spared for a few more hours.</p></div><div class="stap" data-u="18.5"><b><span class="tijd">≈ 07:30</span> · A hot cloud reaches Pompeii</b><p>At around half past seven in the morning, a hot cloud reaches Pompeii at about 100 km/h and at least 250 °C. It is too fast and too hot to escape for anyone still in the town.</p></div><div class="stap" data-u="19"><b><span class="tijd">Morning</span> · More clouds, then silence</b><p>More clouds follow, each leaving another layer of fine ash. When it ends, less than a day after it began, Pompeii lies under about 4 to 5 metres of pumice and ash; only the tops of the highest walls still show. Herculaneum is buried under more than 20 metres.</p></div></div>
+
+<h2 id="layers">The layers, <span>street to surface</span></h2>
+<div class="box"><p class="noprint">The ground at Pompeii keeps the record. Tap a layer to see what it means. Read it from the bottom up; heights are not to scale.</p>
+<div class="wand noprint"><div class="kolom"><button class="laag" data-i="3" style="background:#57534C;color:#F2F2EE;height:62px"><b>Fine ash bands</b> <span>The morning</span></button><button class="laag" data-i="2" style="background:#9A968C;color:#0A0A0A;height:56px"><b>Grey pumice</b> <span>The evening and night</span></button><button class="laag" data-i="1" style="background:#E8E3D3;color:#0A0A0A;height:70px"><b>White pumice</b> <span>The afternoon</span></button><button class="laag" data-i="0" style="background:#6E6A62;color:#F2F2EE;height:26px"><b>Roman street</b> <span>The ground of 24 hours earlier</span></button></div><div class="info" id="info"></div></div>
+<div class="tw"><table><thead><tr><th>Layer (bottom to top)</th><th>When</th><th>What it means</th></tr></thead><tr><td><span style="display:inline-block;width:12px;height:12px;border-radius:3px;background:#6E6A62;border:1px solid #777;margin-right:8px"></span><b>1. Roman street</b></td><td>The ground of 24 hours earlier</td><td>The paved streets, floors and gardens of a busy market town of more than 10,000 people. Everything above this line fell from the sky or rolled in from the volcano in less than a day.</td></tr><tr><td><span style="display:inline-block;width:12px;height:12px;border-radius:3px;background:#E8E3D3;border:1px solid #777;margin-right:8px"></span><b>2. White pumice</b></td><td>The afternoon (about 7 hours)</td><td>Light, bubbly stone that fell from the tall eruption column after about 13:00. Many pieces float on water.</td></tr><tr><td><span style="display:inline-block;width:12px;height:12px;border-radius:3px;background:#9A968C;border:1px solid #777;margin-right:8px"></span><b>3. Grey pumice</b></td><td>The evening and night (about 5 hours)</td><td>Pumice of a darker colour. White and grey together: about 2.5 metres, enough to make roofs collapse. Most people left during this fall.</td></tr><tr><td><span style="display:inline-block;width:12px;height:12px;border-radius:3px;background:#57534C;border:1px solid #777;margin-right:8px"></span><b>4. Fine ash bands</b></td><td>The morning (from about 07:30)</td><td>Thin layers of fine ash, one for each hot cloud (pyroclastic flow) that reached the town. Later the ash set hard around what it buried, and kept the town for us.</td></tr></table></div>
+<p>Pumice and ash together: about 4 to 5 metres at Pompeii. At Herculaneum, closer to the volcano, more than 20 metres.</p></div>
+
+<h2 id="compare">Lava vs pumice vs <span>pyroclastic flow</span></h2>
+<div class="box tw"><table><thead><tr><th></th><th>Lava</th><th>Pumice</th><th>Pyroclastic flow</th></tr></thead><tr><td><b>What it is</b></td><td>Molten rock flowing over the ground</td><td>Volcanic rock full of tiny gas bubbles; many pieces float on water</td><td>An avalanche of hot gas and ash that hugs the ground</td></tr><tr><td><b>How it arrives</b></td><td>Flows downhill from the vent</td><td>Falls from the sky out of the eruption column</td><td>Pours down the mountain when the column collapses</td></tr><tr><td><b>In Pompeii in 79</b></td><td>None. No lava flows were produced in 79</td><td>About 2.5 m: white, then grey, afternoon to night</td><td>From about 07:30: clouds at ≈ 100 km/h and at least 250 °C</td></tr><tr><td><b>Why it matters</b></td><td>Not what buried Pompeii, despite what many people think</td><td>Roofs collapse under the weight, but it falls slowly enough to leave</td><td>Faster than anyone can run; there is no way out</td></tr></table></div>
+
+<h2 id="date">Which day <span>was it?</span></h2>
+<div class="box"><p><b>The year is certain: 79 AD.</b> The day is not.</p>
+<p><b>24 August:</b> the date in the manuscripts of Pliny the Younger's letters, the traditional date.</p>
+<p><b>17 October:</b> in 2018, archaeologists found a charcoal inscription in a house being repaired, reading "XVI K Nov": 17 October. It has no year.</p>
+<p><b>So:</b> many researchers now think the eruption came in the autumn, probably October, a little after that note was written. The archaeological park points out (2024) that the note could also date from October 78. Honest answer: August or autumn 79, still debated.</p></div>
+
+<h2 id="after">After <span>79</span></h2>
+<div class="box tw"><table><tr><td><b>1709 / 1738</b></td><td>Herculaneum is found; digging starts in 1738.</td></tr><tr><td><b>1748</b></td><td>Diggers find Pompeii again, after more than sixteen centuries.</td></tr><tr><td><b>1763</b></td><td>An inscription confirms that the town really is Pompeii.</td></tr><tr><td><b>1863</b></td><td>Giuseppe Fiorelli pours plaster into the hollows the ash left where wooden doors, furniture, tree roots and people had decayed. The plaster shows their shapes.</td></tr><tr><td><b>Today</b></td><td>About 1,150 victims have been found. About a third of the town has not been excavated. Most people of Pompeii fled early.</td></tr></table></div>
+
+<h2 id="today">Vesuvius <span>today</span></h2>
+<div class="box"><p><b>Last eruption:</b> 1944.</p>
+<p><b>Red zone:</b> about 700,000 people (estimates 672,000 to 700,000) live in the official danger zone around the volcano. Instruments listen to every tremor; it is one of the most closely watched volcanoes on Earth.</p>
+<p><b>The plan:</b> Italy's national emergency plan uses the lesson of Pompeii. The red zone is evacuated during the warning signs, long before hot clouds could come. Leaving early is what saved most people in 79.</p></div>
+
+<h2 id="words">Words you <span>might hear</span></h2>
+<div class="box tw"><table><tr><td><b>Eruption column</b></td><td>The tall cloud of gas and shattered rock blasted upward; at Pompeii about 27 to 33 km high.</td></tr><tr><td><b>Pumice</b></td><td>Volcanic rock full of tiny gas bubbles, light enough that many pieces float.</td></tr><tr><td><b>Pyroclastic flow</b></td><td>A fast avalanche of hot gas and ash that hugs the ground, formed when the column collapses.</td></tr><tr><td><b>Column collapse</b></td><td>When the eruption can no longer push hard enough to hold the heavy column up, so it falls.</td></tr><tr><td><b>Red zone</b></td><td>The official danger zone around Vesuvius that would be evacuated before an eruption.</td></tr></table></div>
+
+<h2>Sources</h2><ul><li><a href="https://www.geo.mtu.edu/volcanoes/boris/mirror/mirrored_html/VESUVIO_79.html">Sigurdsson et al.: Vesuvio, the eruption of A.D. 79 (Michigan Tech mirror)</a></li><li><a href="https://digitalcommons.uri.edu/gsofacpubs/1114">Sigurdsson, Carey, Cornell &amp; Pescatore (1985), The eruption of Vesuvius in A.D. 79. National Geographic Research</a></li><li><a href="https://volcano.oregonstate.edu/vesuvius">Oregon State University, Volcano World: Vesuvius</a></li><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2886100/">Mastrolorenzo et al. (2010), Lethal thermal impact at periphery of pyroclastic surges: evidences at Pompeii. PLoS ONE</a></li><li><a href="https://volcanoes.usgs.gov/vsc/glossary/pumice.html">USGS Volcano Hazards Program: glossary, pumice</a></li><li><a href="https://www.thelatinlibrary.com/pliny.ep6.html">Pliny the Younger, Letters 6.16 and 6.20 (Latin text)</a></li><li><a href="https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/5D*.html">Strabo, Geography 5.4 (LacusCurtius)</a></li><li><a href="https://www.getty.edu/news/when-did-vesuvius-erupt-august-october-24/">Getty: When did Vesuvius erupt? The evidence for and against August 24</a></li><li><a href="https://pompeiisites.org/?p=8585">Archaeological Park of Pompeii (pompeiisites.org)</a></li><li><a href="https://smarthistory.org/the-rediscovery-of-pompeii-and-the-other-cities-of-vesuvius">Smarthistory: The rediscovery of Pompeii and the other cities of Vesuvius</a></li><li><a href="https://www.rom.on.ca/blogs/shadow-volcano-discovery-pompeii">Royal Ontario Museum: In the shadow of the volcano, the discovery of Pompeii</a></li><li><a href="https://www.worldhistory.org/pompeii/">World History Encyclopedia: Pompeii</a></li><li><a href="https://www.protezionecivile.gov.it/en/approfondimento/national-civil-protection-plan-volcanic-risk-vesuvius/">Italian Civil Protection Department: National emergency plan for Vesuvius</a></li></ul>
+
+<p>The 3D scenes, maps and charts in the video are our own reconstruction. <a href="https://www.youtube.com/@EasyUnfold">More explainers on YouTube</a>.</p>
+</main>
+<script>
+const L=[{"n": "Roman street", "w": "The ground of 24 hours earlier", "s": "The paved streets, floors and gardens of a busy market town of more than 10,000 people. Everything above this line fell from the sky or rolled in from the volcano in less than a day."}, {"n": "White pumice", "w": "The afternoon (about 7 hours)", "s": "Light, bubbly stone that fell from the tall eruption column after about 13:00. Many pieces float on water."}, {"n": "Grey pumice", "w": "The evening and night (about 5 hours)", "s": "Pumice of a darker colour. White and grey together: about 2.5 metres, enough to make roofs collapse. Most people left during this fall."}, {"n": "Fine ash bands", "w": "The morning (from about 07:30)", "s": "Thin layers of fine ash, one for each hot cloud (pyroclastic flow) that reached the town. Later the ash set hard around what it buried, and kept the town for us."}];
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function toon(i){const l=L[i];document.querySelectorAll('.laag').forEach(b=>b.classList.toggle('aan',+b.dataset.i===i));
+ document.getElementById('info').innerHTML='<h3>'+esc(l.n)+'</h3><p class="uitslag" style="margin:0 0 8px;font-size:18px">'+esc(l.w)+'</p><p>'+esc(l.s)+'</p>'}
+document.querySelectorAll('.laag').forEach(b=>b.onclick=()=>toon(+b.dataset.i));toon(0);
+const S=[...document.querySelectorAll('.stap')].filter(s=>s.dataset.u!=='');
+function klok(){const u=+document.getElementById('klok').value, h=(13+u)%24, m=Math.round((h%1)*60);
+ let cur=S[0];S.forEach(s=>{if(+s.dataset.u<=u)cur=s});
+ document.querySelectorAll('.stap').forEach(s=>s.classList.toggle('aan',s===cur));
+ document.getElementById('kt').textContent='≈ '+String(Math.floor(h)).padStart(2,'0')+':'+String(m).padStart(2,'0')+(u>=11?' (next day)':'')+' · '+cur.querySelector('b').textContent.split(' · ')[1];
+ document.getElementById('kx').textContent=cur.querySelector('p').textContent}
+document.getElementById('klok').oninput=klok;klok();
+</script>
+</body></html>

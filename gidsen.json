@@ -1,6 +1,6 @@
 {
  "_uitleg": "Mappen die gidsen.mjs beheert (gidsen, /guides/, aliassen). Niet met de hand aanpassen.",
- "bijgewerkt": "2026-12-14T23:31:08.037Z",
+ "bijgewerkt": "2026-12-14T23:46:17.299Z",
  "mappen": [
   "2x2",
   "4x4",
@@ -102,6 +102,7 @@
   "poker-hands",
   "pokerhands",
   "pole-flip",
+  "pompeii",
   "pruney-fingers",
   "pulse",
   "pyramids",
@@ -141,6 +142,7 @@
   "washer",
   "washer-not-draining",
   "washing-machine-drain",
+  "what-happened-to-pompeii",
   "what-is-a-good-resting-heart-rate",
   "what-is-hrv",
   "what-is-the-vagus-nerve",
