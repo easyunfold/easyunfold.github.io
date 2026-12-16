@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How to Play Dominoes: Rules, Score Calculator &amp; Tile Counter · Easy Unfold</title>
+<meta name="description" content="How to play dominoes: the rules in 5 steps, how many tiles each player draws, a score calculator for a round, three habits that win games and a tile counter that shows how many of each number are still hidden.">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0A0A0A;--paper:#F2F2EE;--volt:#D4FF00;--red:#FF5A4E;--card:#141414;--line:#2a2a2a;--mute:#b9bab0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink);color:var(--paper);font-family:Inter,system-ui,sans-serif;line-height:1.55}
+main{max-width:880px;margin:0 auto;padding:28px 16px 64px}
+a{color:var(--volt)}
+.top{display:flex;align-items:center;gap:10px;font:700 13px 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--volt);text-decoration:none}
+h1,h2{font-family:Archivo,sans-serif;font-weight:900;line-height:.98;letter-spacing:-.01em}
+h1{font-size:clamp(36px,8vw,64px);margin:22px 0 14px}
+h1 span,h2 span{color:var(--volt)}
+h2{font-size:clamp(28px,5vw,40px);margin:56px 0 14px}
+h3{font-family:Archivo,sans-serif;font-weight:900;font-size:24px;margin:0 0 8px;line-height:1.05}
+.lead{font-size:19px;color:#d9dad2;max-width:680px}
+.video{position:relative;padding-top:56.25%;margin:26px 0 8px;border-radius:14px;overflow:hidden;background:#111;border:1px solid var(--line)}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.toc a{font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;padding:8px 12px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--paper)}
+.answer{margin:30px 0 0;padding:22px 24px;border-left:4px solid var(--volt);background:var(--card);border-radius:0 14px 14px 0}
+.box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;margin-top:16px;min-width:0}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end}
+.row label{display:flex;flex-direction:column;gap:6px;font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);flex:1 1 150px;min-width:0}
+input[type=number],select{min-width:0;width:100%;font:600 18px Inter,sans-serif;padding:10px 12px;border-radius:10px;border:1px solid #444;background:#0d0d0d;color:var(--paper)}
+.out{margin-top:16px;padding:16px;border-radius:12px;background:#0d0d0d;border:1px solid #333;min-height:70px}
+.big{font:900 54px Archivo,sans-serif;color:var(--volt);line-height:1}
+.scale{position:relative;height:16px;border-radius:9px;background:#2a2f28;margin:26px 0 30px}
+.scale i{position:absolute;top:0;height:100%;border-radius:9px;background:var(--volt);opacity:.55}
+.scale b{position:absolute;top:-10px;width:4px;height:36px;background:var(--paper);border-radius:2px}
+.scale span{position:absolute;top:24px;font:700 11px 'JetBrains Mono',monospace;color:var(--mute);transform:translateX(-50%)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:16px}
+.grid .box{margin:0}
+.blocks{display:flex;align-items:flex-end;gap:4px;height:120px;margin-top:14px}
+.blocks div{border-radius:6px 6px 0 0;font:700 11px 'JetBrains Mono',monospace;color:var(--ink);display:flex;align-items:flex-start;justify-content:center;padding-top:4px;min-width:0}
+.weeks{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-top:14px}
+.weeks label{display:flex;gap:10px;align-items:center;background:#0d0d0d;border:1px solid var(--line);border-radius:10px;padding:10px 12px;cursor:pointer;font-size:15px}
+.weeks input{width:22px;height:22px;accent-color:var(--volt);flex:0 0 22px}
+.weeks input:checked+span{opacity:.5;text-decoration:line-through}
+.bar{height:8px;background:#222;border-radius:9px;margin-top:12px;overflow:hidden}.bar i{display:block;height:100%;background:var(--volt);width:0}
+button{font:700 13px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;background:transparent;color:var(--paper);border:1px solid #444;border-radius:999px;padding:10px 14px;cursor:pointer;margin:6px 6px 0 0}
+button:hover{border-color:var(--volt);color:var(--volt)}
+.warn{border:2px solid var(--red);border-radius:14px;padding:16px 18px;margin-top:16px;background:#1d0e0d}
+.warn b{color:var(--red)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+.tw{overflow-x:auto}
+td,th{text-align:left;padding:10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+svg.tr{width:100%;height:auto;margin-top:12px;border-radius:12px;background:#0d0d0d;border:1px solid #333}
+footer{margin-top:60px;color:var(--mute);font-size:14px}
+footer li{margin-bottom:6px;overflow-wrap:anywhere}
+@media print{
+  body{background:#fff;color:#000} .video,.toc,button,.noprint{display:none!important}
+  .box,.answer,.weeks label{background:#fff;border-color:#999;color:#000} .lead{color:#333}
+  h1 span,h2 span,a,.big{color:#000} .warn{background:#fff} .out{background:#fff;color:#000;border-color:#999}
+  input[type=number],select{background:#fff;color:#000} h2{margin-top:28px} .box{page-break-inside:avoid} footer,footer a{color:#222!important}
+  .blocks div{border:1px solid #000}
+}
+
+.row input,.row select{min-width:0;width:100%;box-sizing:border-box}
+.grid .box,.mf .box{min-width:0}
+.big{font:900 56px Archivo,sans-serif;color:var(--volt);line-height:1}
+.steps{padding-left:0}
+.steps li{list-style:none;margin:10px 0;display:flex;gap:12px;align-items:flex-start}
+.steps input{transform:scale(1.4);margin-top:5px;flex:0 0 auto}
+.steps b{color:var(--volt)}
+.steps .done{opacity:.55;text-decoration:line-through}
+.mf{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:16px}
+.mf .box{margin:0}.mf .m{color:var(--red);font-weight:700}
+.starwrap{display:flex;gap:20px;flex-wrap:wrap;align-items:center}
+.starwrap svg{width:260px;max-width:100%;height:auto}
+.card{border:2px dashed #8E9B88;border-radius:14px;padding:18px;margin-top:16px}
+.card ol{margin:8px 0 0 18px;padding:0}.card li{margin:4px 0}
+.printonly{display:none}
+@media print{.noprint,.video{display:none!important}.printonly{display:block!important}.card{border-color:#444;break-inside:avoid}.box{break-inside:avoid}.steps input{transform:none}.big{color:#222!important}}
+
+.aps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:8px;margin-top:10px}
+.ap{display:flex;gap:10px;align-items:center;border:1px solid #3c4a36;border-radius:10px;padding:10px 12px;min-width:0}
+.ap i{margin-left:auto;font-style:normal;color:#8E9B88;font-family:'JetBrains Mono',monospace;font-size:12px;white-space:nowrap}
+.bar{height:26px;border-radius:8px;background:#141a12;border:1px solid #3c4a36;position:relative;overflow:hidden;margin-top:14px}
+.bar b{position:absolute;left:0;top:0;bottom:0;background:var(--volt)}
+.bar s{position:absolute;top:-4px;bottom:-4px;width:3px;background:#F2F2EE}
+.q{margin:10px 0}.q button{margin:4px 6px 4px 0}
+@media print{.bar b{background:#888!important}}
+
+.ck{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.ck input{width:22px;height:22px;accent-color:#D4FF00;flex:0 0 auto;margin-top:2px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center} .row input,.row select{min-width:0;width:170px;padding:10px;border-radius:8px;border:2px solid #2a2a2a;background:#141414;color:inherit;font:600 18px Inter,sans-serif}
+.out{margin-top:12px;font-size:18px;line-height:1.5} .out b{color:#D4FF00}
+table{width:100%;border-collapse:collapse} td{padding:10px;border-bottom:1px solid var(--line);vertical-align:top} th{text-align:left;padding:10px;font:700 13px 'JetBrains Mono',monospace;letter-spacing:1px;color:#D4FF00;border-bottom:2px solid #2a2a2a}
+.tw{overflow-x:auto} small{opacity:.75}
+.cheat{border:2px solid #D4FF00;border-radius:14px;padding:16px}
+@media print{body{background:#fff;color:#000} .box,.answer,.out,.cheat{background:#fff;color:#000;border-color:#999} .out b,th{color:#000} a{color:#000} .video,.toc,button{display:none} h1 span,h2 span{color:#000} input,select{background:#fff!important;color:#000!important;border:1px solid #999!important} .cheat,tr{break-inside:avoid}}
+main,li,p,a,td{overflow-wrap:anywhere;word-break:break-word} main{max-width:100%;overflow-x:hidden} th{overflow-wrap:normal!important;word-break:normal!important} table td{word-break:normal!important;overflow-wrap:break-word!important} .printonly{display:none} ol.st{padding-left:22px} ol.st li{margin:8px 0} .tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(64px,1fr));gap:8px;margin:12px 0} .tl{display:flex;align-items:center;justify-content:space-around;gap:4px;padding:8px 4px;border-radius:9px;border:1px solid #555;background:#f4f1ea;color:#111;font:800 20px "JetBrains Mono",monospace;cursor:pointer;min-width:0} .tl i{width:2px;height:20px;background:#999} .tl.on{background:#2a2a2a;color:#777;border-color:#333;text-decoration:line-through} .cnt{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin-top:10px} .cnt div{border:1px solid #444;border-radius:8px;padding:6px 2px;text-align:center;font:700 13px Inter} .cnt b{display:block;font:800 22px "JetBrains Mono",monospace;color:#D4FF00} .cnt .dead{border-color:#ff4d4d} .cnt .dead b{color:#ff4d4d} .row input{min-width:0} .uitslag{font-family:"JetBrains Mono",monospace;font-size:22px;color:#D4FF00;margin-top:8px} @media print{.noprint,button.noprint{display:none!important} .printonly{display:block} .top{color:#222!important} body{font-size:14px} .box{break-inside:auto!important} tr,li{break-inside:avoid} h2{break-after:avoid;margin-top:34px} .tl{border:1px solid #999}}
+</style>
+</head>
+<body><main>
+<a class="top" href="https://www.youtube.com/@EasyUnfold">EASY UNFOLD · GAMES</a>
+<h1>How to play dominoes: <span>rules, score calculator &amp; tile counter</span></h1>
+<p class="lead">Dominoes is one rule, touching ends must match, plus counting. Every number is on exactly seven tiles. Learn the rules, score a round and keep track of the tiles while you play.</p>
+
+<div class="toc"><a href="#rules">Rules in 5 steps</a><a href="#deal">Tiles per player</a><a href="#score">Score calculator</a><a href="#habits">3 winning habits</a><a href="#counter">Tile counter</a><a href="#numbers">Quick numbers</a><a href="easy-unfold-play-dominoes-guide.pdf" download>Download PDF</a></div>
+<div class="answer"><b>The short answer:</b> take your tiles, then take turns adding one tile to either open end of the line so the touching halves match. Can't play? Draw from the boneyard (or pass in the block game). The first player out of tiles, or the lowest hand when the line is blocked, wins the round and scores the pips left in the other hands.</div>
+
+<h2 id="rules">The rules in <span>5 steps</span></h2>
+<div class="box"><ol class="st"><li><b>Shuffle and draw.</b> Turn all 28 tiles face down and mix them so nobody knows where any tile is. Each player draws their tiles (see the table below) and stands them on edge, facing themselves. The rest stay face down: the boneyard.</li><li><b>Set down the first tile.</b> House rules differ. Often the player with the highest double starts (usually the double six). Another common way: each player draws a tile and the one with the most pips leads. The first tile goes face up in the middle; a double is laid crosswise.</li><li><b>Match an open end.</b> On your turn, add one tile to either end of the line. The halves that touch must show the same number. There are always two open ends: check your hand for either number.</li><li><b>When you can&#x27;t play.</b> Draw game: draw from the boneyard, one tile at a time, until a tile fits, then play it. In the standard Pagat rules the last two tiles stay in the boneyard; many players draw until it is empty. Then you pass. Block game: no drawing at all, you simply pass.</li><li><b>End the round and score it.</b> The round ends when someone plays their last tile (many players call out &quot;domino&quot;), or when the line is blocked and nobody can play. Everyone counts the pips left in their hand. The lowest total wins the round and scores the other players&#x27; pips, minus their own.</li></ol></div>
+
+<h2 id="deal">Tiles <span>per player</span></h2>
+<div class="box tw"><table><thead><tr><th>Players</th><th>Draw game</th><th>Block game</th></tr></thead><tr><td><b>2 players</b></td><td>7 each</td><td>7 each</td></tr><tr><td><b>3 players</b></td><td>7 each</td><td>5 each</td></tr><tr><td><b>4 players</b></td><td>6 each</td><td>5 each</td></tr></table>
+<p><small>Double-six set, Pagat rules. Tiles that are not dealt stay face down in the boneyard. Many families play with their own numbers: agree before you start.</small></p></div>
+
+<h2 id="score">Score <span>calculator</span></h2>
+<div class="box"><p>Enter the pips left in each hand at the end of the round (0 for a player who went out).</p>
+<div class="row"><label>You<input id="p1" type="number" inputmode="numeric" min="0" value="3"></label><label>Player 2<input id="p2" type="number" inputmode="numeric" min="0" value="10"></label>
+<label>Player 3<input id="p3" type="number" inputmode="numeric" min="0" placeholder="-"></label><label>Player 4<input id="p4" type="number" inputmode="numeric" min="0" placeholder="-"></label></div>
+<div class="uitslag" id="sc"></div>
+<p><small>Pagat scoring: the lowest hand wins and scores the other players' pips minus their own. If two players tie for lowest, nobody scores. Example from the video: you have 3 pips left, your opponent 10, so you score 7.</small></p></div>
+
+<h2 id="habits">3 habits that <span>win games</span></h2>
+<div class="box"><ol class="st"><li><b>Play heavy tiles early.</b> Pips left in your hand count for your opponent when the round ends. The double six alone is 12 pips. When two tiles both fit, play the heavier one first.</li><li><b>Keep your strongest number on the ends.</b> If you hold three or more tiles with the same number, try to leave that number showing on an open end. You are likely to have another match, your opponent less likely. A double of that number keeps it showing.</li><li><b>Count to seven.</b> Every number is on exactly seven tiles. Count the tiles with that number on the table plus the ones in your hand: the rest are hidden in other hands or the boneyard. When all seven are on the table, nobody can play on that number again. Use the tile counter below.</li></ol></div>
+
+<h2 id="counter">Tile <span>counter</span></h2>
+<div class="box"><p class="noprint">Tap every tile that is on the table or in your hand. Each box below shows how many tiles with that number are still hidden (in other hands or the boneyard). Red = all seven are out: nobody can play on that number again. Your taps are saved on this device.</p>
+<p class="printonly">Cross off every tile you can see. For each number, 7 minus the tiles you crossed off = tiles still hidden.</p>
+<div class="tiles"><button type="button" class="tl" data-a="0" data-b="0"><span>0</span><i></i><span>0</span></button><button type="button" class="tl" data-a="0" data-b="1"><span>0</span><i></i><span>1</span></button><button type="button" class="tl" data-a="0" data-b="2"><span>0</span><i></i><span>2</span></button><button type="button" class="tl" data-a="0" data-b="3"><span>0</span><i></i><span>3</span></button><button type="button" class="tl" data-a="0" data-b="4"><span>0</span><i></i><span>4</span></button><button type="button" class="tl" data-a="0" data-b="5"><span>0</span><i></i><span>5</span></button><button type="button" class="tl" data-a="0" data-b="6"><span>0</span><i></i><span>6</span></button><button type="button" class="tl" data-a="1" data-b="1"><span>1</span><i></i><span>1</span></button><button type="button" class="tl" data-a="1" data-b="2"><span>1</span><i></i><span>2</span></button><button type="button" class="tl" data-a="1" data-b="3"><span>1</span><i></i><span>3</span></button><button type="button" class="tl" data-a="1" data-b="4"><span>1</span><i></i><span>4</span></button><button type="button" class="tl" data-a="1" data-b="5"><span>1</span><i></i><span>5</span></button><button type="button" class="tl" data-a="1" data-b="6"><span>1</span><i></i><span>6</span></button><button type="button" class="tl" data-a="2" data-b="2"><span>2</span><i></i><span>2</span></button><button type="button" class="tl" data-a="2" data-b="3"><span>2</span><i></i><span>3</span></button><button type="button" class="tl" data-a="2" data-b="4"><span>2</span><i></i><span>4</span></button><button type="button" class="tl" data-a="2" data-b="5"><span>2</span><i></i><span>5</span></button><button type="button" class="tl" data-a="2" data-b="6"><span>2</span><i></i><span>6</span></button><button type="button" class="tl" data-a="3" data-b="3"><span>3</span><i></i><span>3</span></button><button type="button" class="tl" data-a="3" data-b="4"><span>3</span><i></i><span>4</span></button><button type="button" class="tl" data-a="3" data-b="5"><span>3</span><i></i><span>5</span></button><button type="button" class="tl" data-a="3" data-b="6"><span>3</span><i></i><span>6</span></button><button type="button" class="tl" data-a="4" data-b="4"><span>4</span><i></i><span>4</span></button><button type="button" class="tl" data-a="4" data-b="5"><span>4</span><i></i><span>5</span></button><button type="button" class="tl" data-a="4" data-b="6"><span>4</span><i></i><span>6</span></button><button type="button" class="tl" data-a="5" data-b="5"><span>5</span><i></i><span>5</span></button><button type="button" class="tl" data-a="5" data-b="6"><span>5</span><i></i><span>6</span></button><button type="button" class="tl" data-a="6" data-b="6"><span>6</span><i></i><span>6</span></button></div>
+<div class="cnt" id="cnt"></div>
+<p class="noprint"><button id="reset" type="button" style="font:700 14px Inter;padding:8px 14px;border-radius:8px;border:1px solid #444;background:#0d0d0d;color:inherit;cursor:pointer">New round</button></p></div>
+
+<h2 id="numbers">Quick <span>numbers</span></h2>
+<div class="box tw"><table><tr><td><b>Tiles in a double-six set</b></td><td>28</td></tr><tr><td><b>Tiles with any one number</b></td><td>7 (six singles plus the double)</td></tr><tr><td><b>Doubles in the set</b></td><td>7 (0-0 to 6-6)</td></tr><tr><td><b>Total pips in the set</b></td><td>168</td></tr><tr><td><b>Heaviest tile</b></td><td>double six, 12 pips</td></tr><tr><td><b>Usual target score</b></td><td>100 points for two players or partners, 61 for three or four players (Pagat)</td></tr></table></div>
+
+<h2>Sources</h2><ul><li><a href="https://www.pagat.com/tile/wdom/draw.html">Pagat: Draw game (dominoes)</a></li><li><a href="https://www.pagat.com/tile/wdom/block.html">Pagat: Block game</a></li><li><a href="https://www.pagat.com/tile/wdom/basics.html">Pagat: Domino basics</a></li><li><a href="https://www.pagat.com/domino/line/caribbean.html">Pagat: Caribbean dominoes (counting the suits)</a></li><li><a href="https://en.wikipedia.org/wiki/Dominoes">Wikipedia: Dominoes</a></li></ul>
+
+<p>The 3D scenes and charts in the video are our own. Dominoes here is played for points only. <a href="https://www.youtube.com/@EasyUnfold">More explainers on YouTube</a>.</p>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+function score(){const v=[1,2,3,4].map(i=>$('p'+i).value.trim()).map(x=>x===''?null:parseInt(x,10));
+ const pl=v.map((x,i)=>[x,i]).filter(p=>p[0]!==null&&!isNaN(p[0])&&p[0]>=0);
+ if(pl.length<2){$('sc').textContent='Enter at least two hands.';return}
+ const lo=Math.min(...pl.map(p=>p[0])),w=pl.filter(p=>p[0]===lo);
+ if(w.length>1){$('sc').textContent='Tie for lowest: nobody scores.';return}
+ const others=pl.filter(p=>p[1]!==w[0][1]).reduce((s,p)=>s+p[0],0),pts=others-lo,nm=w[0][1]===0?'You':'Player '+(w[0][1]+1);
+ $('sc').textContent=nm+' win'+(nm==='You'?'':'s')+' the round and score '+pts+' ('+others+' - '+lo+').'}
+['p1','p2','p3','p4'].forEach(i=>$(i).oninput=score);score();
+const KEY='eu-dominoes-counter';let st={};try{st=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
+const tl=[...document.querySelectorAll('.tl')];
+function teller(){const seen=[0,0,0,0,0,0,0];tl.forEach(b=>{const k=b.dataset.a+b.dataset.b,on=!!st[k];b.classList.toggle('on',on);
+ if(on){seen[+b.dataset.a]++;if(b.dataset.a!==b.dataset.b)seen[+b.dataset.b]++}});
+ $('cnt').innerHTML=seen.map((s,n)=>'<div class="'+(s>=7?'dead':'')+'">'+(n===0?'blank':n)+'<b>'+(7-s)+'</b>'+(s>=7?'dead':'hidden')+'</div>').join('')}
+tl.forEach(b=>b.onclick=()=>{const k=b.dataset.a+b.dataset.b;st[k]=!st[k];try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}teller()});
+$('reset').onclick=()=>{st={};try{localStorage.removeItem(KEY)}catch(e){}teller()};teller();
+</script>
+</body></html>

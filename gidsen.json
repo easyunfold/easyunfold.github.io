@@ -1,6 +1,6 @@
 {
  "_uitleg": "Mappen die gidsen.mjs beheert (gidsen, /guides/, aliassen). Niet met de hand aanpassen.",
- "bijgewerkt": "2026-12-16T03:08:33.984Z",
+ "bijgewerkt": "2026-12-16T03:18:03.786Z",
  "mappen": [
   "2x2",
   "3d-printer",
@@ -39,6 +39,7 @@
   "dead-sea",
   "dead-sea-shrinking",
   "dead-sea-sinkholes",
+  "dominoes",
   "drain",
   "dreams",
   "echolocation",
@@ -100,6 +101,7 @@
   "meditate",
   "phone-sales",
   "phones",
+  "play-dominoes",
   "play-mahjong",
   "poker",
   "poker-hands",
