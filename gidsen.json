@@ -1,6 +1,6 @@
 {
  "_uitleg": "Mappen die gidsen.mjs beheert (gidsen, /guides/, aliassen). Niet met de hand aanpassen.",
- "bijgewerkt": "2026-12-16T22:24:41.989Z",
+ "bijgewerkt": "2026-12-16T23:55:47.495Z",
  "mappen": [
   "2x2",
   "3d-printer",
@@ -94,6 +94,7 @@
   "jump-start",
   "jumper-cables",
   "jumpstart",
+  "laces",
   "left-handed",
   "lefty",
   "magnetic-field",
@@ -128,6 +129,7 @@
   "rubikscube",
   "sahara",
   "sheet",
+  "shoes",
   "solve-2x2",
   "stonehenge",
   "stonehenge-built",
@@ -136,6 +138,7 @@
   "tie",
   "tie-a-bow-tie",
   "tie-a-tie",
+  "tie-shoes",
   "tire",
   "toilet-running",
   "tripped-breaker",
