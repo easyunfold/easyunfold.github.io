@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Was Atlantis Real? The Atlantis Claim Checker · Easy Unfold</title>
+<meta name="description" content="Was Atlantis real? Three tests for any Atlantis claim (the source, the date, the ground), famous claims scored honestly, Plato's ring city in numbers and to scale, a timeline, and real places the sea really took.">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0A0A0A;--paper:#F2F2EE;--volt:#D4FF00;--red:#FF5A4E;--card:#141414;--line:#2a2a2a;--mute:#b9bab0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink);color:var(--paper);font-family:Inter,system-ui,sans-serif;line-height:1.55}
+main{max-width:880px;margin:0 auto;padding:28px 16px 64px}
+a{color:var(--volt)}
+.top{display:flex;align-items:center;gap:10px;font:700 13px 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--volt);text-decoration:none}
+h1,h2{font-family:Archivo,sans-serif;font-weight:900;line-height:.98;letter-spacing:-.01em}
+h1{font-size:clamp(36px,8vw,64px);margin:22px 0 14px}
+h1 span,h2 span{color:var(--volt)}
+h2{font-size:clamp(28px,5vw,40px);margin:56px 0 14px}
+h3{font-family:Archivo,sans-serif;font-weight:900;font-size:24px;margin:0 0 8px;line-height:1.05}
+.lead{font-size:19px;color:#d9dad2;max-width:680px}
+.video{position:relative;padding-top:56.25%;margin:26px 0 8px;border-radius:14px;overflow:hidden;background:#111;border:1px solid var(--line)}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.toc a{font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;padding:8px 12px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--paper)}
+.answer{margin:30px 0 0;padding:22px 24px;border-left:4px solid var(--volt);background:var(--card);border-radius:0 14px 14px 0}
+.box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;margin-top:16px;min-width:0}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end}
+.row label{display:flex;flex-direction:column;gap:6px;font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);flex:1 1 150px;min-width:0}
+input[type=number],select{min-width:0;width:100%;font:600 18px Inter,sans-serif;padding:10px 12px;border-radius:10px;border:1px solid #444;background:#0d0d0d;color:var(--paper)}
+.out{margin-top:16px;padding:16px;border-radius:12px;background:#0d0d0d;border:1px solid #333;min-height:70px}
+.big{font:900 54px Archivo,sans-serif;color:var(--volt);line-height:1}
+.scale{position:relative;height:16px;border-radius:9px;background:#2a2f28;margin:26px 0 30px}
+.scale i{position:absolute;top:0;height:100%;border-radius:9px;background:var(--volt);opacity:.55}
+.scale b{position:absolute;top:-10px;width:4px;height:36px;background:var(--paper);border-radius:2px}
+.scale span{position:absolute;top:24px;font:700 11px 'JetBrains Mono',monospace;color:var(--mute);transform:translateX(-50%)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:16px}
+.grid .box{margin:0}
+.blocks{display:flex;align-items:flex-end;gap:4px;height:120px;margin-top:14px}
+.blocks div{border-radius:6px 6px 0 0;font:700 11px 'JetBrains Mono',monospace;color:var(--ink);display:flex;align-items:flex-start;justify-content:center;padding-top:4px;min-width:0}
+.weeks{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-top:14px}
+.weeks label{display:flex;gap:10px;align-items:center;background:#0d0d0d;border:1px solid var(--line);border-radius:10px;padding:10px 12px;cursor:pointer;font-size:15px}
+.weeks input{width:22px;height:22px;accent-color:var(--volt);flex:0 0 22px}
+.weeks input:checked+span{opacity:.5;text-decoration:line-through}
+.bar{height:8px;background:#222;border-radius:9px;margin-top:12px;overflow:hidden}.bar i{display:block;height:100%;background:var(--volt);width:0}
+button{font:700 13px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;background:transparent;color:var(--paper);border:1px solid #444;border-radius:999px;padding:10px 14px;cursor:pointer;margin:6px 6px 0 0}
+button:hover{border-color:var(--volt);color:var(--volt)}
+.warn{border:2px solid var(--red);border-radius:14px;padding:16px 18px;margin-top:16px;background:#1d0e0d}
+.warn b{color:var(--red)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+.tw{overflow-x:auto}
+td,th{text-align:left;padding:10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+svg.tr{width:100%;height:auto;margin-top:12px;border-radius:12px;background:#0d0d0d;border:1px solid #333}
+footer{margin-top:60px;color:var(--mute);font-size:14px}
+footer li{margin-bottom:6px;overflow-wrap:anywhere}
+@media print{
+  body{background:#fff;color:#000} .video,.toc,button,.noprint{display:none!important}
+  .box,.answer,.weeks label{background:#fff;border-color:#999;color:#000} .lead{color:#333}
+  h1 span,h2 span,a,.big{color:#000} .warn{background:#fff} .out{background:#fff;color:#000;border-color:#999}
+  input[type=number],select{background:#fff;color:#000} h2{margin-top:28px} .box{page-break-inside:avoid} footer,footer a{color:#222!important}
+  .blocks div{border:1px solid #000}
+}
+
+.row input,.row select{min-width:0;width:100%;box-sizing:border-box}
+.grid .box,.mf .box{min-width:0}
+.big{font:900 56px Archivo,sans-serif;color:var(--volt);line-height:1}
+.steps{padding-left:0}
+.steps li{list-style:none;margin:10px 0;display:flex;gap:12px;align-items:flex-start}
+.steps input{transform:scale(1.4);margin-top:5px;flex:0 0 auto}
+.steps b{color:var(--volt)}
+.steps .done{opacity:.55;text-decoration:line-through}
+.mf{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:16px}
+.mf .box{margin:0}.mf .m{color:var(--red);font-weight:700}
+.starwrap{display:flex;gap:20px;flex-wrap:wrap;align-items:center}
+.starwrap svg{width:260px;max-width:100%;height:auto}
+.card{border:2px dashed #8E9B88;border-radius:14px;padding:18px;margin-top:16px}
+.card ol{margin:8px 0 0 18px;padding:0}.card li{margin:4px 0}
+.printonly{display:none}
+@media print{.noprint,.video{display:none!important}.printonly{display:block!important}.card{border-color:#444;break-inside:avoid}.box{break-inside:avoid}.steps input{transform:none}.big{color:#222!important}}
+
+.aps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:8px;margin-top:10px}
+.ap{display:flex;gap:10px;align-items:center;border:1px solid #3c4a36;border-radius:10px;padding:10px 12px;min-width:0}
+.ap i{margin-left:auto;font-style:normal;color:#8E9B88;font-family:'JetBrains Mono',monospace;font-size:12px;white-space:nowrap}
+.bar{height:26px;border-radius:8px;background:#141a12;border:1px solid #3c4a36;position:relative;overflow:hidden;margin-top:14px}
+.bar b{position:absolute;left:0;top:0;bottom:0;background:var(--volt)}
+.bar s{position:absolute;top:-4px;bottom:-4px;width:3px;background:#F2F2EE}
+.q{margin:10px 0}.q button{margin:4px 6px 4px 0}
+@media print{.bar b{background:#888!important}}
+
+.ck{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.ck input{width:22px;height:22px;accent-color:#D4FF00;flex:0 0 auto;margin-top:2px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center} .row input,.row select{min-width:0;width:170px;padding:10px;border-radius:8px;border:2px solid #2a2a2a;background:#141414;color:inherit;font:600 18px Inter,sans-serif}
+.out{margin-top:12px;font-size:18px;line-height:1.5} .out b{color:#D4FF00}
+table{width:100%;border-collapse:collapse} td{padding:10px;border-bottom:1px solid var(--line);vertical-align:top} th{text-align:left;padding:10px;font:700 13px 'JetBrains Mono',monospace;letter-spacing:1px;color:#D4FF00;border-bottom:2px solid #2a2a2a}
+.tw{overflow-x:auto} small{opacity:.75}
+.cheat{border:2px solid #D4FF00;border-radius:14px;padding:16px}
+@media print{body{background:#fff;color:#000} .box,.answer,.out,.cheat{background:#fff;color:#000;border-color:#999} .out b,th{color:#000} a{color:#000} .video,.toc,button{display:none} h1 span,h2 span{color:#000} input,select{background:#fff!important;color:#000!important;border:1px solid #999!important} .cheat,tr{break-inside:avoid}}
+main,li,p,a,td{overflow-wrap:anywhere;word-break:break-word} main{max-width:100%;overflow-x:hidden} th{overflow-wrap:normal!important;word-break:normal!important} table td{word-break:normal!important;overflow-wrap:break-word!important} .ck p{margin:6px 0 0} .ck small{color:#D4FF00;opacity:1;font-family:"JetBrains Mono",monospace;font-size:12px} .uitslag{font-family:"JetBrains Mono",monospace;font-size:22px;color:#D4FF00;margin-top:14px} .wis{margin-top:10px;background:none;border:1px solid var(--line);color:inherit;border-radius:999px;padding:6px 14px;font:700 12px "JetBrains Mono",monospace;cursor:pointer} .ja{color:#9BE564;font-weight:700} .nee{color:#FF7A6B;font-weight:700} .nvt{opacity:.8;font-weight:700} .claims td{min-width:120px} .claims td:first-child{min-width:130px} .claims td small{display:block;margin-top:4px} .sv{font:700 13px "JetBrains Mono",monospace;fill:#D4FF00} .sv.sm{font-size:11px;fill:#000} .legend{display:flex;gap:16px;flex-wrap:wrap;justify-content:center;font-size:14px} .legend i{display:inline-block;width:14px;height:14px;border-radius:3px;margin-right:6px;vertical-align:-2px} td.nw{white-space:nowrap} tr.som td{border-bottom:2px solid #D4FF00} .stap{border-left:4px solid #D4FF00;padding:6px 0 6px 14px;margin:12px 0} .stap p{margin:4px 0 0} .tijd{font-family:"JetBrains Mono",monospace;color:#D4FF00} .plekken{display:flex;gap:14px;flex-wrap:wrap} .plek{flex:1 1 220px;min-width:0;border:2px solid #2a2a2a;border-radius:12px;padding:14px} .plek h3{margin:0 0 4px} .plek p{margin:8px 0 0} .printonly{display:none} @media print{.noprint,button,.uitslag{display:none!important} .printonly{display:block} .top{color:#222!important} .tijd,.ck small{color:#000} .sv{fill:#000} .ja{color:#1d6b00} .nee{color:#a3160a} body{font-size:13.5px} .box,.cheat{break-inside:auto!important} tr,.stap,.plek,.ck,svg{break-inside:avoid} h2{break-after:avoid;margin-top:30px} .plek{border-color:#999} .ck input{display:inline-block!important;-webkit-appearance:none;appearance:none;border:2px solid #000!important;border-radius:3px} line{stroke:#000} .cheat .stap{margin:5px 0;padding:2px 0 2px 12px} .stap p{margin:1px 0 0} .plekken{break-inside:avoid} .plek{padding:10px} .ck{padding:8px 0} h1{font-size:44px}}
+</style>
+</head>
+<body><main>
+<a class="top" href="https://www.youtube.com/@EasyUnfold">EASY UNFOLD · FREE GUIDE</a>
+<h1>Was Atlantis Real? <span>The Atlantis Claim Checker</span></h1>
+<p class="lead">Three tests you can run on any Atlantis claim you see online, the famous claims scored honestly, Plato's ring city in numbers, and the real places the sea did take.</p>
+
+<div class="toc"><a href="#tests">Three tests</a><a href="#claims">Famous claims</a><a href="#numbers">In numbers</a><a href="#timeline">Timeline</a><a href="#places">Real sunken places</a><a href="#myths">Myths vs facts</a><a href="easy-unfold-atlantis-real-guide.pdf" download>Download PDF</a></div>
+<div class="answer" id="short"><b>The short answer:</b> not as a place, but as a lesson. Atlantis appears first in two dialogues by Plato, written around 360 BC: a proud island empire beyond the Pillars of Heracles that attacks Athens, loses, and sinks "in a single day and night". Plato's storyteller calls it "a fact and not a fiction", but no older source exists, the date (around 9600 BC) is thousands of years before cities, and the Atlantic floor holds no sunken continent. Plato was writing philosophy: power without wisdom destroys itself. He never even finished the Critias. But the sea really has swallowed towns, and one of them, Helike, sank in his own lifetime.</div>
+
+<h2 id="tests">Three tests for <span>any Atlantis claim</span></h2>
+<div class="box"><p class="noprint">Saw a new "Atlantis found" video or post? Run it through these three tests and tick each one it passes. Your ticks are saved on this device.</p>
+<p class="printonly">Saw a new "Atlantis found" claim? Tick each test it passes. 0 ticks: a story, not a place. 1 or 2: something real may be behind it, but it is not Plato's Atlantis. 3: worth a serious look (no claim has managed this yet).</p>
+<label class="ck"><input type="checkbox" data-k="source"><span><b>Test 1 · The source: Does it go back to anything older than Plato?</b><br><small>Tick if the claim passes.</small><p>Every account of Atlantis goes back to two dialogues by Plato, the Timaeus and the Critias, written around 360 BC. No text before Plato names an island called Atlantis. Herodotus travelled to Egypt a generation earlier (around 430 BC) and filled a whole book with what the priests told him, including priests at Sais, where Plato&#x27;s story is set. He never mentions a sunken island empire, and no Egyptian record of Atlantis has ever been found. (Herodotus does call the ocean beyond Gibraltar &quot;the Sea which is called Atlantis&quot;: named after Atlas, not after an island.) A claim passes only if it brings a source that is older than Plato and independent of him.</p></span></label><label class="ck"><input type="checkbox" data-k="date"><span><b>Test 2 · The date: Could people at that time build it?</b><br><small>Tick if the claim passes.</small><p>Plato says Atlantis fell 9,000 years before Solon: around 9600 BC. In Greece, people then lived by hunting, fishing and gathering; farming was only just beginning in the Middle East. They did have boats (obsidian from the island of Melos was carried by sea more than 11,000 years ago), and Göbekli Tepe in Turkey shows big stone monuments around 9500 BC. But the first cities came around 4000 to 3500 BC, bronze around 3300 BC and writing around 3200 BC. Plato&#x27;s Atlantis has cities, metal, harbours and war fleets. A claim passes only if what it describes fits what people could build at its date.</p></span></label><label class="ck"><input type="checkbox" data-k="ground"><span><b>Test 3 · The ground: Does the geology allow it?</b><br><small>Tick if the claim passes.</small><p>In the 1950s the Atlantic floor was mapped with sound: Marie Tharp found the rift valley in echo-sounding profiles in 1952 to 1953, and the map followed in 1956 to 1957. Down the middle runs a mountain chain, the Mid-Atlantic Ridge, where new sea floor is made as the Americas drift away from Europe and Africa. The floor is basalt, youngest at the ridge and nowhere older than about 180 million years. No drowned continent. Continents can&#x27;t simply sink either: continental rock (about 2.7 g/cm³) is lighter than ocean floor (2.9 to 3.0 g/cm³), so it floats higher. Smaller places can be lost to the sea, though: by earthquakes, volcanoes and rising sea level. A claim passes only if the ground at that spot really could have done what the claim says.</p></span></label>
+<div class="uitslag" id="uit" aria-live="polite"></div><p class="noprint" id="uitx"></p>
+<button class="wis noprint" id="wis">Clear ticks for the next claim</button></div>
+
+<h2 id="claims">Famous claims, <span>scored honestly</span></h2>
+<div class="box tw"><table class="claims"><thead><tr><th>Claim</th><th>1 Source</th><th>2 Date</th><th>3 Ground</th><th>Verdict</th></tr></thead><tr><td><b>Eye of the Sahara (Richat Structure)</b><br><small>Mauritania</small></td><td><span class="nee">✗ Fails</span><br><small>Only matches Plato&#x27;s rings; no older source.</small></td><td><span class="nee">✗ Fails</span><br><small>The rock is 600 to 450 million years old; the rings formed long before people.</small></td><td><span class="nee">✗ Fails</span><br><small>About 40 km wide, around 8 times Plato&#x27;s 5 km rings, high and dry in the desert. An eroded dome of rock layers, not an impact or a city.</small></td><td>Natural rock rings. Rings are common in nature; a sunken empire isn&#x27;t.</td></tr><tr><td><b>Bimini Road</b><br><small>Bahamas, found 1968</small></td><td><span class="nee">✗ Fails</span><br><small>No source older than Plato links it to Atlantis.</small></td><td><span class="nvt">– n/a</span><br><small>Nothing to date: nobody built it.</small></td><td><span class="nee">✗ Fails</span><br><small>Natural beachrock that cracked into blocks (geologist Eugene Shinn, USGS).</small></td><td>A natural rock formation, not a road.</td></tr><tr><td><b>Thera (Santorini)</b><br><small>Aegean Sea, Greece</small></td><td><span class="nee">✗ Fails</span><br><small>The link was suggested by modern scholars (K.T. Frost 1909 to 1913, Spyridon Marinatos 1939 and 1950). It has never been proven.</small></td><td><span class="nee">✗ Fails</span><br><small>Around 1600 BC, not 9600 BC. And inside the Mediterranean, not beyond the Pillars of Heracles.</small></td><td><span class="ja">✓ Passes</span><br><small>Yes: one of the largest eruptions of the last 10,000 years. The middle of the island collapsed and the sea rushed in.</small></td><td>A real disaster that may have shaped the story, but not Plato&#x27;s Atlantis.</td></tr><tr><td><b>A sunken continent in the Atlantic</b><br><small>Ignatius Donnelly, 1882</small></td><td><span class="nee">✗ Fails</span><br><small>Built on Plato alone.</small></td><td><span class="nee">✗ Fails</span><br><small>Cities and fleets around 9600 BC: thousands of years too early.</small></td><td><span class="nee">✗ Fails</span><br><small>The Atlantic floor is young basalt around a spreading ridge, and continents float too high to sink.</small></td><td>Fails all three tests.</td></tr></table>
+<p><small>Thera is the closest call: a real island really did collapse into the sea. But it happened around 1600 BC inside the Mediterranean, not around 9600 BC beyond Gibraltar, and the link to Plato has never been proven.</small></p></div>
+
+<h2 id="numbers">Plato's Atlantis <span>in numbers</span></h2>
+<div class="box"><p>In the Critias, Plato gives exact sizes for the capital: an island with a temple to Poseidon, ringed by two rings of land and three rings of water. He measures in <b>stadia</b> (1 stadion ≈ 185 m).</p>
+<div class="tw"><table><thead><tr><th>From the centre out</th><th>Stadia</th><th>Metres</th></tr></thead><tr><td><b>Central island (across)</b></td><td>5</td><td class="nw">≈ 925 m</td></tr><tr><td><b>Inner ring of water</b></td><td>1</td><td class="nw">≈ 185 m</td></tr><tr><td><b>Inner ring of land</b></td><td>2</td><td class="nw">≈ 370 m</td></tr><tr><td><b>Middle ring of water</b></td><td>2</td><td class="nw">≈ 370 m</td></tr><tr><td><b>Outer ring of land</b></td><td>3</td><td class="nw">≈ 555 m</td></tr><tr><td><b>Outer ring of water</b></td><td>3</td><td class="nw">≈ 555 m</td></tr><tr class="som"><td><b>Whole ring system (across)</b></td><td>27</td><td class="nw">≈ 5 km</td></tr><tr><td><b>Canal to the sea; distance from the rings to the outer wall</b></td><td>50</td><td class="nw">≈ 9.2 km</td></tr><tr class="som"><td><b>Whole city inside the outer wall (across)</b></td><td>127</td><td class="nw">≈ 23 km</td></tr></table></div>
+<svg viewBox="0 0 430 295" role="img" aria-label="Plato's ring city drawn to scale" style="width:100%;max-width:440px;display:block;margin:8px auto"><rect x="251" y="122" width="179" height="12" fill="#2F6E9B"/><text x="261" y="116" class="sv">canal, 50 stadia →</text><circle cx="127.5" cy="127.5" r="121.5" fill="#2F6E9B"/><circle cx="127.5" cy="127.5" r="94.5" fill="#C9B98A"/><circle cx="127.5" cy="127.5" r="67.5" fill="#2F6E9B"/><circle cx="127.5" cy="127.5" r="49.5" fill="#C9B98A"/><circle cx="127.5" cy="127.5" r="31.5" fill="#2F6E9B"/><circle cx="127.5" cy="127.5" r="22.5" fill="#E8DDB5" stroke="#6b5f3a" stroke-width="1"/><circle cx="127.5" cy="127.5" r="4" fill="#D4FF00" stroke="#000"/><line x1="6" y1="275" x2="54.6" y2="275" stroke="#D4FF00" stroke-width="4"/><text x="61" y="280" class="sv">1 km</text></svg>
+<div class="legend"><span><i style="background:#E8DDB5;border:1px solid #6b5f3a"></i>Central island (temple)</span><span><i style="background:#C9B98A"></i>Ring of land</span><span><i style="background:#2F6E9B"></i>Ring of water</span></div>
+<p><b>To scale:</b> the whole ring system is about 5 km across. The Eye of the Sahara is about 40 km across, around 8 times wider. Orichalcum, the famous shining metal, covers only the wall around the citadel.</p></div>
+
+<h2 id="timeline">The <span>timeline</span></h2>
+<div class="cheat"><div class="stap"><b><span class="tijd">≈ 9600 BC</span></b><p>Plato&#x27;s date for the fall of Atlantis: 9,000 years before Solon. The end of the last cold spell of the Ice Age.</p></div><div class="stap"><b><span class="tijd">Around then</span></b><p>Farming begins in the Fertile Crescent, in the Middle East. Göbekli Tepe ≈ 9500 BC. In Greece: hunters, fishers and gatherers.</p></div><div class="stap"><b><span class="tijd">≈ 6000 BC</span></b><p>Doggerland drowns, about 8,000 years ago, as the sea rises after the Ice Age.</p></div><div class="stap"><b><span class="tijd">≈ 1600 BC</span></b><p>Thera (Santorini) erupts; the middle of the island collapses into the sea.</p></div><div class="stap"><b><span class="tijd">≈ 430 BC</span></b><p>Herodotus writes about Egypt. No Atlantis.</p></div><div class="stap"><b><span class="tijd">373 BC</span></b><p>An earthquake and a wave from the sea destroy Helike in one winter night. Plato is in his fifties.</p></div><div class="stap"><b><span class="tijd">≈ 360 BC</span></b><p>Plato writes the Timaeus and the Critias. The first time anyone names the island Atlantis.</p></div><div class="stap"><b><span class="tijd">1882</span></b><p>Ignatius Donnelly&#x27;s bestseller Atlantis: The Antediluvian World makes it a &quot;real lost continent&quot;.</p></div><div class="stap"><b><span class="tijd">1950s</span></b><p>The Atlantic floor is mapped with sound: a young, spreading ridge, no sunken continent.</p></div><div class="stap"><b><span class="tijd">1968</span></b><p>The Bimini Road is found in the Bahamas. Later shown to be natural beachrock.</p></div><div class="stap"><b><span class="tijd">2001</span></b><p>The Helike Project finds the lost classical town of Helike: in lagoon mud, now under farm fields on land.</p></div></div>
+
+<h2 id="places">Real places <span>the sea really took</span></h2>
+<div class="plekken"><div class="plek"><h3>Helike</h3><div class="tijd">Gulf of Corinth, Greece · 373 BC</div><p>One winter night, a strong earthquake struck and a wave from the sea swept over the town. For centuries visitors said they could see its walls under the water; Pausanias still saw them around 174 AD. In 2001 researchers found the classical town buried in old lagoon mud, now under fields on land.</p></div><div class="plek"><h3>Thera / Santorini</h3><div class="tijd">Aegean Sea · ≈ 1600 BC</div><p>One of the largest eruptions of the last 10,000 years. The middle of the island collapsed and the sea rushed into the hole; today Santorini is a ring of cliffs around a flooded crater. At Akrotiri no bodies were found: the people probably got away in time.</p></div><div class="plek"><h3>Doggerland</h3><div class="tijd">Today&#x27;s North Sea · ≈ 8,000 years ago</div><p>In the last Ice Age the sea was about 120 to 134 metres lower than today, and dry land lay where the North Sea is now. As the ice melted and the sea rose, Doggerland drowned, about 8,000 years ago.</p></div></div>
+
+<h2 id="myths">Myths vs <span>facts</span></h2>
+<div class="box tw"><table><tr><td><b>Myth:</b> Aristotle said of Atlantis: &quot;He who invented it destroyed it.&quot;</td><td><b>Fact:</b> The line comes from the geographer Strabo (2.3.6), who passes it on via Posidonius, and no author is named. It is not a known quote by Aristotle about Atlantis.</td></tr><tr><td><b>Myth:</b> Egyptian records tell the story of Atlantis.</td><td><b>Fact:</b> No Egyptian record of Atlantis has ever been found. Herodotus wrote a whole book about Egypt without mentioning it.</td></tr><tr><td><b>Myth:</b> Atlantis was a whole city of shining orichalcum.</td><td><b>Fact:</b> In the Critias, orichalcum covers only the wall around the citadel. The centre is a temple to Poseidon.</td></tr><tr><td><b>Myth:</b> The Eye of the Sahara matches Plato&#x27;s city.</td><td><b>Fact:</b> It is about 40 km wide, around 8 times Plato&#x27;s 5 km ring system, and sits in the desert, not under the sea.</td></tr><tr><td><b>Myth:</b> Plato told the full story of how Atlantis was punished.</td><td><b>Fact:</b> The Critias breaks off mid-sentence, just as Zeus calls the gods together: &quot;he spake as follows--&quot;. The sinking itself is only in the Timaeus.</td></tr></table></div>
+
+<h2>Sources</h2><ul><li><a href="https://www.gutenberg.org/ebooks/1572">Plato, Timaeus (Jowett translation, Project Gutenberg)</a></li><li><a href="https://www.gutenberg.org/ebooks/1571">Plato, Critias (Jowett translation, Project Gutenberg)</a></li><li><a href="http://www.perseus.tufts.edu/hopper/text?doc=Plat.+Tim.+24e">Plato, Timaeus 24e (Perseus Digital Library)</a></li><li><a href="https://www.gutenberg.org/ebooks/2707">Herodotus, Histories (Macaulay translation, Project Gutenberg)</a></li><li><a href="https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/2C*.html">Strabo, Geography book 2 (LacusCurtius)</a></li><li><a href="https://www.britannica.com/topic/Atlantis-legendary-island">Encyclopaedia Britannica: Atlantis</a></li><li><a href="https://sites.dartmouth.edu/aegean-prehistory/lessons/lesson-1">Dartmouth, Aegean Prehistory: lesson 1</a></li><li><a href="https://www.aip.org/inside-science/volcanic-artifacts-imply-ice-age-mariners-in-prehistoric-greece">AIP Inside Science: Volcanic artifacts imply Ice Age mariners in prehistoric Greece</a></li><li><a href="https://blogs.loc.gov/maps/2025/07/mapping-the-deep-marie-tharps-physiographic-diagram-of-the-atlantic-ocean/">Library of Congress: Mapping the deep, Marie Tharp&#x27;s physiographic diagram of the Atlantic Ocean</a></li><li><a href="https://pubs.usgs.gov/gip/dynamic/dynamic.html">USGS: This Dynamic Earth</a></li><li><a href="https://oceanexplorer.noaa.gov/facts/mid-ocean-ridge.html">NOAA Ocean Explorer: What is the mid-ocean ridge?</a></li><li><a href="https://archive.archaeology.org/0401/abstracts/helike.html">Archaeology: The lost city of Helike</a></li><li><a href="https://doi.org/10.2112/05-0454.1">Soter &amp; Katsonopoulou, Journal of Coastal Research: Helike</a></li><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6093623">Pearson et al. (2018), dating the Thera eruption</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/16645088/">Friedrich et al. (2006), Santorini eruption radiocarbon dated</a></li><li><a href="https://www.cambridge.org/core/journals/antiquity/article/volcanic-destruction-of-minoan-crete/34FF69EC3C324E9CA03AC51E97E1B575">Marinatos (1939), The volcanic destruction of Minoan Crete. Antiquity</a></li><li><a href="https://science.nasa.gov/earth/earth-observatory/eyeing-the-richat-structure/">NASA Earth Observatory: Eyeing the Richat Structure</a></li><li><a href="https://www.usgs.gov/media/images/richat-structure-mauritania">USGS: Richat Structure, Mauritania</a></li><li><a href="https://skepticalinquirer.org/2004/01/a-geologists-adventures-with-bimini-beachrock-and-atlantis-true-believers/">Shinn (2004), A geologist&#x27;s adventures with Bimini beachrock and Atlantis true believers. Skeptical Inquirer</a></li><li><a href="https://www.pnas.org/doi/10.1073/pnas.1411762111">Lambeck et al. (2014), Sea level and global ice volumes. PNAS</a></li></ul>
+
+<p>The maps, 3D scenes and charts in the video are our own reconstruction. <a href="https://www.youtube.com/@EasyUnfold">More explainers on YouTube</a>.</p>
+</main>
+<script>
+const KEY='eu-atlantis-tests', B=[...document.querySelectorAll('.ck input')];
+let st={};try{st=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(_){}
+B.forEach(b=>{b.checked=!!st[b.dataset.k];b.onchange=uit});
+function uit(){const n=B.filter(b=>b.checked).length;st={};B.forEach(b=>st[b.dataset.k]=b.checked);try{localStorage.setItem(KEY,JSON.stringify(st))}catch(_){}
+ const T=['0 of 3 · A story, not a place','1 of 3 · Probably not Atlantis','2 of 3 · Something real, but not Plato\'s Atlantis','3 of 3 · Worth a serious look'];
+ const X=['Like the sunken continent in the Atlantic, this claim fails every test.','One test passed. Check the others: most claims stop here.','Like Thera: a real place or event that may have shaped the story, but it does not fit Plato\'s source, date and place together.','No Atlantis claim has passed all three tests yet. Check the source again before you share it.'];
+ document.getElementById('uit').textContent=T[n];document.getElementById('uitx').textContent=X[n]}
+document.getElementById('wis').onclick=()=>{B.forEach(b=>b.checked=false);uit()};uit();
+</script>
+</body></html>

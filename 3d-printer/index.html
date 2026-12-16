@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How a 3D Printer Works: Layer Calculator &amp; First-Layer Checklist · Easy Unfold</title>
+<meta name="description" content="How does a 3D printer work? Layer calculator (how many layers will your print have?), the 7 steps from file to part, a first-layer checklist you can tick off, a fixer for common print problems and the key numbers.">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0A0A0A;--paper:#F2F2EE;--volt:#D4FF00;--red:#FF5A4E;--card:#141414;--line:#2a2a2a;--mute:#b9bab0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink);color:var(--paper);font-family:Inter,system-ui,sans-serif;line-height:1.55}
+main{max-width:880px;margin:0 auto;padding:28px 16px 64px}
+a{color:var(--volt)}
+.top{display:flex;align-items:center;gap:10px;font:700 13px 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--volt);text-decoration:none}
+h1,h2{font-family:Archivo,sans-serif;font-weight:900;line-height:.98;letter-spacing:-.01em}
+h1{font-size:clamp(36px,8vw,64px);margin:22px 0 14px}
+h1 span,h2 span{color:var(--volt)}
+h2{font-size:clamp(28px,5vw,40px);margin:56px 0 14px}
+h3{font-family:Archivo,sans-serif;font-weight:900;font-size:24px;margin:0 0 8px;line-height:1.05}
+.lead{font-size:19px;color:#d9dad2;max-width:680px}
+.video{position:relative;padding-top:56.25%;margin:26px 0 8px;border-radius:14px;overflow:hidden;background:#111;border:1px solid var(--line)}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.toc a{font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;padding:8px 12px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--paper)}
+.answer{margin:30px 0 0;padding:22px 24px;border-left:4px solid var(--volt);background:var(--card);border-radius:0 14px 14px 0}
+.box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;margin-top:16px;min-width:0}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end}
+.row label{display:flex;flex-direction:column;gap:6px;font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);flex:1 1 150px;min-width:0}
+input[type=number],select{min-width:0;width:100%;font:600 18px Inter,sans-serif;padding:10px 12px;border-radius:10px;border:1px solid #444;background:#0d0d0d;color:var(--paper)}
+.out{margin-top:16px;padding:16px;border-radius:12px;background:#0d0d0d;border:1px solid #333;min-height:70px}
+.big{font:900 54px Archivo,sans-serif;color:var(--volt);line-height:1}
+.scale{position:relative;height:16px;border-radius:9px;background:#2a2f28;margin:26px 0 30px}
+.scale i{position:absolute;top:0;height:100%;border-radius:9px;background:var(--volt);opacity:.55}
+.scale b{position:absolute;top:-10px;width:4px;height:36px;background:var(--paper);border-radius:2px}
+.scale span{position:absolute;top:24px;font:700 11px 'JetBrains Mono',monospace;color:var(--mute);transform:translateX(-50%)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:16px}
+.grid .box{margin:0}
+.blocks{display:flex;align-items:flex-end;gap:4px;height:120px;margin-top:14px}
+.blocks div{border-radius:6px 6px 0 0;font:700 11px 'JetBrains Mono',monospace;color:var(--ink);display:flex;align-items:flex-start;justify-content:center;padding-top:4px;min-width:0}
+.weeks{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-top:14px}
+.weeks label{display:flex;gap:10px;align-items:center;background:#0d0d0d;border:1px solid var(--line);border-radius:10px;padding:10px 12px;cursor:pointer;font-size:15px}
+.weeks input{width:22px;height:22px;accent-color:var(--volt);flex:0 0 22px}
+.weeks input:checked+span{opacity:.5;text-decoration:line-through}
+.bar{height:8px;background:#222;border-radius:9px;margin-top:12px;overflow:hidden}.bar i{display:block;height:100%;background:var(--volt);width:0}
+button{font:700 13px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;background:transparent;color:var(--paper);border:1px solid #444;border-radius:999px;padding:10px 14px;cursor:pointer;margin:6px 6px 0 0}
+button:hover{border-color:var(--volt);color:var(--volt)}
+.warn{border:2px solid var(--red);border-radius:14px;padding:16px 18px;margin-top:16px;background:#1d0e0d}
+.warn b{color:var(--red)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+.tw{overflow-x:auto}
+td,th{text-align:left;padding:10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+svg.tr{width:100%;height:auto;margin-top:12px;border-radius:12px;background:#0d0d0d;border:1px solid #333}
+footer{margin-top:60px;color:var(--mute);font-size:14px}
+footer li{margin-bottom:6px;overflow-wrap:anywhere}
+@media print{
+  body{background:#fff;color:#000} .video,.toc,button,.noprint{display:none!important}
+  .box,.answer,.weeks label{background:#fff;border-color:#999;color:#000} .lead{color:#333}
+  h1 span,h2 span,a,.big{color:#000} .warn{background:#fff} .out{background:#fff;color:#000;border-color:#999}
+  input[type=number],select{background:#fff;color:#000} h2{margin-top:28px} .box{page-break-inside:avoid} footer,footer a{color:#222!important}
+  .blocks div{border:1px solid #000}
+}
+
+.row input,.row select{min-width:0;width:100%;box-sizing:border-box}
+.grid .box,.mf .box{min-width:0}
+.big{font:900 56px Archivo,sans-serif;color:var(--volt);line-height:1}
+.steps{padding-left:0}
+.steps li{list-style:none;margin:10px 0;display:flex;gap:12px;align-items:flex-start}
+.steps input{transform:scale(1.4);margin-top:5px;flex:0 0 auto}
+.steps b{color:var(--volt)}
+.steps .done{opacity:.55;text-decoration:line-through}
+.mf{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:16px}
+.mf .box{margin:0}.mf .m{color:var(--red);font-weight:700}
+.starwrap{display:flex;gap:20px;flex-wrap:wrap;align-items:center}
+.starwrap svg{width:260px;max-width:100%;height:auto}
+.card{border:2px dashed #8E9B88;border-radius:14px;padding:18px;margin-top:16px}
+.card ol{margin:8px 0 0 18px;padding:0}.card li{margin:4px 0}
+.printonly{display:none}
+@media print{.noprint,.video{display:none!important}.printonly{display:block!important}.card{border-color:#444;break-inside:avoid}.box{break-inside:avoid}.steps input{transform:none}.big{color:#222!important}}
+
+.aps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:8px;margin-top:10px}
+.ap{display:flex;gap:10px;align-items:center;border:1px solid #3c4a36;border-radius:10px;padding:10px 12px;min-width:0}
+.ap i{margin-left:auto;font-style:normal;color:#8E9B88;font-family:'JetBrains Mono',monospace;font-size:12px;white-space:nowrap}
+.bar{height:26px;border-radius:8px;background:#141a12;border:1px solid #3c4a36;position:relative;overflow:hidden;margin-top:14px}
+.bar b{position:absolute;left:0;top:0;bottom:0;background:var(--volt)}
+.bar s{position:absolute;top:-4px;bottom:-4px;width:3px;background:#F2F2EE}
+.q{margin:10px 0}.q button{margin:4px 6px 4px 0}
+@media print{.bar b{background:#888!important}}
+
+.ck{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.ck input{width:22px;height:22px;accent-color:#D4FF00;flex:0 0 auto;margin-top:2px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center} .row input,.row select{min-width:0;width:170px;padding:10px;border-radius:8px;border:2px solid #2a2a2a;background:#141414;color:inherit;font:600 18px Inter,sans-serif}
+.out{margin-top:12px;font-size:18px;line-height:1.5} .out b{color:#D4FF00}
+table{width:100%;border-collapse:collapse} td{padding:10px;border-bottom:1px solid var(--line);vertical-align:top} th{text-align:left;padding:10px;font:700 13px 'JetBrains Mono',monospace;letter-spacing:1px;color:#D4FF00;border-bottom:2px solid #2a2a2a}
+.tw{overflow-x:auto} small{opacity:.75}
+.cheat{border:2px solid #D4FF00;border-radius:14px;padding:16px}
+@media print{body{background:#fff;color:#000} .box,.answer,.out,.cheat{background:#fff;color:#000;border-color:#999} .out b,th{color:#000} a{color:#000} .video,.toc,button{display:none} h1 span,h2 span{color:#000} input,select{background:#fff!important;color:#000!important;border:1px solid #999!important} .cheat,tr{break-inside:avoid}}
+main,li,p,a,td{overflow-wrap:anywhere;word-break:break-word} main{max-width:100%;overflow-x:hidden} th{overflow-wrap:normal!important;word-break:normal!important} table td{word-break:normal!important;overflow-wrap:break-word!important} .uitslag{font-family:"JetBrains Mono",monospace;font-size:26px;color:#D4FF00;margin-top:8px} .printonly{display:none} ol.st{padding-left:22px} ol.st li{margin:8px 0} .tijd{font-family:"JetBrains Mono",monospace;color:#D4FF00} .ck:has(input:checked) span{opacity:.5;text-decoration:line-through} @media print{.noprint,button{display:none!important} .printonly{display:block} .top{color:#222!important} body{font-size:14px} .box,.cheat{break-inside:auto!important} tr,.ck,li{break-inside:avoid} h2{break-after:avoid;margin-top:34px} .ck:has(input:checked) span{opacity:1;text-decoration:none} .ck input{appearance:auto}}
+</style>
+</head>
+<body><main>
+<a class="top" href="https://www.youtube.com/@EasyUnfold">EASY UNFOLD · HOW IT WORKS</a>
+<h1>How a 3D printer works: <span>layer calculator &amp; first-layer checklist</span></h1>
+<p class="lead">A 3D printer draws one thin flat layer at a time. Count your layers, tick off the first-layer checklist and fix the usual problems.</p>
+
+<div class="toc"><a href="#calc">Layer calculator</a><a href="#steps">7 steps</a><a href="#first">First-layer checklist</a><a href="#fix">Problem fixer</a><a href="#numbers">Quick numbers</a><a href="#other">Other printers</a><a href="easy-unfold-3d-printer-guide.pdf" download>Download PDF</a></div>
+<div class="answer"><b>The short answer:</b> a 3D printer works like a hot glue gun on a robot. A slicer cuts the model into flat layers, the printer melts plastic and draws one layer, moves up by one layer height and draws the next on top. Thinner layers look smoother but take longer.</div>
+
+<h2 id="calc">Layer <span>calculator</span></h2>
+<div class="box"><p>How many layers will your print have? Enter the height of the print and pick a layer height.</p>
+<div class="row"><label>Print height (mm)<input id="ph" type="number" inputmode="decimal" min="0.2" step="0.1" value="20"></label>
+<label>Layer height (mm)<select id="lh"><option>0.1</option><option>0.12</option><option>0.16</option><option selected>0.2</option><option>0.28</option></select></label></div>
+<div class="out"><div class="big" id="n">100</div><p id="t"></p></div>
+<p><small>Thinner = smoother but slower. Real print time also depends on your printer, speed and settings, so this only compares layer counts. Example: a 20 mm cube at 0.2 mm is 100 layers.</small></p></div>
+
+<h2 id="steps">From file to part in <span>7 steps</span></h2>
+<div class="box"><ol class="st"><li><b>Slice.</b> A program called a slicer cuts the 3D model into flat layers and writes the path of each one as G-code, a long list of simple moves.</li><li><b>Melt.</b> A motor pushes a 1.75 mm plastic thread (filament) into the hot end, where it softens at around 200 °C and squeezes out of a nozzle 0.4 mm wide.</li><li><b>Draw one layer.</b> Stepper motors move the nozzle and plate in tiny exact steps while a fan cools the fresh line, first the outline, then the inside.</li><li><b>Stack.</b> The nozzle rises one layer height (often 0.2 mm) and draws the next layer on top; the hot new plastic fuses slightly with the layer below.</li><li><b>First layer.</b> The nozzle starts close to the heated plate (about 60 °C for PLA) and presses the first line a little flat so it grips. Every other layer stands on it.</li><li><b>Infill.</b> Inside, the slicer draws a few solid walls plus a light grid or honeycomb pattern, often only 15-20 % plastic, so the print is mostly air.</li><li><b>Supports.</b> Anything leaning out more than about 45 degrees needs a thin scaffold of support, which you snap off afterwards.</li></ol></div>
+
+<h2 id="first">First-layer <span>checklist</span></h2>
+<div class="box"><p>First-layer problems are the most common reason prints go wrong. Tick each box before you start; your ticks are saved on this device.</p>
+<div class="cheat"><label class="ck"><input type="checkbox" data-k="0"><span><b>Clean the plate.</b> Wipe it with a clean cloth. No finger grease: fingerprints can stop the first layer from sticking.</span></label><label class="ck"><input type="checkbox" data-k="1"><span><b>Level or calibrate the bed.</b> Run the auto-level routine if your printer has one, or level it by hand.</span></label><label class="ck"><input type="checkbox" data-k="2"><span><b>Check the nozzle height.</b> The first line should look slightly squished onto the plate, not round like a thread and not see-through thin.</span></label><label class="ck"><input type="checkbox" data-k="3"><span><b>Heat the bed.</b> About 60 °C for PLA, the common recommended setting.</span></label><label class="ck"><input type="checkbox" data-k="4"><span><b>Print the first layer slowly.</b> Slow is fine here: the first layer matters more than speed.</span></label><label class="ck"><input type="checkbox" data-k="5"><span><b>Watch the first minutes.</b> If the first lines lift or curl, stop and fix it. It is cheaper than a failed print.</span></label></div>
+<p class="noprint"><button id="reset" type="button" style="font:700 14px Inter;padding:8px 14px;border-radius:8px;border:1px solid #444;background:#0d0d0d;color:inherit;cursor:pointer">Reset checklist</button></p></div>
+
+<h2 id="fix">Problem <span>fixer</span></h2>
+<div class="box tw"><table><thead><tr><th>Problem</th><th>What it means</th><th>Try this first</th></tr></thead><tr><td><b>Plastic spaghetti</b></td><td>The part came loose and the nozzle kept drawing in the air.</td><td>Look at the first layer: clean plate, bed level, nozzle height, bed temperature.</td></tr><tr><td><b>Drooping overhangs</b></td><td>Parts that lean out more than about 45 degrees sag.</td><td>Turn on supports in the slicer, or turn the model so less of it hangs out.</td></tr><tr><td><b>Visible layer lines</b></td><td>Each line on the side is one layer.</td><td>Use thinner layers. They look smoother but the print takes longer.</td></tr><tr><td><b>Weak part</b></td><td>Most of the strength comes from the solid walls.</td><td>Try more walls rather than only more infill.</td></tr><tr><td><b>Stringing</b></td><td>Thin hairs of plastic between parts of the print.</td><td>Check the temperature (maybe a little too hot) and the retraction setting in the slicer.</td></tr></table></div>
+
+<h2 id="numbers">Quick <span>numbers</span></h2>
+<div class="box tw"><table><tr><td><b>PLA nozzle temperature</b></td><td>around 200 °C (Prusa recommends 210-215 °C)</td></tr><tr><td><b>Heated bed for PLA</b></td><td>about 60 °C</td></tr><tr><td><b>Standard nozzle</b></td><td>0.4 mm</td></tr><tr><td><b>Typical layer height</b></td><td>0.2 mm, about two sheets of copy paper</td></tr><tr><td><b>Infill</b></td><td>15-20 %</td></tr><tr><td><b>Overhang rule</b></td><td>more than about 45 degrees needs support</td></tr><tr><td><b>Filament</b></td><td>1.75 mm is the common size</td></tr></table><p><small>Starting points, not strict rules. Check the label on your filament.</small></p></div>
+
+<h2 id="other">Other <span>printers</span></h2>
+<div class="box tw"><table><tr><td><b>Resin printer</b></td><td>A tank of liquid resin hardens under ultraviolet (UV) light. The light draws one layer, then the part lifts one step.</td></tr><tr><td><b>Powder printer (mostly industrial)</b></td><td>A laser fuses fine powder, one layer at a time.</td></tr></table><p>Different materials, same idea: they all build in layers.</p></div>
+
+<h2>Sources</h2><ul><li><a href="https://en.wikipedia.org/wiki/Fused_filament_fabrication">FDM/FFF, filament, extruder (en.wikipedia.org)</a></li><li><a href="https://fab.cba.mit.edu/classes/865.24/topics/additive/pages/matext.html">FDM/FFF, filament, extruder (fab.cba.mit.edu)</a></li><li><a href="https://help.prusa3d.com/article/pla_2062">PLA temperature (help.prusa3d.com)</a></li><li><a href="https://www.bu.edu/eng/files/2022/10/prusa3d_manual_mk3s_en.pdf">PLA temperature (bu.edu)</a></li><li><a href="https://en.wikipedia.org/wiki/Fused_filament_fabrication">Nozzle 0.4 mm (en.wikipedia.org)</a></li><li><a href="https://help.prusa3d.com/article/layers-and-perimeters_1748">Nozzle 0.4 mm (help.prusa3d.com)</a></li><li><a href="https://help.prusa3d.com/article/layers-and-perimeters_1748">Layer 0.2 mm (help.prusa3d.com)</a></li><li><a href="https://dozuki.umd.edu/Guide/PrusaSlicer:+Layer+Height+Perimeters+Infill/912">Layer 0.2 mm (dozuki.umd.edu)</a></li><li><a href="https://reprap.org/wiki/G-code">Slicer and G-code (reprap.org)</a></li><li><a href="https://help.prusa3d.com/article/prusa-firmware-specific-g-code-commands_112173">Slicer and G-code (help.prusa3d.com)</a></li><li><a href="https://en.wikipedia.org/wiki/CoreXY">Motion systems (en.wikipedia.org)</a></li><li><a href="https://www.flashforge.com/blogs/news/corexy-vs-bed-slinger">Motion systems (flashforge.com)</a></li><li><a href="https://help.prusa3d.com/article/first-layer-issues_1804">First layer (help.prusa3d.com)</a></li><li><a href="https://help.prusa3d.com/article/pla_2062">First layer (help.prusa3d.com)</a></li><li><a href="https://help.prusa3d.com/article/layers-and-perimeters_1748">Infill/walls (help.prusa3d.com)</a></li><li><a href="https://dozuki.umd.edu/Guide/PrusaSlicer:+Layer+Height+Perimeters+Infill/912">Infill/walls (dozuki.umd.edu)</a></li><li><a href="https://help.prusa3d.com/article/modeling-with-3d-printing-in-mind_164135">Overhangs/supports (help.prusa3d.com)</a></li><li><a href="https://help.prusa3d.com/article/support-material_1698">Overhangs/supports (help.prusa3d.com)</a></li><li><a href="https://support.ultimaker.com/articles/Knowledge/1667417606331">Overhangs/supports (support.ultimaker.com)</a></li><li><a href="https://formlabs.com/blog/fdm-vs-sla-vs-sls-how-to-choose-the-right-3d-printing-technology/">Resin/powder (formlabs.com)</a></li><li><a href="https://www.asme.org/wwwasmeorg/media/ResourceFiles/AboutASME/Who%20We%20Are/Engineering%20History/Landmarks/261-Stereolithography.pdf">Resin/powder (asme.org)</a></li><li><a href="https://patents.google.com/patent/US4575330A/en">Inventors (patents.google.com)</a></li><li><a href="https://patents.google.com/patent/US5121329A/en">Inventors (patents.google.com)</a></li><li><a href="https://www.invent.org/inductees/charles-hull">Inventors (invent.org)</a></li><li><a href="https://en.wikipedia.org/wiki/STL_(file_format)">Inventors (en.wikipedia.org)</a></li><li><a href="https://en.wikipedia.org/wiki/S._Scott_Crump">Inventors (en.wikipedia.org)</a></li><li><a href="https://www.fabbaloo.com/news/analyzing-progress-in-the-speedboatrace-challenge">Benchy time (fabbaloo.com)</a></li><li><a href="https://all3dp.com/2/3d-printing-speed-speedboat-race-3dbenchy/">Benchy time (all3dp.com)</a></li><li><a href="https://www.tomshardware.com/news/3d-printer-speed-hierarchy">Benchy time (tomshardware.com)</a></li><li><a href="https://forum.bambulab.com/t/what-is-a-realistic-time-for-a-benchy/87006">Benchy time (forum.bambulab.com)</a></li><li><a href="https://help.prusa3d.com/article/layers-and-perimeters_1748">Layer lines (help.prusa3d.com)</a></li><li><a href="https://dozuki.umd.edu/Guide/PrusaSlicer:+Layer+Height+Perimeters+Infill/912">Layer lines (dozuki.umd.edu)</a></li><li><a href="https://help.prusa3d.com/article/cooling_127569">Cooling/bonding (help.prusa3d.com)</a></li><li><a href="https://help.prusa3d.com/article/layer-separation-and-splitting-fdm_1806">Cooling/bonding (help.prusa3d.com)</a></li></ul>
+
+<p>The 3D scenes and charts in the video are our own. <a href="https://www.youtube.com/@EasyUnfold">More explainers on YouTube</a>.</p>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+function calc(){const h=parseFloat($('ph').value.replace(',','.')),l=parseFloat($('lh').value);
+ if(!(h>0)){$('n').textContent='-';$('t').textContent='Enter a height above 0.';return}
+ const n=Math.max(1,Math.round(h/l)),b=Math.max(1,Math.round(h/0.2)),r=n/b;
+ $('n').textContent=n+' layers';
+ $('t').textContent=Math.abs(r-1)<0.02?'This is the standard 0.2 mm layer height (1.0x).':'Relative to 0.2 mm: about '+r.toFixed(1)+'x as many layers, so '+(r>1?'a smoother surface but a slower print.':'a rougher surface but a faster print.')}
+$('ph').oninput=calc;$('lh').onchange=calc;calc();
+const KEY='eu-3dprinter-first-layer';let st={};try{st=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
+document.querySelectorAll('.ck input').forEach(c=>{c.checked=!!st[c.dataset.k];c.onchange=()=>{st[c.dataset.k]=c.checked;try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}}});
+$('reset').onclick=()=>{st={};document.querySelectorAll('.ck input').forEach(c=>c.checked=false);try{localStorage.removeItem(KEY)}catch(e){}};
+</script>
+</body></html>
