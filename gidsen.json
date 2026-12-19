@@ -1,6 +1,6 @@
 {
  "_uitleg": "Mappen die gidsen.mjs beheert (gidsen, /guides/, aliassen). Niet met de hand aanpassen.",
- "bijgewerkt": "2026-12-16T23:55:47.495Z",
+ "bijgewerkt": "2026-12-19T22:21:53.641Z",
  "mappen": [
   "2x2",
   "3d-printer",
@@ -16,6 +16,7 @@
   "blind-as-a-bat",
   "blood-pressure-numbers",
   "boiler-pressure",
+  "boiler-pressure-dropping",
   "boiler-pressure-too-high",
   "bow-tie",
   "bowtie",
@@ -97,6 +98,7 @@
   "laces",
   "left-handed",
   "lefty",
+  "losing-pressure",
   "magnetic-field",
   "magnetic-field-flip",
   "mahjong",
@@ -112,6 +114,7 @@
   "pokerhands",
   "pole-flip",
   "pompeii",
+  "pressure-dropping",
   "pruney-fingers",
   "pulse",
   "pyramids",

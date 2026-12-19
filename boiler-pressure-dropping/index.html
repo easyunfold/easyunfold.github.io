@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Boiler Pressure Keeps Dropping: Where's the Water Going? (Checklist + Pressure Log) · Easy Unfold</title>
+<meta name="description" content="Boiler pressure keeps dropping? There are only three ways out: a radiator you bled, the safety valve via the copper pipe outside, or a slow leak. Free pressure-drop checker with your own readings, a 7-day pressure log, a where-to-look checklist and when to call a Gas Safe registered engineer. Printable.">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0A0A0A;--paper:#F2F2EE;--volt:#D4FF00;--red:#FF5A4E;--card:#141414;--line:#2a2a2a;--mute:#b9bab0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink);color:var(--paper);font-family:Inter,system-ui,sans-serif;line-height:1.55}
+main{max-width:880px;margin:0 auto;padding:28px 16px 64px}
+a{color:var(--volt)}
+.top{display:flex;align-items:center;gap:10px;font:700 13px 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--volt);text-decoration:none}
+h1,h2{font-family:Archivo,sans-serif;font-weight:900;line-height:.98;letter-spacing:-.01em}
+h1{font-size:clamp(36px,8vw,64px);margin:22px 0 14px}
+h1 span,h2 span{color:var(--volt)}
+h2{font-size:clamp(28px,5vw,40px);margin:56px 0 14px}
+h3{font-family:Archivo,sans-serif;font-weight:900;font-size:24px;margin:0 0 8px;line-height:1.05}
+.lead{font-size:19px;color:#d9dad2;max-width:680px}
+.video{position:relative;padding-top:56.25%;margin:26px 0 8px;border-radius:14px;overflow:hidden;background:#111;border:1px solid var(--line)}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.toc a{font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;padding:8px 12px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--paper)}
+.answer{margin:30px 0 0;padding:22px 24px;border-left:4px solid var(--volt);background:var(--card);border-radius:0 14px 14px 0}
+.box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;margin-top:16px;min-width:0}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end}
+.row label{display:flex;flex-direction:column;gap:6px;font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);flex:1 1 150px;min-width:0}
+input[type=number],select{min-width:0;width:100%;font:600 18px Inter,sans-serif;padding:10px 12px;border-radius:10px;border:1px solid #444;background:#0d0d0d;color:var(--paper)}
+.out{margin-top:16px;padding:16px;border-radius:12px;background:#0d0d0d;border:1px solid #333;min-height:70px}
+.big{font:900 54px Archivo,sans-serif;color:var(--volt);line-height:1}
+.scale{position:relative;height:16px;border-radius:9px;background:#2a2f28;margin:26px 0 30px}
+.scale i{position:absolute;top:0;height:100%;border-radius:9px;background:var(--volt);opacity:.55}
+.scale b{position:absolute;top:-10px;width:4px;height:36px;background:var(--paper);border-radius:2px}
+.scale span{position:absolute;top:24px;font:700 11px 'JetBrains Mono',monospace;color:var(--mute);transform:translateX(-50%)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:16px}
+.grid .box{margin:0}
+.blocks{display:flex;align-items:flex-end;gap:4px;height:120px;margin-top:14px}
+.blocks div{border-radius:6px 6px 0 0;font:700 11px 'JetBrains Mono',monospace;color:var(--ink);display:flex;align-items:flex-start;justify-content:center;padding-top:4px;min-width:0}
+.weeks{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-top:14px}
+.weeks label{display:flex;gap:10px;align-items:center;background:#0d0d0d;border:1px solid var(--line);border-radius:10px;padding:10px 12px;cursor:pointer;font-size:15px}
+.weeks input{width:22px;height:22px;accent-color:var(--volt);flex:0 0 22px}
+.weeks input:checked+span{opacity:.5;text-decoration:line-through}
+.bar{height:8px;background:#222;border-radius:9px;margin-top:12px;overflow:hidden}.bar i{display:block;height:100%;background:var(--volt);width:0}
+button{font:700 13px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;background:transparent;color:var(--paper);border:1px solid #444;border-radius:999px;padding:10px 14px;cursor:pointer;margin:6px 6px 0 0}
+button:hover{border-color:var(--volt);color:var(--volt)}
+.warn{border:2px solid var(--red);border-radius:14px;padding:16px 18px;margin-top:16px;background:#1d0e0d}
+.warn b{color:var(--red)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+.tw{overflow-x:auto}
+td,th{text-align:left;padding:10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+svg.tr{width:100%;height:auto;margin-top:12px;border-radius:12px;background:#0d0d0d;border:1px solid #333}
+footer{margin-top:60px;color:var(--mute);font-size:14px}
+footer li{margin-bottom:6px;overflow-wrap:anywhere}
+@media print{
+  body{background:#fff;color:#000} .video,.toc,button,.noprint{display:none!important}
+  .box,.answer,.weeks label{background:#fff;border-color:#999;color:#000} .lead{color:#333}
+  h1 span,h2 span,a,.big{color:#000} .warn{background:#fff} .out{background:#fff;color:#000;border-color:#999}
+  input[type=number],select{background:#fff;color:#000} h2{margin-top:28px} .box{page-break-inside:avoid} footer,footer a{color:#222!important}
+  .blocks div{border:1px solid #000}
+}
+
+.row input,.row select{min-width:0;width:100%;box-sizing:border-box}
+.grid .box,.mf .box{min-width:0}
+.big{font:900 56px Archivo,sans-serif;color:var(--volt);line-height:1}
+.steps{padding-left:0}
+.steps li{list-style:none;margin:10px 0;display:flex;gap:12px;align-items:flex-start}
+.steps input{transform:scale(1.4);margin-top:5px;flex:0 0 auto}
+.steps b{color:var(--volt)}
+.steps .done{opacity:.55;text-decoration:line-through}
+.mf{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:16px}
+.mf .box{margin:0}.mf .m{color:var(--red);font-weight:700}
+.starwrap{display:flex;gap:20px;flex-wrap:wrap;align-items:center}
+.starwrap svg{width:260px;max-width:100%;height:auto}
+.card{border:2px dashed #8E9B88;border-radius:14px;padding:18px;margin-top:16px}
+.card ol{margin:8px 0 0 18px;padding:0}.card li{margin:4px 0}
+.printonly{display:none}
+@media print{.noprint,.video{display:none!important}.printonly{display:block!important}.card{border-color:#444;break-inside:avoid}.box{break-inside:avoid}.steps input{transform:none}.big{color:#222!important}}
+
+.aps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:8px;margin-top:10px}
+.ap{display:flex;gap:10px;align-items:center;border:1px solid #3c4a36;border-radius:10px;padding:10px 12px;min-width:0}
+.ap i{margin-left:auto;font-style:normal;color:#8E9B88;font-family:'JetBrains Mono',monospace;font-size:12px;white-space:nowrap}
+.bar{height:26px;border-radius:8px;background:#141a12;border:1px solid #3c4a36;position:relative;overflow:hidden;margin-top:14px}
+.bar b{position:absolute;left:0;top:0;bottom:0;background:var(--volt)}
+.bar s{position:absolute;top:-4px;bottom:-4px;width:3px;background:#F2F2EE}
+.q{margin:10px 0}.q button{margin:4px 6px 4px 0}
+@media print{.bar b{background:#888!important}}
+
+.ck{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.ck input{width:22px;height:22px;accent-color:#D4FF00;flex:0 0 auto;margin-top:2px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center} .row input,.row select{min-width:0;width:170px;padding:10px;border-radius:8px;border:2px solid #2a2a2a;background:#141414;color:inherit;font:600 18px Inter,sans-serif}
+.out{margin-top:12px;font-size:18px;line-height:1.5} .out b{color:#D4FF00}
+table{width:100%;border-collapse:collapse} td{padding:10px;border-bottom:1px solid var(--line);vertical-align:top} th{text-align:left;padding:10px;font:700 13px 'JetBrains Mono',monospace;letter-spacing:1px;color:#D4FF00;border-bottom:2px solid #2a2a2a}
+.tw{overflow-x:auto} small{opacity:.75}
+.cheat{border:2px solid #D4FF00;border-radius:14px;padding:16px}
+@media print{body{background:#fff;color:#000} .box,.answer,.out,.cheat{background:#fff;color:#000;border-color:#999} .out b,th{color:#000} a{color:#000} .video,.toc,button{display:none} h1 span,h2 span{color:#000} input,select{background:#fff!important;color:#000!important;border:1px solid #999!important} .cheat,tr{break-inside:avoid}}
+input[type=number],input[type=text]{width:100%;min-width:0;box-sizing:border-box;font:inherit;padding:12px;border-radius:10px;background:#141716;color:#F2F2EE;border:2px solid #3b4436;margin-top:6px} .row{display:flex;gap:14px;flex-wrap:wrap} .row>div{flex:1 1 140px;min-width:0} .row label{display:block} .flags{margin-top:10px} .flags .ck{padding:8px 0} main,li,p,a,td{overflow-wrap:anywhere;word-break:break-word} main{max-width:100%;overflow-x:hidden} h1{overflow-wrap:break-word} th{overflow-wrap:normal!important;word-break:normal!important} table td{word-break:normal!important;overflow-wrap:break-word!important;hyphens:auto} .ways td:first-child{min-width:7em} .ways b{color:#D4FF00} .stop li{margin:6px 0} .note{font-size:15px;opacity:.8;margin-top:12px} .diary{table-layout:fixed} .diary th:nth-child(1),.diary td:nth-child(1){width:16%} .diary th:nth-child(2),.diary th:nth-child(3){width:20%} .diary td{padding:4px} .diary input{margin:0;padding:8px} .dg{font:700 14px "JetBrains Mono",monospace;vertical-align:middle!important} .rate{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:14px} .rate div{background:#0d0d0d;border:1px solid #333;border-radius:12px;padding:12px;min-width:0} .rate b{display:block;font:900 clamp(24px,7vw,38px) Archivo,sans-serif;color:#D4FF00;line-height:1.05;overflow-wrap:anywhere} .rate span{font:700 11px "JetBrains Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:#b9bab0} .verdict{margin-top:12px;padding:14px;border-left:4px solid #D4FF00;background:#0d0d0d;border-radius:0 12px 12px 0} .verdict.red{border-color:#FF3B30} .grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px} .grid2 .box{margin:0} @media (max-width:480px){table td{font-size:15px;padding:8px} .row>div{flex:1 1 100%} .grid2{grid-template-columns:1fr} .diary td{padding:3px} .diary input{padding:6px;font-size:15px}} @media print{p,td,li{hyphens:manual!important} .box,.cheat,table{break-inside:auto!important} h2{break-after:avoid;break-before:auto!important} button,.noprint{display:none!important} .top{color:#222!important} label{color:#222!important} body{font-size:13.5px} tr,.ck,.grid2 .box{break-inside:avoid!important} h1{font-size:38px!important;margin:10px 0 6px!important} h2{font-size:24px!important;margin:16px 0 8px!important} .lead{font-size:14px!important} .answer{padding:10px 14px!important;margin-top:12px} .box{padding:10px 12px!important;margin-top:6px!important} td,th{padding:5px 8px!important} .note{font-size:12.5px!important;margin-top:6px!important} main{padding:6px 12px!important} .ways b{color:#000!important} .ck{padding:6px 0} .ck input{display:inline-block!important;width:16px!important;height:16px!important;accent-color:#000} .diary input{display:block!important;height:22px;padding:0!important;border:0!important;border-bottom:1px solid #999!important;border-radius:0;background:#fff!important;color:#000!important} .diary td{padding:2px 8px!important} .verdict{background:#fff} .tw{overflow:visible!important} .grid2{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body><main>
+<a class="top" href="https://www.youtube.com/@EasyUnfold">EASY UNFOLD · EVERYDAY PROBLEMS EXPLAINED</a>
+<h1>Boiler Pressure Keeps Dropping: <span>Where's the Water Going?</span></h1>
+<p class="lead">Checklist + pressure log. Your heating doesn't use water up, so lost pressure is water getting out. Find out which way it goes with the gauge, some kitchen roll and one look outside.</p>
+
+<div class="toc"><a href="#ways">Three ways out</a><a href="#checker">Pressure-drop checker</a><a href="#look">Where to look</a><a href="#diary">7-day log</a><a href="#stop">Call an engineer</a><a href="#words">Words</a><a href="easy-unfold-boiler-pressure-dropping-guide.pdf" download>Download PDF</a></div>
+<div class="answer"><b>The short answer:</b> your boiler, pipes and radiators share one sealed loop of water. Cold, most boilers want about <b>1 to 1.5 bar</b>. Topping up <b>once or twice a year is normal</b>; pressure that drops <b>weekly or monthly</b> is a strong sign of a problem. The water only has three ways out: a radiator you bled, the safety valve (through a copper pipe on the outside wall), or a slow leak. Topping up hides it. It doesn't stop it.</div>
+
+<h2 id="ways">The three ways out, <span>at a glance</span></h2>
+<div class="box tw"><table class="ways"><thead><tr><th>Way out</th><th>The clue</th><th>What to do</th></tr></thead><tr><td><b>1 · A radiator you bled</b></td><td>The needle dropped once, right after bleeding. Then it holds.</td><td>Harmless. Bleeding lets air out, and that lowers the pressure. Top up once to about 1.5 bar (heating cold) and watch it for a few weeks.</td></tr><tr><td><b>2 · The safety valve, via the copper pipe outside</b></td><td>Hot, the gauge climbs close to 3 bar, or rises by more than 1 bar. Or the copper pipe on the outside wall is wet or dripping.</td><td>Call an engineer. Usually the expansion vessel has lost its air, so the pressure relief valve opens at 3 bar. A worn valve can also drip at normal pressure.</td></tr><tr><td><b>3 · A slow leak</b></td><td>Hot it stays below about 2 bar, but the cold reading keeps creeping down, day after day.</td><td>Do the kitchen roll check on every joint (below). Found a damp spot? Stop topping up and book an engineer.</td></tr><tr><td><b>4 · Nothing found</b></td><td>The pipe outside is dry and every joint stays dry, but it still drops.</td><td>The leak may be under a floor or inside the boiler. Not a hunt you can finish yourself: call an engineer.</td></tr></table></div>
+
+<h2 id="checker">Pressure-drop <span>checker</span></h2>
+<div class="box"><p>With the heating cold, top up to about 1.5 bar and write the number down. A few days later, read it cold again. Once, read it with the radiators hot. Enter your own numbers: the checker points you to the most likely way out. It is an indication, not a diagnosis.</p>
+<div class="noprint"><div class="row"><div><label for="c0"><b>Cold, right after topping up (bar)</b></label><input id="c0" type="number" step="0.1" min="0" max="4" placeholder="e.g. 1.5"></div>
+<div><label for="c1"><b>Cold, some days later (bar)</b></label><input id="c1" type="number" step="0.1" min="0" max="4" placeholder="e.g. 1.1"></div>
+<div><label for="dd"><b>Days in between</b></label><input id="dd" type="number" step="1" min="1" max="365" placeholder="e.g. 5"></div>
+<div><label for="hw"><b>Hot, radiators warm (bar)</b></label><input id="hw" type="number" step="0.1" min="0" max="4" placeholder="e.g. 1.9"></div></div>
+<div class="flags"><label class="ck"><input type="checkbox" id="fb"> <span>I bled a radiator recently</span></label>
+<label class="ck"><input type="checkbox" id="fp"> <span>The copper pipe outside is wet or dripping</span></label>
+<label class="ck"><input type="checkbox" id="fd"> <span>I can see water or damp somewhere (a joint, a ceiling, under the boiler)</span></label></div>
+<div class="rate"><div><b id="rw">-</b><span>bar lost per week</span></div><div><b id="tu">-</b><span>top-ups at this rate</span></div></div>
+<div class="verdict" id="uit"></div></div>
+<p class="note">How it works: the drop between your two cold readings, spread over the days in between, gives bar per week. The top-up estimate counts how often you'd lose half a bar (1.5 down to 1 bar) at that rate. Thresholds come from the boiler makers and heating companies in the sources: below 1 bar cold some boilers can show a fault; at 3 bar the safety valve opens; a rise of more than 1 bar when hot points to the expansion vessel.</p></div>
+
+<h2 id="look">Where to look: <span>tick it off</span></h2>
+<div class="cheat"><p>Start with the pipe outside. If it's dry, hunt inside. A slow leak can dry up before you ever see a drop, so the kitchen roll does the looking for you.</p><label class="ck"><input type="checkbox" data-k="l0"> <span><b>Copper pipe outside</b>: Find the outside wall closest to the boiler. A short copper pipe, usually bent down. Dripping? Wall or ground under it wet or stained? Not sure: hang a small cup under the end and check it after a few days.</span></label><label class="ck"><input type="checkbox" data-k="l1"> <span><b>Radiator valves, both ends</b>: Wrap a dry piece of kitchen roll around the valve at each end of every radiator. Come back after an hour. A damp patch or a brown, rusty mark gives the leak away.</span></label><label class="ck"><input type="checkbox" data-k="l2"> <span><b>Joints and nuts</b>: The same kitchen roll test on every visible joint and nut where pipes join.</span></label><label class="ck"><input type="checkbox" data-k="l3"> <span><b>Rust or crusty marks</b>: Corrosion or a crusty white or brown build-up on a joint. Rust stains on the floor under a radiator.</span></label><label class="ck"><input type="checkbox" data-k="l4"> <span><b>Stains on a ceiling</b>: A brown patch or discoloured, flaking paint on a ceiling below the pipes. Damp patches around radiators.</span></label><label class="ck"><input type="checkbox" data-k="l5"> <span><b>Water under the boiler</b>: Look under the boiler for drips or a wet patch. Look only: do not open the boiler casing.</span></label><p style="margin-top:12px"><button onclick="clearK()">Clear</button></p></div>
+
+<h2 id="diary">7-day pressure <span>log</span></h2>
+<div class="box"><p>Every morning, before the heating comes on, write down the cold reading. Once the radiators are hot, the hot reading. Saved in this browser only; print it and fill it in by hand if you prefer.</p>
+<div class="tw"><table class="diary"><thead><tr><th>Day</th><th>Cold (bar)</th><th>Hot (bar)</th><th>Note (topped up? wet where?)</th></tr></thead><tbody><tr><td class="dg">Day 1</td><td><input type="number" step="0.1" min="0" max="4" data-d="1c" aria-label="Day 1 cold"></td><td><input type="number" step="0.1" min="0" max="4" data-d="1w" aria-label="Day 1 hot"></td><td><input type="text" data-d="1n" aria-label="Day 1 note"></td></tr><tr><td class="dg">Day 2</td><td><input type="number" step="0.1" min="0" max="4" data-d="2c" aria-label="Day 2 cold"></td><td><input type="number" step="0.1" min="0" max="4" data-d="2w" aria-label="Day 2 hot"></td><td><input type="text" data-d="2n" aria-label="Day 2 note"></td></tr><tr><td class="dg">Day 3</td><td><input type="number" step="0.1" min="0" max="4" data-d="3c" aria-label="Day 3 cold"></td><td><input type="number" step="0.1" min="0" max="4" data-d="3w" aria-label="Day 3 hot"></td><td><input type="text" data-d="3n" aria-label="Day 3 note"></td></tr><tr><td class="dg">Day 4</td><td><input type="number" step="0.1" min="0" max="4" data-d="4c" aria-label="Day 4 cold"></td><td><input type="number" step="0.1" min="0" max="4" data-d="4w" aria-label="Day 4 hot"></td><td><input type="text" data-d="4n" aria-label="Day 4 note"></td></tr><tr><td class="dg">Day 5</td><td><input type="number" step="0.1" min="0" max="4" data-d="5c" aria-label="Day 5 cold"></td><td><input type="number" step="0.1" min="0" max="4" data-d="5w" aria-label="Day 5 hot"></td><td><input type="text" data-d="5n" aria-label="Day 5 note"></td></tr><tr><td class="dg">Day 6</td><td><input type="number" step="0.1" min="0" max="4" data-d="6c" aria-label="Day 6 cold"></td><td><input type="number" step="0.1" min="0" max="4" data-d="6w" aria-label="Day 6 hot"></td><td><input type="text" data-d="6n" aria-label="Day 6 note"></td></tr><tr><td class="dg">Day 7</td><td><input type="number" step="0.1" min="0" max="4" data-d="7c" aria-label="Day 7 cold"></td><td><input type="number" step="0.1" min="0" max="4" data-d="7w" aria-label="Day 7 hot"></td><td><input type="text" data-d="7n" aria-label="Day 7 note"></td></tr></tbody></table></div>
+<p class="note">Reading it: cold creeps down day after day while hot stays below about 2 bar = look for a leak. Hot reaches close to 3 bar = the safety valve is probably letting water out. Cold holds steady for weeks = you're done.</p>
+<p><button onclick="clearD()">Clear log</button></p></div>
+
+<h2 id="stop">Stop and call a <span>Gas Safe registered engineer</span></h2>
+<div class="grid2"><div class="box stop"><p><b>Call one if:</b></p><ul><li>The copper pipe outside drips, or the ground under it keeps getting wet.</li><li>Hot, the gauge climbs close to 3 bar, or rises by more than 1 bar from cold.</li><li>Water is coming from the boiler itself.</li><li>The pressure keeps dropping and everything you can see stays dry.</li></ul><p>Don't open the boiler casing yourself. On a gas boiler, the inside is the engineer's job. In the UK that means a Gas Safe registered engineer.</p></div>
+<div class="box"><p><b>Tell them what you found:</b></p><ul><li><b>How fast it drops</b>: e.g. &quot;1.5 bar to 0.9 bar in 5 days&quot; (your log below).</li><li><b>What it does hot</b>: The reading cold and once the radiators are hot.</li><li><b>Where it is wet</b>: The pipe outside, a radiator valve, a joint, under the boiler, or nowhere.</li></ul><p>That saves them the search. Your 7-day log answers all three.</p></div></div>
+
+<h2>Why not just <span>keep topping up?</span></h2>
+<div class="box"><ul><li>Fresh mains water brings oxygen into the loop, and oxygen inside steel radiators means rust.</li>
+<li>Each top-up thins out the inhibitor, the liquid that protects the metal.</li>
+<li>Rust builds up as sludge inside the system.</li>
+<li>British Gas: if you do find a leak, don't keep topping up; book an engineer and let them know.</li></ul>
+<p><b>Is low pressure dangerous?</b> In most cases not directly, but it can harm your heating system, and the boiler may stop on a cold morning. Top up only with the heating off and the system cooled down, and only if your boiler's manual says you can do it yourself.</p></div>
+
+<h2 id="words">Words you <span>might see</span></h2>
+<div class="box tw"><table><tr><td><b>Bar</b></td><td>The unit on the pressure gauge. Cold, most boilers want about 1 to 1.5 bar; running, about 1.5 to 2 bar.</td></tr><tr><td><b>Sealed system</b></td><td>Boiler, pipes and radiators share one closed loop of water. The heating does not use water up.</td></tr><tr><td><b>Filling loop</b></td><td>The small hose or pair of taps under the boiler that lets mains water in to top up the pressure.</td></tr><tr><td><b>Pressure relief valve (PRV)</b></td><td>A safety valve that opens at 3 bar and lets water out.</td></tr><tr><td><b>Discharge pipe</b></td><td>The short copper pipe from the safety valve to the outside wall, usually bent down. Whatever the valve lets out comes out here.</td></tr><tr><td><b>Expansion vessel</b></td><td>A small tank with a cushion of air inside that soaks up the extra room hot water takes. Over the years the air leaks away.</td></tr><tr><td><b>Inhibitor</b></td><td>A liquid in your heating water that protects the metal inside radiators and pipes from rust.</td></tr><tr><td><b>Fault code</b></td><td>Many boilers stop and show an error when the pressure is too low: no heating, and often no hot water.</td></tr></table></div>
+
+<h2>Related <span>guides</span></h2>
+<div class="box"><ul><li><a href="https://easyunfold.github.io/repressurise-boiler/">How to repressurise a boiler: checklist + pressure helper</a> (every type of filling loop)</li>
+<li><a href="https://easyunfold.github.io/boiler-pressure/">Boiler pressure too high? How to lower it and find the cause</a></li></ul></div>
+
+<h2>Sources</h2><ul><li><a href="https://www.worcester-bosch.co.uk/support/troubleshooting/faqs/all-faqs/how-often-should-i-need-to-top-up-the-pressure-in-the-heating-system">Worcester Bosch: How often should I need to top up the pressure?</a></li><li><a href="https://www.worcester-bosch.co.uk/support/troubleshooting/faqs/home-heating-faqs/the-heating-system-is-constantly-losing-pressure-what-should-i-do">Worcester Bosch: The heating system is constantly losing pressure</a></li><li><a href="https://www.britishgas.co.uk/heating/guides/boiler-pressure.html">British Gas: Boiler pressure guide</a></li><li><a href="https://www.britishgas.co.uk/heating/guides/f22-error-code.html">British Gas: F22 error code</a></li><li><a href="https://www.vaillant.co.uk/advice/understanding-heating-technology/boilers/why-is-my-boiler-losing-pressure/">Vaillant: Why is my boiler losing pressure?</a></li><li><a href="https://www.vaillant.co.uk/advice/understanding-heating-technology/boilers/what-pressure-should-my-boiler-be/">Vaillant: What pressure should my boiler be?</a></li><li><a href="https://www.hometree.co.uk/blog/what-to-do-if-boiler-pressure-is-low/">Hometree: What to do if boiler pressure is low</a></li><li><a href="https://www.baxi.co.uk/help-and-advice/faqs/why-is-my-boiler-pressure-low">Baxi: Why is my boiler pressure low?</a></li><li><a href="https://viessmann.co.uk/heating-advice/boiler-loses-pressure-what-to-do">Viessmann: Boiler loses pressure, what to do</a></li><li><a href="https://www.viessmann.co.uk/en/heating-advice/boilers/what-is-an-expansion-vessel.html">Viessmann: What is an expansion vessel?</a></li><li><a href="https://idealheating.com/tips-and-advice/boiler-pressure-too-high-heres-how-to-fix-it">Ideal: Boiler pressure too high</a></li><li><a href="https://sentinelprotects.com/uk-en/page/about-us/news/central-heating-problems-6-checks-for-engineers">Sentinel: Central heating problems, 6 checks for engineers</a></li><li><a href="https://www.which.co.uk/reviews/boilers/article/boiler-maintenance/what-should-your-boiler-pressure-be-aRAh43F9Jwjn">Which?: What should your boiler pressure be?</a></li></ul>
+<h2>Footage and photos</h2><ul><li>Photo credits follow when the video is published.</li></ul>
+<p>Figures vary a little between boilers: check your manual. This guide is general information, not a diagnosis; on a gas boiler, anything inside the casing is a job for a registered engineer. <a href="https://www.youtube.com/@EasyUnfold">More explainers on YouTube</a>.</p>
+</main>
+<script>
+const $=id=>document.getElementById(id), n=id=>parseFloat($(id).value);
+function diag(){
+ const c0=n('c0'),c1=n('c1'),d=n('dd'),h=n('hw'),fb=$('fb').checked,fp=$('fp').checked,fd=$('fd').checked;
+ let rate=NaN; if(!isNaN(c0)&&!isNaN(c1)&&d>0) rate=(c0-c1)/d*7;
+ $('rw').textContent=isNaN(rate)?'-':Math.max(0,rate).toFixed(2);
+ let freq='-', fq='';
+ if(!isNaN(rate)){ if(rate<=0){freq='none';} else { const wk=0.5/rate; freq=wk<1?'more than weekly':wk<=5?(Math.round(wk)<=1?'about weekly':'about every '+Math.round(wk)+' weeks'):wk<=26?(Math.round(wk/4.35)<=1?'about monthly':'about every '+Math.round(wk/4.35)+' months'):'1-2× a year';
+   fq=wk<=5?' At this rate you would be topping up weekly or monthly: a strong sign of a problem.':wk<=26?' That is more often than the normal once or twice a year: keep the log going.':' That is within the normal once or twice a year.';}}
+ $('tu').textContent=freq;
+ const box=$('uit'); box.classList.remove('red');
+ if(isNaN(c0)&&isNaN(h)&&!fp&&!fd&&!fb){box.innerHTML='Enter your readings to see the most likely way out.';return}
+ let s='', red=false;
+ const rise=(!isNaN(h)&&!isNaN(c0))?h-c0:NaN;
+ if(fp||(!isNaN(h)&&h>=2.5)||rise>1){
+  red=true; s='<b>Most likely: the safety valve, via the copper pipe outside.</b> ';
+  if(fp) s+='A wet or dripping pipe outside is where that water leaves. ';
+  if(!isNaN(h)&&h>=2.5) s+='Hot it reaches '+h.toFixed(1)+' bar, close to the 3 bar where the valve opens. ';
+  else if(rise>1) s+='It rises '+rise.toFixed(1)+' bar when hot: more than 1 bar points to the expansion vessel. ';
+  s+='Usually the expansion vessel has lost its air (or the valve itself is worn). That is a job for a Gas Safe registered engineer.';
+ } else if(fd){
+  red=true; s='<b>Most likely: a leak, and you may have found it.</b> Don\'t keep topping up. Book an engineer and tell them where it is wet, how fast it drops and what it does hot.';
+ } else if(!isNaN(rate)&&rate<0.02){
+  s=fb?'<b>Looks like the radiator you bled.</b> Bleeding lets air out and lowers the pressure once. Since then it holds: you\'re done.':'<b>Holding steady.</b> No real drop between your two cold readings. Keep an eye on it in the log.';
+ } else if(fb&&isNaN(c1)){
+  s='<b>Probably the radiator you bled.</b> Top up once to about 1.5 bar with the heating cold, then check the cold reading again over the next days. If it keeps falling, water is really leaving.';
+ } else if(!isNaN(rate)){
+  if(!isNaN(h)&&h<2) s='<b>Most likely: a slow leak.</b> Hot it stays below about 2 bar, but cold it keeps dropping. Do the kitchen roll check on every radiator valve and joint, and look for stains and rust (checklist below). If everything stays dry, the leak may be under a floor or inside the boiler: call an engineer.';
+  else if(!isNaN(h)) s='<b>In between.</b> Hot it reaches '+h.toFixed(1)+' bar: not yet close to 3, but above about 2. Hang a small cup under the copper pipe outside for a few days, and do the kitchen roll check inside.';
+  else s='<b>It keeps dropping.</b> Now read the gauge once with the radiators hot: close to 3 bar points to the safety valve, below about 2 bar to a leak.';
+  if(fb) s+=' (Bleeding a radiator explains one drop, not a steady fall.)';
+ } else {
+  s='Add a second cold reading a few days later to see how fast it drops.';
+ }
+ box.innerHTML=s+fq; if(red) box.classList.add('red');
+}
+['c0','c1','dd','hw','fb','fp','fd'].forEach(i=>$(i).addEventListener('input',diag));['fb','fp','fd'].forEach(i=>$(i).addEventListener('change',diag));diag();
+const K='eu-boiler-dropping', st=JSON.parse(localStorage.getItem(K)||'{}');
+document.querySelectorAll('.cheat .ck input').forEach(x=>{const k=x.dataset.k;x.checked=!!st[k];x.onchange=()=>{st[k]=x.checked;localStorage.setItem(K,JSON.stringify(st))}});
+function clearK(){document.querySelectorAll('.cheat .ck input').forEach(x=>{x.checked=false;delete st[x.dataset.k]});localStorage.setItem(K,JSON.stringify(st))}
+const LK='eu-boiler-dropping-log', lg=JSON.parse(localStorage.getItem(LK)||'{}');
+document.querySelectorAll('.diary input').forEach(x=>{const k=x.dataset.d;if(lg[k]!=null)x.value=lg[k];x.oninput=()=>{lg[k]=x.value;localStorage.setItem(LK,JSON.stringify(lg))}});
+function clearD(){document.querySelectorAll('.diary input').forEach(x=>{x.value='';delete lg[x.dataset.d]});localStorage.setItem(LK,JSON.stringify(lg))}
+</script>
+</body></html>
