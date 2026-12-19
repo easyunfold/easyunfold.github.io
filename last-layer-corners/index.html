@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rubik's Cube Last Layer Corners: Swap, Then Twist (Cheat Sheet) · Easy Unfold</title>
+<meta name="description" content="Solve the last four yellow corners of a Rubik's Cube with the beginner method: find the corners that are home by their three colors, swap the rest with U R U' L' U R' U' L, then twist each one with R' D' R D. Includes a corner checker, a round counter and the mistakes that ruin the cube.">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0A0A0A;--paper:#F2F2EE;--volt:#D4FF00;--red:#FF5A4E;--card:#141414;--line:#2a2a2a;--mute:#b9bab0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink);color:var(--paper);font-family:Inter,system-ui,sans-serif;line-height:1.55}
+main{max-width:880px;margin:0 auto;padding:28px 16px 64px}
+a{color:var(--volt)}
+.top{display:flex;align-items:center;gap:10px;font:700 13px 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--volt);text-decoration:none}
+h1,h2{font-family:Archivo,sans-serif;font-weight:900;line-height:.98;letter-spacing:-.01em}
+h1{font-size:clamp(36px,8vw,64px);margin:22px 0 14px}
+h1 span,h2 span{color:var(--volt)}
+h2{font-size:clamp(28px,5vw,40px);margin:56px 0 14px}
+h3{font-family:Archivo,sans-serif;font-weight:900;font-size:24px;margin:0 0 8px;line-height:1.05}
+.lead{font-size:19px;color:#d9dad2;max-width:680px}
+.video{position:relative;padding-top:56.25%;margin:26px 0 8px;border-radius:14px;overflow:hidden;background:#111;border:1px solid var(--line)}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.toc a{font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;padding:8px 12px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--paper)}
+.answer{margin:30px 0 0;padding:22px 24px;border-left:4px solid var(--volt);background:var(--card);border-radius:0 14px 14px 0}
+.box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;margin-top:16px;min-width:0}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end}
+.row label{display:flex;flex-direction:column;gap:6px;font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);flex:1 1 150px;min-width:0}
+input[type=number],select{min-width:0;width:100%;font:600 18px Inter,sans-serif;padding:10px 12px;border-radius:10px;border:1px solid #444;background:#0d0d0d;color:var(--paper)}
+.out{margin-top:16px;padding:16px;border-radius:12px;background:#0d0d0d;border:1px solid #333;min-height:70px}
+.big{font:900 54px Archivo,sans-serif;color:var(--volt);line-height:1}
+.scale{position:relative;height:16px;border-radius:9px;background:#2a2f28;margin:26px 0 30px}
+.scale i{position:absolute;top:0;height:100%;border-radius:9px;background:var(--volt);opacity:.55}
+.scale b{position:absolute;top:-10px;width:4px;height:36px;background:var(--paper);border-radius:2px}
+.scale span{position:absolute;top:24px;font:700 11px 'JetBrains Mono',monospace;color:var(--mute);transform:translateX(-50%)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:16px}
+.grid .box{margin:0}
+.blocks{display:flex;align-items:flex-end;gap:4px;height:120px;margin-top:14px}
+.blocks div{border-radius:6px 6px 0 0;font:700 11px 'JetBrains Mono',monospace;color:var(--ink);display:flex;align-items:flex-start;justify-content:center;padding-top:4px;min-width:0}
+.weeks{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-top:14px}
+.weeks label{display:flex;gap:10px;align-items:center;background:#0d0d0d;border:1px solid var(--line);border-radius:10px;padding:10px 12px;cursor:pointer;font-size:15px}
+.weeks input{width:22px;height:22px;accent-color:var(--volt);flex:0 0 22px}
+.weeks input:checked+span{opacity:.5;text-decoration:line-through}
+.bar{height:8px;background:#222;border-radius:9px;margin-top:12px;overflow:hidden}.bar i{display:block;height:100%;background:var(--volt);width:0}
+button{font:700 13px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;background:transparent;color:var(--paper);border:1px solid #444;border-radius:999px;padding:10px 14px;cursor:pointer;margin:6px 6px 0 0}
+button:hover{border-color:var(--volt);color:var(--volt)}
+.warn{border:2px solid var(--red);border-radius:14px;padding:16px 18px;margin-top:16px;background:#1d0e0d}
+.warn b{color:var(--red)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+.tw{overflow-x:auto}
+td,th{text-align:left;padding:10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+svg.tr{width:100%;height:auto;margin-top:12px;border-radius:12px;background:#0d0d0d;border:1px solid #333}
+footer{margin-top:60px;color:var(--mute);font-size:14px}
+footer li{margin-bottom:6px;overflow-wrap:anywhere}
+@media print{
+  body{background:#fff;color:#000} .video,.toc,button,.noprint{display:none!important}
+  .box,.answer,.weeks label{background:#fff;border-color:#999;color:#000} .lead{color:#333}
+  h1 span,h2 span,a,.big{color:#000} .warn{background:#fff} .out{background:#fff;color:#000;border-color:#999}
+  input[type=number],select{background:#fff;color:#000} h2{margin-top:28px} .box{page-break-inside:avoid} footer,footer a{color:#222!important}
+  .blocks div{border:1px solid #000}
+}
+
+.row input,.row select{min-width:0;width:100%;box-sizing:border-box}
+.grid .box,.mf .box{min-width:0}
+.big{font:900 56px Archivo,sans-serif;color:var(--volt);line-height:1}
+.steps{padding-left:0}
+.steps li{list-style:none;margin:10px 0;display:flex;gap:12px;align-items:flex-start}
+.steps input{transform:scale(1.4);margin-top:5px;flex:0 0 auto}
+.steps b{color:var(--volt)}
+.steps .done{opacity:.55;text-decoration:line-through}
+.mf{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:16px}
+.mf .box{margin:0}.mf .m{color:var(--red);font-weight:700}
+.starwrap{display:flex;gap:20px;flex-wrap:wrap;align-items:center}
+.starwrap svg{width:260px;max-width:100%;height:auto}
+.card{border:2px dashed #8E9B88;border-radius:14px;padding:18px;margin-top:16px}
+.card ol{margin:8px 0 0 18px;padding:0}.card li{margin:4px 0}
+.printonly{display:none}
+@media print{.noprint,.video{display:none!important}.printonly{display:block!important}.card{border-color:#444;break-inside:avoid}.box{break-inside:avoid}.steps input{transform:none}.big{color:#222!important}}
+
+.aps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:8px;margin-top:10px}
+.ap{display:flex;gap:10px;align-items:center;border:1px solid #3c4a36;border-radius:10px;padding:10px 12px;min-width:0}
+.ap i{margin-left:auto;font-style:normal;color:#8E9B88;font-family:'JetBrains Mono',monospace;font-size:12px;white-space:nowrap}
+.bar{height:26px;border-radius:8px;background:#141a12;border:1px solid #3c4a36;position:relative;overflow:hidden;margin-top:14px}
+.bar b{position:absolute;left:0;top:0;bottom:0;background:var(--volt)}
+.bar s{position:absolute;top:-4px;bottom:-4px;width:3px;background:#F2F2EE}
+.q{margin:10px 0}.q button{margin:4px 6px 4px 0}
+@media print{.bar b{background:#888!important}}
+
+.ck{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.ck input{width:22px;height:22px;accent-color:#D4FF00;flex:0 0 auto;margin-top:2px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center} .row input,.row select{min-width:0;width:170px;padding:10px;border-radius:8px;border:2px solid #2a2a2a;background:#141414;color:inherit;font:600 18px Inter,sans-serif}
+.out{margin-top:12px;font-size:18px;line-height:1.5} .out b{color:#D4FF00}
+table{width:100%;border-collapse:collapse} td{padding:10px;border-bottom:1px solid var(--line);vertical-align:top} th{text-align:left;padding:10px;font:700 13px 'JetBrains Mono',monospace;letter-spacing:1px;color:#D4FF00;border-bottom:2px solid #2a2a2a}
+.tw{overflow-x:auto} small{opacity:.75}
+.cheat{border:2px solid #D4FF00;border-radius:14px;padding:16px}
+@media print{body{background:#fff;color:#000} .box,.answer,.out,.cheat{background:#fff;color:#000;border-color:#999} .out b,th{color:#000} a{color:#000} .video,.toc,button{display:none} h1 span,h2 span{color:#000} input,select{background:#fff!important;color:#000!important;border:1px solid #999!important} .cheat,tr{break-inside:avoid}}
+li,p{overflow-wrap:anywhere} .lt{font-family:JetBrains Mono,monospace;font-size:20px;color:#D4FF00} .ah{display:flex;gap:16px;align-items:center;flex-wrap:wrap} .ah h3{margin:0} .st{margin:2px 0 0;opacity:.7} .num{font:900 54px Archivo,sans-serif;color:#D4FF00;line-height:1} .shape{font:700 15px JetBrains Mono,monospace;letter-spacing:.08em;color:#D4FF00;margin:14px 0 8px} .chips{display:flex;flex-wrap:wrap;gap:8px} .ch{font:700 22px JetBrains Mono,monospace;padding:6px 12px;border-radius:8px;background:#D4FF00;color:#0A0A0A} .wd{opacity:.85;font-size:15px} .mv{border-left:3px solid #D4FF00;padding-left:12px} .tw{overflow-x:auto} .fk{font:700 26px JetBrains Mono,monospace;min-height:1.4em;margin:12px 0} .cnt{display:flex;gap:10px;align-items:center;flex-wrap:wrap} .keuze button{min-width:0} .ant{margin-top:14px;font-size:18px;line-height:1.5} .ant b{color:#D4FF00} html,body{max-width:100%} .ah>div{min-width:0} h3{overflow-wrap:anywhere} @media print{.box,table,tr{break-inside:auto!important} .alg,tr{break-inside:avoid!important} h2{break-after:avoid} button,.noprint{display:none!important} .lt,.num,.shape,.top,.ant b{color:#000!important} .ch{background:#fff;border:2px solid #000}}
+</style>
+</head>
+<body><main>
+<a class="top" href="https://www.youtube.com/@EasyUnfold">EASY UNFOLD · RUBIK'S CUBE &amp; PUZZLES</a>
+<h1>Rubik's Cube Last Layer Corners: <span>swap, then twist</span></h1>
+<p class="lead">The last step of the beginner method. Every yellow corner has two problems: its spot and its twist. Fix the spots first, then the twists, and keep the cube in one grip. When the white side falls apart halfway, keep going.</p>
+
+<div class="toc"><a href="#check">Corner checker</a><a href="#swap">Step 1: swap</a><a href="#twist">Step 2: twist</a><a href="#count">Round counter</a><a href="#mistakes">Mistakes</a><a href="#tests">Self-tests</a><a href= + PDF +  download>Download PDF</a></div>
+<div class="answer"><b>Before you start:</b> the white side is on the bottom, the first two layers are solved, the yellow cross is done and the yellow edges match their side colors. Hold yellow on top for the whole page. Letters: R right, L left, U top, D bottom; a prime (') means the other way. <a href="/rubiks-notation/">Notation explained</a>.</div>
+
+<h2 id="check">Corner <span>checker</span></h2>
+<div class="box"><p>Look at each top corner. It is <b>home</b> when its three colors match the three centers around it (yellow on top, plus the two side centers next to it). Ignore which way the yellow sticker points.</p>
+<p>How many corners are home?</p>
+<div class="cnt keuze noprint"><button onclick="kies(0)">None</button><button onclick="kies(1)">One</button><button onclick="kies(2)">Two or three</button><button onclick="kies(4)">All four</button></div>
+<div class="ant" id="ant"><b>None:</b> do the swap once from any side; exactly one corner will be home. <b>One:</b> hold it at the front right and swap, at most twice. <b>All four:</b> go to step 2. <b>Two or three:</b> look again; once the yellow edges are right, that can't happen.</div></div>
+
+<h2 id="swap">Step 1: <span>the corner swap</span></h2>
+<div class="box alg"><div class="ah"><b class="num">1</b><div><h3>Swap corners into place</h3><p class="st">Hold the home corner on top, at the front right</p></div></div>
+<p class="shape">THE TOP TURNS BEFORE EVERY SIDE MOVE</p><div class="chips"><span class="ch">U</span><span class="ch">R</span><span class="ch">U&#x27;</span><span class="ch">L&#x27;</span><span class="ch">U</span><span class="ch">R&#x27;</span><span class="ch">U&#x27;</span><span class="ch">L</span></div><p class="wd">top to the left · right side up · top to the right · left side up · top to the left · right side down · top to the right · left side down</p>
+<p>The rhythm: the top goes left, right, left, right. In between, the sides go right up, left up, right down, left down.</p>
+<p class="mv">The front-right corner stays put; the other three top corners trade places in a loop. Nothing else on the cube moves. Check again after each round: two rounds are always enough.</p></div>
+
+<h2 id="twist">Step 2: <span>twist the corners</span></h2>
+<div class="box alg"><div class="ah"><b class="num">2</b><div><h3>Twist each corner yellow-up</h3><p class="st">Yellow on top, a twisted corner at the front right</p></div></div>
+<p class="shape">REPEAT UNTIL YELLOW IS ON TOP: 2 OR 4 ROUNDS</p><div class="chips"><span class="ch">R&#x27;</span><span class="ch">D&#x27;</span><span class="ch">R</span><span class="ch">D</span></div><p class="wd">right side down · bottom to the left · right side up · bottom to the right</p>
+<p>When that corner shows yellow on top, turn <b>only the top layer</b> until the next twisted corner is at the front right. Repeat. After the last corner, give the top one final turn to line it up.</p>
+<p class="mv">The white side breaks up while you do this. That is normal: six rounds of these four moves bring every piece back, and over all four corners the rounds always add up to six or twelve. The bottom comes back after the last corner, as long as you never turn the whole cube.</p></div>
+
+<h2 id="count" class="noprint">Round <span>counter</span></h2>
+<div class="box noprint"><p>Tap once after every four moves. It tells you when to look, and keeps the total so you can trust the mess.</p>
+<p class="fk" id="tel">Corner 1 · round 0</p><p id="tip"></p>
+<div class="cnt"><button onclick="ronde()">+1 round</button><button onclick="hoek()">Corner yellow · next corner</button><button onclick="nul()">Start over</button></div></div>
+
+<h2 id="mistakes">Mistakes that <span>ruin the cube</span></h2>
+<div class="box tw"><table><tr><td><b>Judging &quot;home&quot; by the yellow sticker</b></td><td>A corner is home when its three colors match the three centers around it. Yellow may point sideways; that is step 2.</td></tr><tr><td><b>Turning the whole cube between corners</b></td><td>In step 2, bring the next twisted corner to the front right by turning only the top layer. If the whole cube turns, the four moves work on a different side and the bottom never comes back.</td></tr><tr><td><b>Stopping when the bottom looks scrambled</b></td><td>Leave the mess. It only comes back after the last corner shows yellow on top.</td></tr><tr><td><b>Changing your grip mid-algorithm</b></td><td>Keep yellow on top and the same face toward you for the whole swap and for every twist round.</td></tr></table>
+<p><b>One corner still twisted when everything else is solved?</b> Normal turns can't leave a single corner twisted. It was twisted by hand or popped out. Twist it back by hand.</p></div>
+
+<h2 id="tests">Two <span>self-tests</span></h2>
+<div class="box"><ul>
+<li><b class="lt">R' D' R D</b> six times from solved: the cube is solved again. That is why the bottom always comes back.</li>
+<li><b class="lt">U R U' L' U R' U' L</b> three times from solved: solved again (three corners move in a loop).</li></ul>
+<p>Not solved after a test? One move went the wrong way, usually a missed prime.</p></div>
+
+<h2>Sources</h2><ul><li><a href="https://www.speedsolving.com/wiki/index.php/Niklas">Speedsolving wiki: Niklas (the corner swap, U R U&#x27; L&#x27; U R&#x27; U&#x27; L)</a></li><li><a href="https://ruwix.com/the-rubiks-cube/how-to-solve-the-rubiks-cube-beginners-method/">Ruwix: beginner method, last layer corners</a></li><li><a href="https://en.wikipedia.org/wiki/Rubik%27s_Cube_group">Wikipedia: Rubik&#x27;s Cube group (why a single corner can&#x27;t be twisted on its own)</a></li><li><a href="https://easyunfold.github.io/rubiks-algorithms/">Easy Unfold: Rubik&#x27;s Cube Algorithms for Beginners (all six, by shape)</a></li><li><a href="https://www.youtube.com/watch?v=MtIQeVJBAm8">Easy Unfold: How to Solve a Rubik&#x27;s Cube (the full beginner method)</a></li></ul>
+<p>Every claim about which pieces move was checked with our own cube simulator. The 3D cube in the video is made by Easy Unfold. <a href="https://www.youtube.com/@EasyUnfold">More explainers on YouTube</a>.</p>
+</main>
+<script>
+const T={0:'<b>None home:</b> do the swap once, holding the cube any way you like. After that, exactly one corner is home. Hold that one at the front right and continue.',
+1:'<b>One home:</b> keep yellow on top, put the home corner at the front right, do the swap. Check again; if not all four are home, swap once more from the same grip. Two rounds are always enough.',
+2:'<b>Two or three:</b> look again, corner by corner: three colors against the three centers, yellow may point sideways. Once the yellow edges match their sides, two or three home corners can\'t happen. If you are sure, an edge is wrong: go back to the yellow-edge step.',
+4:'<b>All four home:</b> skip the swap. Go to step 2 and twist them yellow-up.'};
+function kies(n){document.getElementById('ant').innerHTML=T[n]}
+const K='eu-last-layer-corners';let s=JSON.parse(localStorage.getItem(K)||'{"c":1,"r":0,"tot":0}');
+function toon(){document.getElementById('tel').textContent='Corner '+s.c+' · round '+s.r+' · total '+s.tot;
+let t='';if(s.r===2||s.r===4)t='Look now: is yellow on top of the front-right corner? If yes, turn only the top to the next twisted corner.';
+else if(s.r>4)t='More than four rounds on one corner: check your grip, yellow on top, corner at the front right.';
+if(s.tot>0&&s.tot%6===0)t+=' Total '+s.tot+': if every corner is yellow, the bottom should be solved again.';
+document.getElementById('tip').textContent=t;localStorage.setItem(K,JSON.stringify(s))}
+function ronde(){s.r++;s.tot++;toon()}function hoek(){s.c++;s.r=0;toon()}function nul(){s={c:1,r:0,tot:0};toon()}toon();
+</script>
+</body></html>
