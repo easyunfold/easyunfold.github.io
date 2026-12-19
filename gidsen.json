@@ -1,6 +1,6 @@
 {
  "_uitleg": "Mappen die gidsen.mjs beheert (gidsen, /guides/, aliassen). Niet met de hand aanpassen.",
- "bijgewerkt": "2026-12-19T22:29:46.367Z",
+ "bijgewerkt": "2026-12-19T22:31:01.711Z",
  "mappen": [
   "2x2",
   "3d-printer",
@@ -36,6 +36,7 @@
   "contactless-payment",
   "cube",
   "cube-algorithms",
+  "cube-corners",
   "cube-notation",
   "dead-sea",
   "dead-sea-shrinking",
