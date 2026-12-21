@@ -1,6 +1,6 @@
 {
  "_uitleg": "Mappen die gidsen.mjs beheert (gidsen, /guides/, aliassen). Niet met de hand aanpassen.",
- "bijgewerkt": "2026-12-19T22:31:01.711Z",
+ "bijgewerkt": "2026-12-21T03:30:43.626Z",
  "mappen": [
   "2x2",
   "3d-printer",
@@ -30,6 +30,7 @@
   "chess",
   "chess-beginners",
   "chills",
+  "click-tongue",
   "console-sales",
   "consoles",
   "contactless",
@@ -121,6 +122,7 @@
   "pulse",
   "pyramids",
   "pyramids-built",
+  "radiator-cold-bottom",
   "radiator-not-heating",
   "repressurise-boiler",
   "reset-breaker",
@@ -148,6 +150,7 @@
   "tie-shoes",
   "tire",
   "toilet-running",
+  "tongue-click",
   "tripped-breaker",
   "unclog",
   "unclog-drain",

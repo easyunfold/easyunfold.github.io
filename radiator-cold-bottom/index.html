@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Radiator Cold at the Bottom: Sludge Check &amp; Flush Guide (Checklist + Turns Log) · Easy Unfold</title>
+<meta name="description" content="Radiator hot at the top but cold at the bottom? Bleeding won't fix it: it's sludge. Free feel-test to tell air from sludge from a stuck valve, a lockshield turns log, a tick-off checklist to flush one radiator yourself, and when to call a heating engineer. Printable.">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0A0A0A;--paper:#F2F2EE;--volt:#D4FF00;--red:#FF5A4E;--card:#141414;--line:#2a2a2a;--mute:#b9bab0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink);color:var(--paper);font-family:Inter,system-ui,sans-serif;line-height:1.55}
+main{max-width:880px;margin:0 auto;padding:28px 16px 64px}
+a{color:var(--volt)}
+.top{display:flex;align-items:center;gap:10px;font:700 13px 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--volt);text-decoration:none}
+h1,h2{font-family:Archivo,sans-serif;font-weight:900;line-height:.98;letter-spacing:-.01em}
+h1{font-size:clamp(36px,8vw,64px);margin:22px 0 14px}
+h1 span,h2 span{color:var(--volt)}
+h2{font-size:clamp(28px,5vw,40px);margin:56px 0 14px}
+h3{font-family:Archivo,sans-serif;font-weight:900;font-size:24px;margin:0 0 8px;line-height:1.05}
+.lead{font-size:19px;color:#d9dad2;max-width:680px}
+.video{position:relative;padding-top:56.25%;margin:26px 0 8px;border-radius:14px;overflow:hidden;background:#111;border:1px solid var(--line)}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.toc a{font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;padding:8px 12px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--paper)}
+.answer{margin:30px 0 0;padding:22px 24px;border-left:4px solid var(--volt);background:var(--card);border-radius:0 14px 14px 0}
+.box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;margin-top:16px;min-width:0}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end}
+.row label{display:flex;flex-direction:column;gap:6px;font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);flex:1 1 150px;min-width:0}
+input[type=number],select{min-width:0;width:100%;font:600 18px Inter,sans-serif;padding:10px 12px;border-radius:10px;border:1px solid #444;background:#0d0d0d;color:var(--paper)}
+.out{margin-top:16px;padding:16px;border-radius:12px;background:#0d0d0d;border:1px solid #333;min-height:70px}
+.big{font:900 54px Archivo,sans-serif;color:var(--volt);line-height:1}
+.scale{position:relative;height:16px;border-radius:9px;background:#2a2f28;margin:26px 0 30px}
+.scale i{position:absolute;top:0;height:100%;border-radius:9px;background:var(--volt);opacity:.55}
+.scale b{position:absolute;top:-10px;width:4px;height:36px;background:var(--paper);border-radius:2px}
+.scale span{position:absolute;top:24px;font:700 11px 'JetBrains Mono',monospace;color:var(--mute);transform:translateX(-50%)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:16px}
+.grid .box{margin:0}
+.blocks{display:flex;align-items:flex-end;gap:4px;height:120px;margin-top:14px}
+.blocks div{border-radius:6px 6px 0 0;font:700 11px 'JetBrains Mono',monospace;color:var(--ink);display:flex;align-items:flex-start;justify-content:center;padding-top:4px;min-width:0}
+.weeks{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-top:14px}
+.weeks label{display:flex;gap:10px;align-items:center;background:#0d0d0d;border:1px solid var(--line);border-radius:10px;padding:10px 12px;cursor:pointer;font-size:15px}
+.weeks input{width:22px;height:22px;accent-color:var(--volt);flex:0 0 22px}
+.weeks input:checked+span{opacity:.5;text-decoration:line-through}
+.bar{height:8px;background:#222;border-radius:9px;margin-top:12px;overflow:hidden}.bar i{display:block;height:100%;background:var(--volt);width:0}
+button{font:700 13px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;background:transparent;color:var(--paper);border:1px solid #444;border-radius:999px;padding:10px 14px;cursor:pointer;margin:6px 6px 0 0}
+button:hover{border-color:var(--volt);color:var(--volt)}
+.warn{border:2px solid var(--red);border-radius:14px;padding:16px 18px;margin-top:16px;background:#1d0e0d}
+.warn b{color:var(--red)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+.tw{overflow-x:auto}
+td,th{text-align:left;padding:10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+svg.tr{width:100%;height:auto;margin-top:12px;border-radius:12px;background:#0d0d0d;border:1px solid #333}
+footer{margin-top:60px;color:var(--mute);font-size:14px}
+footer li{margin-bottom:6px;overflow-wrap:anywhere}
+@media print{
+  body{background:#fff;color:#000} .video,.toc,button,.noprint{display:none!important}
+  .box,.answer,.weeks label{background:#fff;border-color:#999;color:#000} .lead{color:#333}
+  h1 span,h2 span,a,.big{color:#000} .warn{background:#fff} .out{background:#fff;color:#000;border-color:#999}
+  input[type=number],select{background:#fff;color:#000} h2{margin-top:28px} .box{page-break-inside:avoid} footer,footer a{color:#222!important}
+  .blocks div{border:1px solid #000}
+}
+
+.row input,.row select{min-width:0;width:100%;box-sizing:border-box}
+.grid .box,.mf .box{min-width:0}
+.big{font:900 56px Archivo,sans-serif;color:var(--volt);line-height:1}
+.steps{padding-left:0}
+.steps li{list-style:none;margin:10px 0;display:flex;gap:12px;align-items:flex-start}
+.steps input{transform:scale(1.4);margin-top:5px;flex:0 0 auto}
+.steps b{color:var(--volt)}
+.steps .done{opacity:.55;text-decoration:line-through}
+.mf{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:16px}
+.mf .box{margin:0}.mf .m{color:var(--red);font-weight:700}
+.starwrap{display:flex;gap:20px;flex-wrap:wrap;align-items:center}
+.starwrap svg{width:260px;max-width:100%;height:auto}
+.card{border:2px dashed #8E9B88;border-radius:14px;padding:18px;margin-top:16px}
+.card ol{margin:8px 0 0 18px;padding:0}.card li{margin:4px 0}
+.printonly{display:none}
+@media print{.noprint,.video{display:none!important}.printonly{display:block!important}.card{border-color:#444;break-inside:avoid}.box{break-inside:avoid}.steps input{transform:none}.big{color:#222!important}}
+
+.aps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:8px;margin-top:10px}
+.ap{display:flex;gap:10px;align-items:center;border:1px solid #3c4a36;border-radius:10px;padding:10px 12px;min-width:0}
+.ap i{margin-left:auto;font-style:normal;color:#8E9B88;font-family:'JetBrains Mono',monospace;font-size:12px;white-space:nowrap}
+.bar{height:26px;border-radius:8px;background:#141a12;border:1px solid #3c4a36;position:relative;overflow:hidden;margin-top:14px}
+.bar b{position:absolute;left:0;top:0;bottom:0;background:var(--volt)}
+.bar s{position:absolute;top:-4px;bottom:-4px;width:3px;background:#F2F2EE}
+.q{margin:10px 0}.q button{margin:4px 6px 4px 0}
+@media print{.bar b{background:#888!important}}
+
+.ck{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.ck input{width:22px;height:22px;accent-color:#D4FF00;flex:0 0 auto;margin-top:2px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center} .row input,.row select{min-width:0;width:170px;padding:10px;border-radius:8px;border:2px solid #2a2a2a;background:#141414;color:inherit;font:600 18px Inter,sans-serif}
+.out{margin-top:12px;font-size:18px;line-height:1.5} .out b{color:#D4FF00}
+table{width:100%;border-collapse:collapse} td{padding:10px;border-bottom:1px solid var(--line);vertical-align:top} th{text-align:left;padding:10px;font:700 13px 'JetBrains Mono',monospace;letter-spacing:1px;color:#D4FF00;border-bottom:2px solid #2a2a2a}
+.tw{overflow-x:auto} small{opacity:.75}
+.cheat{border:2px solid #D4FF00;border-radius:14px;padding:16px}
+@media print{body{background:#fff;color:#000} .box,.answer,.out,.cheat{background:#fff;color:#000;border-color:#999} .out b,th{color:#000} a{color:#000} .video,.toc,button{display:none} h1 span,h2 span{color:#000} input,select{background:#fff!important;color:#000!important;border:1px solid #999!important} .cheat,tr{break-inside:avoid}}
+input[type=number],input[type=text],select{width:100%;min-width:0;box-sizing:border-box;font:inherit;padding:12px;border-radius:10px;background:#141716;color:#F2F2EE;border:2px solid #3b4436;margin-top:6px} .row{display:flex;gap:14px;flex-wrap:wrap} .row>div{flex:1 1 200px;min-width:0} .row label{display:block} .row select{width:100%!important} main,li,p,a,td{overflow-wrap:anywhere;word-break:break-word} main{max-width:100%;overflow-x:hidden} h1{overflow-wrap:break-word} th{overflow-wrap:normal!important;word-break:normal!important} .note{font-size:15px;opacity:.8;margin-top:12px} .verdict{margin-top:12px;padding:14px;border-left:4px solid #D4FF00;background:#0d0d0d;border-radius:0 12px 12px 0} .verdict.red{border-color:#FF3B30} .verdict p{margin:8px 0 0} .grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px} .grid2 .box{margin:0} .log{table-layout:fixed} .log th:nth-child(1){width:38%} .log th:nth-child(2){width:20%} .log td{padding:4px} .log input{margin:0;padding:8px} .cheat+.cheat{margin-top:14px} .lead2{opacity:.85} @media (max-width:480px){table td{font-size:15px;padding:8px} .grid2{grid-template-columns:1fr} .log td{padding:3px} .log input{padding:6px;font-size:15px}} @media print{p,td,li{hyphens:manual!important} .box,.cheat,table{break-inside:auto!important} h2{break-after:avoid} h2:not(.pagebreak){break-before:auto!important} button,.noprint{display:none!important} .top{color:#222!important} label{color:#222!important} body{font-size:12px} li{line-height:1.3} .cheat{margin-top:6px!important} h2{margin:10px 0 6px!important} .box{margin-top:4px!important} tr,.ck,.grid2 .box{break-inside:avoid!important} h1{font-size:36px!important;margin:10px 0 6px!important} h2{font-size:20px!important} .lead{font-size:14px!important} .answer{padding:10px 14px!important;margin-top:12px} .box{padding:10px 12px!important;margin-top:6px!important} td,th{padding:5px 8px!important} main{padding:6px 12px!important} .ck{padding:1px 0} .cheat{padding:6px 14px!important} small{opacity:1;font-size:11.5px} .cheat p{margin:4px 0} .ck input{display:inline-block!important;width:16px!important;height:16px!important;accent-color:#000} .log input{display:block!important;height:22px;padding:0!important;border:0!important;border-bottom:1px solid #999!important;border-radius:0;background:#fff!important;color:#000!important} .log td{padding:3px 8px!important} .verdict{background:#fff} .tw{overflow:visible!important} .cheat{padding:10px 14px} .pagebreak{break-before:page} .box.safe{break-inside:avoid!important}}
+</style>
+</head>
+<body><main>
+<a class="top" href="https://www.youtube.com/@EasyUnfold">EASY UNFOLD · EVERYDAY PROBLEMS EXPLAINED</a>
+<h1>Radiator Cold at the Bottom: <span>Sludge Check &amp; Flush Guide</span></h1>
+<p class="lead">Feel test, turns log and a tick-off checklist. Bleeding lets air out, and air rises to the top. A radiator that is cold at the bottom has something heavier than water lying there.</p>
+
+<div class="toc"><a href="#feel">Feel test</a><a href="#log">Turns log</a><a href="#steps">Checklist</a><a href="#why">Why it happens</a><a href="#call">Call an engineer</a><a href="easy-unfold-radiator-cold-bottom-guide.pdf" download>Download PDF</a></div>
+<div class="answer"><b>The short answer:</b> hot at the top and a clearly cold band along the bottom is usually <b>sludge</b>: black, gritty rust powder lying where the hot water should flow. Cold at the <i>top</i> is air, and that one you bleed. With one or two radiators affected you can take them off the wall and wash them out yourself. If most radiators do it, the sludge is all through the system and a heating engineer cleans the whole system at once.</div>
+
+<h2 id="feel">The feel test: <span>air, sludge or valve?</span></h2>
+<div class="box"><p>Turn the heating on and give it twenty minutes. Run your hand lightly down the radiator from top to bottom. It can be hot, so go gently. A radiator is always a little cooler at the bottom, because the water gives off its heat on the way through. That is normal. Then pick your answers.</p>
+<div class="noprint"><div class="row"><div><label for="w1"><b>Where is the radiator cold?</b></label><select id="w1"><option value="">Choose…</option><option value="air">Cold at the top, warm at the bottom</option><option value="sludge">Hot at the top, a clearly cold band along the bottom or middle</option><option value="all">Cold all over</option><option value="normal">Only slightly cooler at the bottom</option></select></div>
+<div><label for="w2"><b>How many radiators do this?</b></label><select id="w2"><option value="">Choose…</option><option value="few">One or two</option><option value="most">Most of the house</option></select></div>
+<div><label for="w3"><b>Water colour when you bleed it</b></label><select id="w3"><option value="">Not checked yet</option><option value="clear">Clear</option><option value="brown">Brown</option><option value="black">Black</option></select></div></div>
+<div class="verdict" id="uit">Choose where the radiator is cold to see what it most likely is.</div></div>
+<p class="note">An indication, not a diagnosis: only a trained heating engineer can confirm the exact reason in your home. Don't assume every temperature difference across a radiator is a fault. A healthy radiator feels warm all over when the heating is on.</p></div>
+
+<h2 id="log">Lockshield <span>turns log</span></h2>
+<div class="box"><p>The lockshield is the valve hidden under a plastic cap at one bottom corner. Before you close it, count the turns, and write the number here. You open it by the same number later, so the radiator gets the same share of hot water as before. Saved in this browser only; print the page and fill it in by hand if you prefer.</p>
+<div class="tw"><table class="log"><thead><tr><th>Radiator (room)</th><th>Turns</th><th>Note</th></tr></thead><tbody><tr><td><input type="text" data-d="r1" aria-label="Radiator 1 room"></td><td class="tn"><input type="number" step="0.25" min="0" max="20" data-d="t1" aria-label="Radiator 1 lockshield turns"></td><td><input type="text" data-d="n1" aria-label="Radiator 1 note"></td></tr><tr><td><input type="text" data-d="r2" aria-label="Radiator 2 room"></td><td class="tn"><input type="number" step="0.25" min="0" max="20" data-d="t2" aria-label="Radiator 2 lockshield turns"></td><td><input type="text" data-d="n2" aria-label="Radiator 2 note"></td></tr><tr><td><input type="text" data-d="r3" aria-label="Radiator 3 room"></td><td class="tn"><input type="number" step="0.25" min="0" max="20" data-d="t3" aria-label="Radiator 3 lockshield turns"></td><td><input type="text" data-d="n3" aria-label="Radiator 3 note"></td></tr><tr><td><input type="text" data-d="r4" aria-label="Radiator 4 room"></td><td class="tn"><input type="number" step="0.25" min="0" max="20" data-d="t4" aria-label="Radiator 4 lockshield turns"></td><td><input type="text" data-d="n4" aria-label="Radiator 4 note"></td></tr><tr><td><input type="text" data-d="r5" aria-label="Radiator 5 room"></td><td class="tn"><input type="number" step="0.25" min="0" max="20" data-d="t5" aria-label="Radiator 5 lockshield turns"></td><td><input type="text" data-d="n5" aria-label="Radiator 5 note"></td></tr><tr><td><input type="text" data-d="r6" aria-label="Radiator 6 room"></td><td class="tn"><input type="number" step="0.25" min="0" max="20" data-d="t6" aria-label="Radiator 6 lockshield turns"></td><td><input type="text" data-d="n6" aria-label="Radiator 6 note"></td></tr><tr><td><input type="text" data-d="r7" aria-label="Radiator 7 room"></td><td class="tn"><input type="number" step="0.25" min="0" max="20" data-d="t7" aria-label="Radiator 7 lockshield turns"></td><td><input type="text" data-d="n7" aria-label="Radiator 7 note"></td></tr><tr><td><input type="text" data-d="r8" aria-label="Radiator 8 room"></td><td class="tn"><input type="number" step="0.25" min="0" max="20" data-d="t8" aria-label="Radiator 8 lockshield turns"></td><td><input type="text" data-d="n8" aria-label="Radiator 8 note"></td></tr></tbody></table></div>
+<p class="noprint" style="margin-top:10px"><button onclick="clearD()">Clear log</button></p></div>
+
+<h2 id="steps" class="pagebreak">Flush one radiator: <span>tick it off</span></h2>
+<div class="cheat"><p><b>What you need</b></p><label class="ck"><input type="checkbox" data-k="g0"> <span>Adjustable spanner</span></label><label class="ck"><input type="checkbox" data-k="g1"> <span>Radiator key (for the bleed valve)</span></label><label class="ck"><input type="checkbox" data-k="g2"> <span>Old towels</span></label><label class="ck"><input type="checkbox" data-k="g3"> <span>Shallow tray</span></label><label class="ck"><input type="checkbox" data-k="g4"> <span>Garden hose</span></label></div>
+<div class="cheat"><p><b>Steps, in order</b></p><label class="ck"><input type="checkbox" data-k="s0"> <span><b>1. Heating off, everything cool</b><br><small>Turn the heating off and let it cool down. Hot system water can scald.</small></span></label><label class="ck"><input type="checkbox" data-k="s1"> <span><b>2. Close the thermostatic valve (TRV)</b><br><small>The one with numbers on its head. Turn it by hand, all the way to off.</small></span></label><label class="ck"><input type="checkbox" data-k="s2"> <span><b>3. Lockshield: cap off, close it, count the turns</b><br><small>Pull off the plastic cap and close the valve with the spanner. Write the number of turns in the log above.</small></span></label><label class="ck"><input type="checkbox" data-k="s3"> <span><b>4. Towels and tray under one valve</b><br><small>Pick one end. The water is black and it stains floors.</small></span></label><label class="ck"><input type="checkbox" data-k="s4"> <span><b>5. Loosen the big nut about one turn</b><br><small>The nut between the valve and the radiator. Water starts running into the tray.</small></span></label><label class="ck"><input type="checkbox" data-k="s5"> <span><b>6. Open the bleed valve</b><br><small>With the radiator key, at the top corner. Air gets in, so it drains faster.</small></span></label><label class="ck"><input type="checkbox" data-k="s6"> <span><b>7. Empty the tray before it overflows</b><br><small>Keep doing that until the water stops.</small></span></label><label class="ck"><input type="checkbox" data-k="s7"> <span><b>8. Undo the lockshield nut, then the TRV-side nut</b><br><small>A little more water comes out at the second end: keep the tray close.</small></span></label><label class="ck"><input type="checkbox" data-k="s8"> <span><b>9. Lift the radiator off its brackets</b><br><small>Keep it level: there is still water inside. Radiators can be heavy, so ask for help.</small></span></label><label class="ck"><input type="checkbox" data-k="s9"> <span><b>10. Outside: hose into a bottom opening</b><br><small>Turn the water on. Black water pours out of the other end.</small></span></label><label class="ck"><input type="checkbox" data-k="s10"> <span><b>11. Swap ends and flush again</b><br><small>Keep going until the water runs clear.</small></span></label><label class="ck"><input type="checkbox" data-k="s11"> <span><b>12. Hang it back up and tighten both nuts</b><br><small>Back on its brackets.</small></span></label><label class="ck"><input type="checkbox" data-k="s12"> <span><b>13. Open the lockshield by the same number of turns</b><br><small>Use your log. Same turns, same share of hot water as before.</small></span></label><label class="ck"><input type="checkbox" data-k="s13"> <span><b>14. Open the TRV, then bleed the radiator</b><br><small>It is full of air now. Bleed until water comes out.</small></span></label><label class="ck"><input type="checkbox" data-k="s14"> <span><b>15. Top up the boiler pressure</b><br><small>You let water out, so the gauge is low. About 1 to 1.5 bar cold (see our repressurise video).</small></span></label><label class="ck"><input type="checkbox" data-k="s15"> <span><b>16. Heating on, feel the bottom again</b><br><small>Run your hand down the radiator from the top, gently.</small></span></label><p class="noprint" style="margin-top:12px"><button onclick="clearK()">Clear ticks</button></p></div>
+<div class="box safe"><p><b>Safety:</b> let everything cool first, because system water can scald. The water that comes out is black and it stains floors, so protect them with towels. Radiators can be heavy: ask for help when you lift one off its brackets. Working inside the boiler itself is not a DIY job.</p></div>
+
+<h2 id="why">Why it <span>happens</span></h2>
+<div class="box"><ul><li>Most radiators are steel. Steel, water and a little oxygen make rust, and inside a sealed heating system that rust turns into a fine black powder called <b>magnetite</b>.</li>
+<li>Magnetite is heavy, so it sinks and settles along the bottom of the radiator, like mud in a slow river. The hot water takes the easy way, across the top.</li>
+<li>Washing it out removes the sludge. It doesn't stop new sludge forming. Oxygen comes in with fresh water, so every top-up of the boiler pressure (or a small leak that makes you top up) brings in a little more.</li></ul>
+<p><b>How to keep it away:</b> a corrosion inhibitor, a liquid added to the heating water that protects the metal from rust, and a magnetic filter on the pipe that returns to the boiler. Magnetite is magnetic, so the filter pulls the black powder out of the water before it settles. A heating engineer can add both, usually at the yearly service.</p></div>
+
+<h2 id="call">When to call <span>a heating engineer</span></h2>
+<div class="box"><ul><li>Most radiators in the house are cold at the bottom: the sludge is all through the system, pipes and boiler included. A heating engineer cleans the whole system at once (a power flush).</li><li>The nuts or valves are seized, or leak after you refit the radiator.</li><li>The boiler pressure keeps dropping. Find the cause first, because every top-up brings in fresh water.</li></ul></div>
+
+<h2>Related <span>guides</span></h2>
+<div class="box"><ul><li><a href="https://easyunfold.github.io/repressurise-boiler/">How to repressurise a boiler: checklist + pressure helper</a> (every type of filling loop)</li>
+<li><a href="https://easyunfold.github.io/boiler-pressure-dropping/">Boiler pressure keeps dropping: where's the water going?</a></li>
+<li><a href="https://easyunfold.github.io/radiator-not-heating/">Radiator not heating?</a></li>
+<li><a href="https://www.youtube.com/@EasyUnfold">More explainers on the Easy Unfold channel</a></li></ul></div>
+
+<h2>Sources</h2><ul><li><a href="https://www.worcester-bosch.co.uk/radiator-cold-at-the-bottom-possible-causes-and-solutions">Worcester Bosch: Radiator cold at the bottom, possible causes and solutions</a></li><li><a href="https://www.diy.com/ideas--advice/heating--plumbing/radiators--central-heating/radiator-cold-at-the-bottom">DIY.com (B&amp;Q): Radiator cold at the bottom</a></li><li><a href="https://glow-worm.co.uk/homeowner/advice-knowledge/why-is-my-radiator-cold-at-the-bottom/">Glow-worm: Why is my radiator cold at the bottom?</a></li><li><a href="https://www.baxi.co.uk/faqs/why-is-my-radiator-cold">Baxi: Why is my radiator cold?</a></li><li><a href="https://www.baxi.co.uk/faqs/what-is-central-heating-sludge">Baxi: What is central heating sludge?</a></li><li><a href="https://www.toolstation.com/help-and-advice/how-to-guides/how-to-flush-a-radiator">Toolstation: How to flush a radiator</a></li><li><a href="https://www.toolstation.com/help-and-advice/how-to-guides/how-to-remove-radiator">Toolstation: How to remove a radiator</a></li><li><a href="https://trustedtraders.which.co.uk/articles/extend-your-boiler-s-life-with-a-magnetic-filter/">Which? Trusted Traders: Extend your boiler&#x27;s life with a magnetic filter</a></li><li><a href="https://www.ksb.com/en-fr/magazine/optimisation-opportunities/how-can-magnetite-damage-be-prevented">KSB: How can magnetite damage be prevented?</a></li><li><a href="https://iheat.co.uk/boiler-help/radiator-cold-at-the-bottom">iHeat: Radiator cold at the bottom</a></li></ul>
+
+<p>This guide is general information, not a diagnosis. Check your boiler's manual for how to top up the pressure. <a href="https://www.youtube.com/@EasyUnfold">More explainers on YouTube</a>.</p>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+function diag(){
+ const w=$('w1').value,m=$('w2').value,c=$('w3').value,box=$('uit');box.classList.remove('red');
+ if(!w){box.innerHTML='Choose where the radiator is cold to see what it most likely is.';return}
+ let s='',red=false;
+ if(w==='air'){s='<b>Air. Bleed it.</b> A cold top with a warm bottom usually points to trapped air, not sludge. Use the radiator key on the bleed valve at the top corner until water comes out, then check the boiler pressure.';}
+ else if(w==='sludge'){
+  s='<b>Most likely sludge.</b> A hot top with a clearly cold band along the bottom, often coldest in the middle, is the classic sign. Bleeding releases air, not sludge, so it will not fix this.';
+  if(c==='black')s+=' Black water when you bleed it fits: that is magnetite, the black rust powder.';
+  else if(c==='brown')s+=' Brown water means rust in the system too, which fits.';
+  else if(c==='clear')s+=' Clear bleed water does not rule sludge out, but check the other clues before you take anything off the wall.';
+  if(m==='few')s+='<p><b>One or two radiators:</b> the sludge is mostly sitting in those radiators. You can take them off the wall and wash them out yourself: use the checklist below.</p>';
+  else if(m==='most'){red=true;s+='<p><b>Most of the house:</b> the sludge is all through the system, pipes and boiler included. Washing out one radiator will not fix that. A heating engineer cleans the whole system at once (a power flush).</p>';}
+  else s+='<p>Now choose how many radiators do this: that decides the fix.</p>';
+ }
+ else if(w==='all'){s='<b>Probably a valve.</b> A radiator that is cold all over often has a thermostatic valve (TRV) or lockshield that is stuck or closed. Check both valves at the bottom corners before anything else.';if(m==='most')s+='<p>If most radiators are cold, call a heating engineer.</p>';}
+ else {s='<b>Probably normal.</b> A radiator is always a little cooler at the bottom, because the water gives off heat on the way through. Nothing to fix.';}
+ box.innerHTML=s;if(red)box.classList.add('red');
+}
+['w1','w2','w3'].forEach(i=>$(i).addEventListener('change',diag));diag();
+function store(sel,key,attr,clr){
+ const st=JSON.parse(localStorage.getItem(key)||'{}'),els=document.querySelectorAll(sel);
+ els.forEach(x=>{const k=x.dataset[attr];if(x.type==='checkbox')x.checked=!!st[k];else if(st[k]!=null)x.value=st[k];
+  x.addEventListener('input',()=>{st[k]=x.type==='checkbox'?x.checked:x.value;localStorage.setItem(key,JSON.stringify(st))})});
+ return ()=>{els.forEach(x=>{if(x.type==='checkbox')x.checked=false;else x.value=''});localStorage.setItem(key,'{}');for(const k in st)delete st[k]};
+}
+const clearK=store('.cheat .ck input','eu-rcb-check','k'),clearD=store('.log input','eu-rcb-log','d');
+</script>
+</body></html>
