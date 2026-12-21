@@ -1,6 +1,6 @@
 {
  "_uitleg": "Mappen die gidsen.mjs beheert (gidsen, /guides/, aliassen). Niet met de hand aanpassen.",
- "bijgewerkt": "2026-12-21T18:27:16.930Z",
+ "bijgewerkt": "2026-12-21T23:21:07.693Z",
  "mappen": [
   "2x2",
   "3d-printer",
@@ -146,6 +146,7 @@
   "solve-2x2",
   "stonehenge",
   "stonehenge-built",
+  "stuck-trv",
   "swallow-gum",
   "tap-to-pay",
   "tie",
@@ -156,6 +157,7 @@
   "toilet-running",
   "tongue-click",
   "tripped-breaker",
+  "trv-stuck",
   "unclog",
   "unclog-drain",
   "vagus",
