@@ -1,6 +1,6 @@
 {
  "_uitleg": "Mappen die gidsen.mjs beheert (gidsen, /guides/, aliassen). Niet met de hand aanpassen.",
- "bijgewerkt": "2026-12-21T18:25:02.560Z",
+ "bijgewerkt": "2026-12-21T18:27:16.930Z",
  "mappen": [
   "2x2",
   "3d-printer",
@@ -110,6 +110,8 @@
   "mariana",
   "mariana-trench",
   "meditate",
+  "mirror",
+  "mirror-cube",
   "phone-sales",
   "phones",
   "play-dominoes",
