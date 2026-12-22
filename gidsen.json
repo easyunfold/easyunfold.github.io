@@ -1,6 +1,6 @@
 {
  "_uitleg": "Mappen die gidsen.mjs beheert (gidsen, /guides/, aliassen). Niet met de hand aanpassen.",
- "bijgewerkt": "2026-12-22T09:09:54.816Z",
+ "bijgewerkt": "2026-12-22T11:51:52.024Z",
  "mappen": [
   "2x2",
   "3d-printer",
@@ -70,6 +70,7 @@
   "green-sahara",
   "guides",
   "gum",
+  "gurgling",
   "hand-whistle",
   "handedness-test",
   "heart-rate-variability",
@@ -129,6 +130,7 @@
   "pyramids",
   "pyramids-built",
   "radiator-cold-bottom",
+  "radiator-gurgling",
   "radiator-not-heating",
   "repressurise-boiler",
   "reset-breaker",
