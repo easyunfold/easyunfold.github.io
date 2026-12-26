@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How to Shuffle Cards: Riffle and Bridge Practice Sheet · Easy Unfold</title>
+<meta name="description" content="Learn the riffle shuffle and the bridge with a printable practice sheet: the grip, five steps, every common mistake and its fix, plus a shuffle simulator that shows why a messy riffle mixes better than a perfect one.">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0A0A0A;--paper:#F2F2EE;--volt:#D4FF00;--red:#FF5A4E;--card:#141414;--line:#2a2a2a;--mute:#b9bab0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink);color:var(--paper);font-family:Inter,system-ui,sans-serif;line-height:1.55}
+main{max-width:880px;margin:0 auto;padding:28px 16px 64px}
+a{color:var(--volt)}
+.top{display:flex;align-items:center;gap:10px;font:700 13px 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--volt);text-decoration:none}
+h1,h2{font-family:Archivo,sans-serif;font-weight:900;line-height:.98;letter-spacing:-.01em}
+h1{font-size:clamp(36px,8vw,64px);margin:22px 0 14px}
+h1 span,h2 span{color:var(--volt)}
+h2{font-size:clamp(28px,5vw,40px);margin:56px 0 14px}
+h3{font-family:Archivo,sans-serif;font-weight:900;font-size:24px;margin:0 0 8px;line-height:1.05}
+.lead{font-size:19px;color:#d9dad2;max-width:680px}
+.video{position:relative;padding-top:56.25%;margin:26px 0 8px;border-radius:14px;overflow:hidden;background:#111;border:1px solid var(--line)}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.toc a{font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;padding:8px 12px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--paper)}
+.answer{margin:30px 0 0;padding:22px 24px;border-left:4px solid var(--volt);background:var(--card);border-radius:0 14px 14px 0}
+.box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;margin-top:16px;min-width:0}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end}
+.row label{display:flex;flex-direction:column;gap:6px;font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);flex:1 1 150px;min-width:0}
+input[type=number],select{min-width:0;width:100%;font:600 18px Inter,sans-serif;padding:10px 12px;border-radius:10px;border:1px solid #444;background:#0d0d0d;color:var(--paper)}
+.out{margin-top:16px;padding:16px;border-radius:12px;background:#0d0d0d;border:1px solid #333;min-height:70px}
+.big{font:900 54px Archivo,sans-serif;color:var(--volt);line-height:1}
+.scale{position:relative;height:16px;border-radius:9px;background:#2a2f28;margin:26px 0 30px}
+.scale i{position:absolute;top:0;height:100%;border-radius:9px;background:var(--volt);opacity:.55}
+.scale b{position:absolute;top:-10px;width:4px;height:36px;background:var(--paper);border-radius:2px}
+.scale span{position:absolute;top:24px;font:700 11px 'JetBrains Mono',monospace;color:var(--mute);transform:translateX(-50%)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:16px}
+.grid .box{margin:0}
+.blocks{display:flex;align-items:flex-end;gap:4px;height:120px;margin-top:14px}
+.blocks div{border-radius:6px 6px 0 0;font:700 11px 'JetBrains Mono',monospace;color:var(--ink);display:flex;align-items:flex-start;justify-content:center;padding-top:4px;min-width:0}
+.weeks{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-top:14px}
+.weeks label{display:flex;gap:10px;align-items:center;background:#0d0d0d;border:1px solid var(--line);border-radius:10px;padding:10px 12px;cursor:pointer;font-size:15px}
+.weeks input{width:22px;height:22px;accent-color:var(--volt);flex:0 0 22px}
+.weeks input:checked+span{opacity:.5;text-decoration:line-through}
+.bar{height:8px;background:#222;border-radius:9px;margin-top:12px;overflow:hidden}.bar i{display:block;height:100%;background:var(--volt);width:0}
+button{font:700 13px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;background:transparent;color:var(--paper);border:1px solid #444;border-radius:999px;padding:10px 14px;cursor:pointer;margin:6px 6px 0 0}
+button:hover{border-color:var(--volt);color:var(--volt)}
+.warn{border:2px solid var(--red);border-radius:14px;padding:16px 18px;margin-top:16px;background:#1d0e0d}
+.warn b{color:var(--red)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+.tw{overflow-x:auto}
+td,th{text-align:left;padding:10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+svg.tr{width:100%;height:auto;margin-top:12px;border-radius:12px;background:#0d0d0d;border:1px solid #333}
+footer{margin-top:60px;color:var(--mute);font-size:14px}
+footer li{margin-bottom:6px;overflow-wrap:anywhere}
+@media print{
+  body{background:#fff;color:#000} .video,.toc,button,.noprint{display:none!important}
+  .box,.answer,.weeks label{background:#fff;border-color:#999;color:#000} .lead{color:#333}
+  h1 span,h2 span,a,.big{color:#000} .warn{background:#fff} .out{background:#fff;color:#000;border-color:#999}
+  input[type=number],select{background:#fff;color:#000} h2{margin-top:28px} .box{page-break-inside:avoid} footer,footer a{color:#222!important}
+  .blocks div{border:1px solid #000}
+}
+
+.row input,.row select{min-width:0;width:100%;box-sizing:border-box}
+.grid .box,.mf .box{min-width:0}
+.big{font:900 56px Archivo,sans-serif;color:var(--volt);line-height:1}
+.steps{padding-left:0}
+.steps li{list-style:none;margin:10px 0;display:flex;gap:12px;align-items:flex-start}
+.steps input{transform:scale(1.4);margin-top:5px;flex:0 0 auto}
+.steps b{color:var(--volt)}
+.steps .done{opacity:.55;text-decoration:line-through}
+.mf{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:16px}
+.mf .box{margin:0}.mf .m{color:var(--red);font-weight:700}
+.starwrap{display:flex;gap:20px;flex-wrap:wrap;align-items:center}
+.starwrap svg{width:260px;max-width:100%;height:auto}
+.card{border:2px dashed #8E9B88;border-radius:14px;padding:18px;margin-top:16px}
+.card ol{margin:8px 0 0 18px;padding:0}.card li{margin:4px 0}
+.printonly{display:none}
+@media print{.noprint,.video{display:none!important}.printonly{display:block!important}.card{border-color:#444;break-inside:avoid}.box{break-inside:avoid}.steps input{transform:none}.big{color:#222!important}}
+
+.aps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:8px;margin-top:10px}
+.ap{display:flex;gap:10px;align-items:center;border:1px solid #3c4a36;border-radius:10px;padding:10px 12px;min-width:0}
+.ap i{margin-left:auto;font-style:normal;color:#8E9B88;font-family:'JetBrains Mono',monospace;font-size:12px;white-space:nowrap}
+.bar{height:26px;border-radius:8px;background:#141a12;border:1px solid #3c4a36;position:relative;overflow:hidden;margin-top:14px}
+.bar b{position:absolute;left:0;top:0;bottom:0;background:var(--volt)}
+.bar s{position:absolute;top:-4px;bottom:-4px;width:3px;background:#F2F2EE}
+.q{margin:10px 0}.q button{margin:4px 6px 4px 0}
+@media print{.bar b{background:#888!important}}
+
+.ck{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.ck input{width:22px;height:22px;accent-color:#D4FF00;flex:0 0 auto;margin-top:2px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center} .row input,.row select{min-width:0;width:170px;padding:10px;border-radius:8px;border:2px solid #2a2a2a;background:#141414;color:inherit;font:600 18px Inter,sans-serif}
+.out{margin-top:12px;font-size:18px;line-height:1.5} .out b{color:#D4FF00}
+table{width:100%;border-collapse:collapse} td{padding:10px;border-bottom:1px solid var(--line);vertical-align:top} th{text-align:left;padding:10px;font:700 13px 'JetBrains Mono',monospace;letter-spacing:1px;color:#D4FF00;border-bottom:2px solid #2a2a2a}
+.tw{overflow-x:auto} small{opacity:.75}
+.cheat{border:2px solid #D4FF00;border-radius:14px;padding:16px}
+@media print{body{background:#fff;color:#000} .box,.answer,.out,.cheat{background:#fff;color:#000;border-color:#999} .out b,th{color:#000} a{color:#000} .video,.toc,button{display:none} h1 span,h2 span{color:#000} input,select{background:#fff!important;color:#000!important;border:1px solid #999!important} .cheat,tr{break-inside:avoid}}
+li,p{overflow-wrap:anywhere} .lt{font-family:JetBrains Mono,monospace;font-size:20px;color:#D4FF00} .ah{display:flex;gap:16px;align-items:center;flex-wrap:wrap} .ah h3{margin:0} .st{margin:2px 0 0;opacity:.7} .num{font:900 54px Archivo,sans-serif;color:#D4FF00;line-height:1} .shape{font:700 15px JetBrains Mono,monospace;letter-spacing:.08em;color:#D4FF00;margin:14px 0 8px} .chips{display:flex;flex-wrap:wrap;gap:8px} .ch{font:700 22px JetBrains Mono,monospace;padding:6px 12px;border-radius:8px;background:#D4FF00;color:#0A0A0A} .wd{opacity:.85;font-size:15px} .mv{border-left:3px solid #D4FF00;padding-left:12px} .tw{overflow-x:auto} .fk{font:700 26px JetBrains Mono,monospace;min-height:1.4em;margin:12px 0} .cnt{display:flex;gap:10px;align-items:center;flex-wrap:wrap} .keuze button{min-width:0} .ant{margin-top:14px;font-size:18px;line-height:1.5} .ant b{color:#D4FF00} html,body{max-width:100%} .ah>div{min-width:0} h3{overflow-wrap:anywhere} @media print{.box,table,tr{break-inside:auto!important} .alg,tr{break-inside:avoid!important} h2{break-after:avoid} button,.noprint{display:none!important} .lt,.num,.shape,.top,.ant b{color:#000!important} .ch{background:#fff;border:2px solid #000} body{font-size:14px} main{padding-top:0} .box{padding:14px 18px!important;margin:10px 0!important} h2{margin:18px 0 8px!important;font-size:26px!important} h1{font-size:34px!important} .lead{font-size:15px!important} .num{font-size:40px} .ch{font-size:18px;padding:4px 10px} p{margin:6px 0} .mist,.tests{break-inside:avoid!important}}
+ h1{text-wrap:balance} .mist tr:last-child td{border-bottom:none} .tk{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0} .tk button{min-width:0}
+.dek{display:flex;height:84px;border-radius:8px;overflow:hidden;margin:12px 0} .dek i{flex:1} .chk label{display:flex;gap:12px;padding:9px 0;align-items:flex-start} .chk input{width:22px;height:22px;flex:none;accent-color:#D4FF00}
+@page{margin:9mm 12mm} @media print{.box{break-inside:avoid!important} .slot{display:none!important} .st{margin:0!important} .ah h3{font-size:18px!important} h2{margin:10px 0 6px!important;font-size:22px!important} .lead{margin:6px 0!important} .answer{margin:8px 0!important;padding:4px 14px!important} .alleenprint{display:inline!important} .chk,.mist{break-inside:avoid!important} main{max-width:none!important} body{font-size:13px!important} .box{padding:9px 16px!important;margin:7px 0!important} ol,ul{margin:4px 0!important} li{margin:2px 0!important} .chk label{padding:4px 0!important} .toc{display:none} h1{font-size:30px!important} .num{font-size:32px!important} .dek{height:46px!important} .chk input{appearance:none;border:2px solid #000;border-radius:4px}}
+</style></head><body><main>
+<a class="top" href="https://www.youtube.com/@EasyUnfold">EASY UNFOLD · HANDY SKILLS</a>
+<h1>How to shuffle cards: <span>riffle and bridge</span></h1>
+<p class="lead">A playing card is a spring. You bend it, and then you let it go. Your thumb does not throw the cards, it is a gate that lets them out one by one. Every step on this sheet comes back to that.</p>
+
+<div class="toc"><a href="#steps">The 5 steps</a><a href="#fix">What went wrong?</a><a href="#plan">Practice plan</a><a href="#sim">Shuffle simulator</a><a href="#many">How many times?</a><a href= + PDF +  download>Download PDF</a></div>
+<div class="answer"><b>In one line:</b> split the deck, press a knuckle into the middle while your thumbs lift the inner ends, ease your thumbs back slowly, then bend the deck the other way and let it fall flat.</div>
+<h2 id="steps">The 5 <span>steps</span></h2>
+<div class="box alg"><div class="ah"><b class="num">1</b><div><h3>Split</h3><p class="st">Two even halves</p></div></div><ol><li>Hold the deck by its short ends and lift off about half.</li><li>Lay both halves face down, short ends facing each other, a gap of two thumbs between them.</li><li>Tap the edges straight. A crooked half jams later.</li></ol></div>
+<div class="box alg"><div class="ah"><b class="num">2</b><div><h3>Grip</h3><p class="st">The same with both hands, like a mirror image</p></div></div><ol><li><b>Thumb:</b> on the inner short end.</li><li><b>Middle, ring and little finger:</b> on the outer short end.</li><li><b>Index finger:</b> curled, knuckle on top of the cards, in the middle.</li></ol></div>
+<div class="box alg"><div class="ah"><b class="num">3</b><div><h3>Bend</h3><p class="st">Load the springs</p></div></div><ol><li>Press down gently with the knuckle and lift the inner end with your thumb.</li><li>Stop when the inner end is about two fingers high. Each half curves like a shallow bowl.</li></ol></div>
+<div class="box alg"><div class="ah"><b class="num">4</b><div><h3>Riffle</h3><p class="st">Open the gate</p></div></div><ol><li>Bring the halves together until the raised ends almost touch.</li><li>Ease both thumbs back, slowly and at the same time.</li><li>The ends should overlap by about the width of your thumb.</li></ol></div>
+<div class="box alg"><div class="ah"><b class="num">5</b><div><h3>Bridge</h3><p class="st">The same spring, bent the other way</p></div></div><ol><li>Lay both thumbs on top, right where the cards overlap.</li><li>Slide your fingers under the outer ends and lift the deck just off the table.</li><li>Squeeze the outer ends toward each other until the middle rises into an arch.</li><li>Relax your fingers slowly. Keep your thumbs in place until the cards lie flat.</li><li>Push the ends in and tap the edges.</li></ol></div>
+<h2 id="fix">What went <span>wrong?</span></h2><div class="box tw mist"><table><tr><td><b>A thick clump drops at once</b></td><td>Your thumb is jumping off the edge. Slide it back slowly, as if you are flipping through a book.</td></tr><tr><td><b>The halves won&#x27;t slide together</b></td><td>They usually overlap too much, so the cards rub against each other. Pull them apart until only the ends overlap, about a thumb&#x27;s width.</td></tr><tr><td><b>The bridge bursts open</b></td><td>Your thumbs came off the top. Keep them there until the last card has dropped, and bend a little less.</td></tr><tr><td><b>Cards shoot across the table</b></td><td>You are bending too far. Raise the inner ends about two fingers high, no more.</td></tr><tr><td><b>The cards barely move</b></td><td>There is not enough bend. Press the knuckle down into the middle while your thumb lifts the inner end.</td></tr><tr><td><b>Nothing falls one by one</b></td><td>Old, sticky cards cling to each other. Try another deck.</td></tr></table></div>
+<h2 id="plan">Practice <span>plan</span></h2><div class="box chk"><p>Move on when a line feels easy. There is no need to rush: speed comes by itself.</p>
+<label><input type="checkbox"><span><b>One card.</b> Bend it, let one end go, watch it snap flat. 10 times.</span></label>
+<label><input type="checkbox"><span><b>One half, strong hand.</b> Let the cards run off your thumb in a steady stream. 10 times.</span></label>
+<label><input type="checkbox"><span><b>One half, other hand.</b> The same, until it sounds just as even. 10 times.</span></label>
+<label><input type="checkbox"><span><b>Both halves.</b> Riffle them together, then simply push the deck closed. 10 times.</span></label>
+<label><input type="checkbox"><span><b>Bridge without the riffle.</b> Push two halves into each other by hand, then only practice the arch and the release. 10 times.</span></label>
+<label><input type="checkbox"><span><b>Everything in one go.</b> Seven full shuffles in a row without dropping a card.</span></label></div>
+<h2 id="sim">Shuffle <span>simulator</span></h2><div class="box"><p>Each stripe is a card, light to dark in the order of a sorted deck. <span class="noprint">Try eight perfect riffles, and then eight messy ones.</span><span class="alleenprint" style="display:none">Try it yourself at easyunfold.github.io/shuffle-cards</span></p>
+<div class="dek" id="dek"></div><p id="stand" class="shape"></p>
+<div class="tk noprint"><button onclick="riffle(1)">Perfect riffle</button><button onclick="riffle(0)">Messy riffle</button><button onclick="nul()">Sort the deck</button></div>
+<p class="mv">A perfect riffle drops exactly one card from each half in turn. With the top card staying on top, eight of them bring all 52 cards back to where they started. Nothing was left to chance. A messy riffle drops random little clumps, and that is what mixes.</p></div>
+<h2 id="many">How many <span>times?</span></h2><div class="box"><p><b>About seven riffles</b> are enough to mix 52 cards well. That comes from a 1992 paper by the mathematicians Dave Bayer and Persi Diaconis. More riffles add very little.</p><p>For a relaxed game at home, fewer is fine. The overhand shuffle, where you drop small packets from one hand into the other, needs thousands of rounds to mix as well.</p></div>
+<h2>Sources</h2><ul><li><a href="https://www.stat.berkeley.edu/~aldous/157/Papers/bayer_diaconis.pdf">Bayer &amp; Diaconis (1992), Trailing the dovetail shuffle to its lair, Annals of Applied Probability 2(2), 294-313 (seven riffles for 52 cards)</a></li><li><a href="https://math.hmc.edu/funfacts/seven-shuffles/">Harvey Mudd College, Math Fun Facts: Seven Shuffles (riffle against overhand)</a></li><li><a href="https://en.wikipedia.org/wiki/Faro_shuffle">Wikipedia: Faro shuffle (eight perfect out-shuffles restore a 52-card deck)</a></li><li><a href="https://en.wikipedia.org/wiki/Shuffling">Wikipedia: Shuffling (riffle, bridge and overhand)</a></li></ul>
+<p class="slot">The hands and cards in the video are 3D animations. Ready to play? <a href="https://www.youtube.com/@EasyUnfold">See our solitaire video on YouTube</a>.</p>
+</main><script>
+const N=52;let d=[],n=0,soort='';const el=document.getElementById('dek');
+function toon(){el.innerHTML=d.map(c=>`<i style="background:hsl(${74-c*.6} ${95-c*.5}% ${88-c*1.45}%)"></i>`).join('');
+const op=d.every((c,i)=>c===i);document.getElementById('stand').textContent=n?`${n} RIFFLE${n>1?'S':''}${op?' · BACK IN THE STARTING ORDER':''}`:'SORTED DECK'}
+function riffle(p){let k=26;if(!p){k=0;for(let i=0;i<N;i++)k+=Math.random()<.5}
+let a=d.slice(0,k),b=d.slice(k),u=[];if(p){for(let i=0;i<26;i++)u.push(a[i],b[i])}else{while(a.length||b.length)u.push(Math.random()*(a.length+b.length)<a.length?a.shift():b.shift())}
+d=u;n++;toon()}
+function nul(){d=[...Array(N).keys()];n=0;toon()}nul();
+document.querySelectorAll('.chk input').forEach((x,i)=>{const K='eu-shuffle-'+i;try{x.checked=localStorage.getItem(K)==='1';x.onchange=()=>localStorage.setItem(K,x.checked?'1':'0')}catch(e){}});
+</script></body></html>
