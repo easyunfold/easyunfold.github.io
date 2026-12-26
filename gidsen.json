@@ -1,6 +1,6 @@
 {
  "_uitleg": "Mappen die gidsen.mjs beheert (gidsen, /guides/, aliassen). Niet met de hand aanpassen.",
- "bijgewerkt": "2026-12-26T19:20:00.290Z",
+ "bijgewerkt": "2026-12-26T19:35:00.830Z",
  "mappen": [
   "2x2",
   "3d-printer",
@@ -71,6 +71,8 @@
   "grand-canyon",
   "grand-canyon-formed",
   "green-sahara",
+  "greenland",
+  "greenland-ice",
   "guides",
   "gum",
   "gurgling",
@@ -174,6 +176,7 @@
   "twisted-corner",
   "unclog",
   "unclog-drain",
+  "under-greenland",
   "vagus",
   "vagus-nerve",
   "vagus-nerve-guide",
