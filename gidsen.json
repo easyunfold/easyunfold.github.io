@@ -1,6 +1,6 @@
 {
  "_uitleg": "Mappen die gidsen.mjs beheert (gidsen, /guides/, aliassen). Niet met de hand aanpassen.",
- "bijgewerkt": "2026-12-28T12:22:59.399Z",
+ "bijgewerkt": "2026-12-28T19:33:34.246Z",
  "mappen": [
   "2x2",
   "3d-printer",
@@ -146,6 +146,7 @@
   "resting-heart-rate",
   "resting-heart-rate-calculator",
   "rhr",
+  "rock-paper-scissors",
   "rubiks",
   "rubiks-algorithms",
   "rubiks-cube",
