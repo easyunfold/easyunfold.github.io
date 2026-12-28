@@ -1,6 +1,6 @@
 {
  "_uitleg": "Mappen die gidsen.mjs beheert (gidsen, /guides/, aliassen). Niet met de hand aanpassen.",
- "bijgewerkt": "2026-12-28T11:12:24.000Z",
+ "bijgewerkt": "2026-12-28T11:45:54.411Z",
  "mappen": [
   "2x2",
   "3d-printer",
@@ -13,6 +13,7 @@
   "atlantis-real",
   "bats",
   "bats-blind",
+  "black-hole-fall",
   "blind-as-a-bat",
   "blood-pressure-numbers",
   "boiler-pressure",

@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Black Hole Calculator: What Happens If You Fall In? · Easy Unfold</title>
+<meta name="description" content="Pick a black hole and see how wide it is, whether you'd cross the edge in one piece, and how long the fall to the center takes. Free one-page PDF.">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0A0A0A;--paper:#F2F2EE;--volt:#D4FF00;--red:#FF5A4E;--card:#141414;--line:#2a2a2a;--mute:#b9bab0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink);color:var(--paper);font-family:Inter,system-ui,sans-serif;line-height:1.55}
+main{max-width:880px;margin:0 auto;padding:28px 16px 64px}
+a{color:var(--volt)}
+.top{display:flex;align-items:center;gap:10px;font:700 13px 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--volt);text-decoration:none}
+h1,h2{font-family:Archivo,sans-serif;font-weight:900;line-height:.98;letter-spacing:-.01em}
+h1{font-size:clamp(36px,8vw,64px);margin:22px 0 14px}
+h1 span,h2 span{color:var(--volt)}
+h2{font-size:clamp(28px,5vw,40px);margin:56px 0 14px}
+h3{font-family:Archivo,sans-serif;font-weight:900;font-size:24px;margin:0 0 8px;line-height:1.05}
+.lead{font-size:19px;color:#d9dad2;max-width:680px}
+.video{position:relative;padding-top:56.25%;margin:26px 0 8px;border-radius:14px;overflow:hidden;background:#111;border:1px solid var(--line)}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.toc a{font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;padding:8px 12px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--paper)}
+.answer{margin:30px 0 0;padding:22px 24px;border-left:4px solid var(--volt);background:var(--card);border-radius:0 14px 14px 0}
+.box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;margin-top:16px;min-width:0}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end}
+.row label{display:flex;flex-direction:column;gap:6px;font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);flex:1 1 150px;min-width:0}
+input[type=number],select{min-width:0;width:100%;font:600 18px Inter,sans-serif;padding:10px 12px;border-radius:10px;border:1px solid #444;background:#0d0d0d;color:var(--paper)}
+.out{margin-top:16px;padding:16px;border-radius:12px;background:#0d0d0d;border:1px solid #333;min-height:70px}
+.big{font:900 54px Archivo,sans-serif;color:var(--volt);line-height:1}
+.scale{position:relative;height:16px;border-radius:9px;background:#2a2f28;margin:26px 0 30px}
+.scale i{position:absolute;top:0;height:100%;border-radius:9px;background:var(--volt);opacity:.55}
+.scale b{position:absolute;top:-10px;width:4px;height:36px;background:var(--paper);border-radius:2px}
+.scale span{position:absolute;top:24px;font:700 11px 'JetBrains Mono',monospace;color:var(--mute);transform:translateX(-50%)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:16px}
+.grid .box{margin:0}
+.blocks{display:flex;align-items:flex-end;gap:4px;height:120px;margin-top:14px}
+.blocks div{border-radius:6px 6px 0 0;font:700 11px 'JetBrains Mono',monospace;color:var(--ink);display:flex;align-items:flex-start;justify-content:center;padding-top:4px;min-width:0}
+.weeks{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-top:14px}
+.weeks label{display:flex;gap:10px;align-items:center;background:#0d0d0d;border:1px solid var(--line);border-radius:10px;padding:10px 12px;cursor:pointer;font-size:15px}
+.weeks input{width:22px;height:22px;accent-color:var(--volt);flex:0 0 22px}
+.weeks input:checked+span{opacity:.5;text-decoration:line-through}
+.bar{height:8px;background:#222;border-radius:9px;margin-top:12px;overflow:hidden}.bar i{display:block;height:100%;background:var(--volt);width:0}
+button{font:700 13px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;background:transparent;color:var(--paper);border:1px solid #444;border-radius:999px;padding:10px 14px;cursor:pointer;margin:6px 6px 0 0}
+button:hover{border-color:var(--volt);color:var(--volt)}
+.warn{border:2px solid var(--red);border-radius:14px;padding:16px 18px;margin-top:16px;background:#1d0e0d}
+.warn b{color:var(--red)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+.tw{overflow-x:auto}
+td,th{text-align:left;padding:10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+svg.tr{width:100%;height:auto;margin-top:12px;border-radius:12px;background:#0d0d0d;border:1px solid #333}
+footer{margin-top:60px;color:var(--mute);font-size:14px}
+footer li{margin-bottom:6px;overflow-wrap:anywhere}
+@media print{
+  body{background:#fff;color:#000} .video,.toc,button,.noprint{display:none!important}
+  .box,.answer,.weeks label{background:#fff;border-color:#999;color:#000} .lead{color:#333}
+  h1 span,h2 span,a,.big{color:#000} .warn{background:#fff} .out{background:#fff;color:#000;border-color:#999}
+  input[type=number],select{background:#fff;color:#000} h2{margin-top:28px} .box{page-break-inside:avoid} footer,footer a{color:#222!important}
+  .blocks div{border:1px solid #000}
+}
+
+.row input,.row select{min-width:0;width:100%;box-sizing:border-box}
+.grid .box,.mf .box{min-width:0}
+.big{font:900 56px Archivo,sans-serif;color:var(--volt);line-height:1}
+.steps{padding-left:0}
+.steps li{list-style:none;margin:10px 0;display:flex;gap:12px;align-items:flex-start}
+.steps input{transform:scale(1.4);margin-top:5px;flex:0 0 auto}
+.steps b{color:var(--volt)}
+.steps .done{opacity:.55;text-decoration:line-through}
+.mf{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:16px}
+.mf .box{margin:0}.mf .m{color:var(--red);font-weight:700}
+.starwrap{display:flex;gap:20px;flex-wrap:wrap;align-items:center}
+.starwrap svg{width:260px;max-width:100%;height:auto}
+.card{border:2px dashed #8E9B88;border-radius:14px;padding:18px;margin-top:16px}
+.card ol{margin:8px 0 0 18px;padding:0}.card li{margin:4px 0}
+.printonly{display:none}
+@media print{.noprint,.video{display:none!important}.printonly{display:block!important}.card{border-color:#444;break-inside:avoid}.box{break-inside:avoid}.steps input{transform:none}.big{color:#222!important}}
+
+.aps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:8px;margin-top:10px}
+.ap{display:flex;gap:10px;align-items:center;border:1px solid #3c4a36;border-radius:10px;padding:10px 12px;min-width:0}
+.ap i{margin-left:auto;font-style:normal;color:#8E9B88;font-family:'JetBrains Mono',monospace;font-size:12px;white-space:nowrap}
+.bar{height:26px;border-radius:8px;background:#141a12;border:1px solid #3c4a36;position:relative;overflow:hidden;margin-top:14px}
+.bar b{position:absolute;left:0;top:0;bottom:0;background:var(--volt)}
+.bar s{position:absolute;top:-4px;bottom:-4px;width:3px;background:#F2F2EE}
+.q{margin:10px 0}.q button{margin:4px 6px 4px 0}
+@media print{.bar b{background:#888!important}}
+
+h1{text-wrap:balance} li,p{overflow-wrap:break-word} html,body{max-width:100%} small{color:var(--mute)}
+.hero{margin:26px 0 0} .hero img{display:block;width:100%;height:auto;aspect-ratio:21/9;object-fit:cover;border-radius:14px} figcaption{font-size:13px;color:var(--mute);margin-top:8px}
+.keuze{display:grid;grid-template-columns:repeat(3,1fr);gap:10px} .keuze button{margin:0;border-radius:12px;padding:12px;text-align:left;text-transform:none;letter-spacing:0;font:700 16px Inter,sans-serif} .keuze small{display:block;font-weight:400;font-size:13px;margin-top:2px}
+.keuze button[aria-pressed=true]{background:var(--volt);color:#0A0A0A;border-color:var(--volt)} .keuze button[aria-pressed=true] small{color:#2b3300}
+.eigen{display:grid;grid-template-columns:240px 1fr;gap:20px;align-items:end;margin-top:18px} .eigen label{font-size:14px;color:var(--mute);min-width:0} .eigen input{display:block;width:100%;margin-top:6px;min-width:0}
+#massa{font:600 18px Inter,sans-serif;padding:10px 12px;border-radius:10px;border:1px solid #444;background:#0d0d0d;color:var(--paper)} #schuif{accent-color:var(--volt);height:46px;margin:0}
+#fout{color:var(--red);margin:10px 0 0} #fout:empty{display:none}
+.oordeel{margin-top:20px;padding:16px 18px;border-radius:12px;font:900 28px/1.1 Archivo,sans-serif;color:#0A0A0A;background:var(--volt)} .oordeel.bad{background:var(--red)} .oordeel span{display:block;font:400 16px/1.45 Inter,sans-serif;margin-top:6px}
+.uitk{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:12px} .uitk div{background:#0d0d0d;border:1px solid #333;border-radius:12px;padding:16px;min-width:0} .uitk h3{font:400 14px Inter,sans-serif;color:var(--mute);margin:0 0 8px}
+.uitk b{display:block;font:900 26px/1.1 Archivo,sans-serif;color:var(--volt)} .uitk p{margin:8px 0 0;font-size:15px}
+.gaten small{display:block;margin-top:3px;font-size:13px;line-height:1.35} .gaten th,.zwaai th{text-transform:none;letter-spacing:0;font:700 14px Inter,sans-serif}
+.v{display:inline-block;padding:7px 11px;border-radius:8px;font-weight:700;line-height:1.25;color:#0A0A0A} .v.ok{background:#D4FF00} .v.bad{background:#FF5A4E}
+.twee{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px} .twee .box{margin:0} .twee ul{padding-left:20px;margin:8px 0 0} .twee li{margin:8px 0}
+tbody tr:last-child td{border-bottom:none} .sheet{display:none}
+@media(max-width:640px){.keuze,.eigen,.uitk,.twee{grid-template-columns:1fr} .gaten thead{display:none} .gaten tr{display:block;padding:14px 0;border-bottom:1px solid var(--line)} .gaten tr:last-child{border:none}
+.gaten td{display:grid;grid-template-columns:120px 1fr;gap:2px 12px;border:none;padding:6px 0} .gaten td:before{content:attr(data-l);color:var(--mute);font-size:14px;grid-row:1/3} .gaten td small{grid-column:2;margin:0} .gaten .v{justify-self:start}}
+@page{size:Letter;margin:0}
+@media print{html,body{margin:0;background:#fff;color:#000;-webkit-print-color-adjust:exact;print-color-adjust:exact} main{display:none!important}
+.sheet{display:flex;flex-direction:column;width:8.5in;height:10.98in;padding:.42in .55in .4in;overflow:hidden;font-size:13.5px;line-height:1.4}
+.sheet .merk{font:700 12px Inter,sans-serif;color:#000;text-decoration:none} .kopje{display:grid;grid-template-columns:1fr 3in;gap:.3in;align-items:center} .kopje.zonder{grid-template-columns:1fr}
+.sheet h1{font-size:44px;line-height:.98;margin:10px 0 10px;color:#000} .sheet .in{font-size:15px;margin:0} .kopje img{width:3in;height:1.8in;object-fit:cover;object-position:68% 50%;border-radius:12px;display:block}
+.sheet .gaten{margin-top:.24in;border:2px solid #0A0A0A;border-collapse:separate;border-spacing:0;border-radius:12px;overflow:hidden;font-size:14px;table-layout:fixed}
+.sheet .gaten thead{background:#0A0A0A} .sheet .gaten th{color:#D4FF00;font-size:13px;padding:11px 12px;border:none;vertical-align:middle} .sheet .gaten td{padding:12px 12px;border-bottom:1px solid #bbb;color:#000} .sheet tr:last-child td{border-bottom:none}
+.sheet .gaten td>b{font-size:15.5px;line-height:1.2;display:block} .sheet small{color:#444;font-size:12px} .sheet .gaten th{position:relative} .sheet .gaten th+th:before{content:'';position:absolute;left:-1.5px;top:0;bottom:0;width:3px;background:#0A0A0A} .sheet .noot{font-size:12px;color:#333;margin:10px 0 0}
+.sheet .twee{gap:.25in;margin-top:.22in;flex:1} .sheet .kol{border:2px solid #0A0A0A;border-radius:12px;padding:16px 20px} .sheet .kol h2{font-size:26px;margin:0 0 10px;color:#000} .sheet .kol ul{padding-left:18px;margin:0} .sheet .kol li{font-size:15px;margin:0 0 9px} .sheet .kol.jij{background:#D4FF00}
+.sheet .voet{margin-top:.2in;font-size:11px;color:#333;line-height:1.45} .sheet .voet p{margin:0 0 4px}}
+</style></head><body><main>
+<a class="top" href="https://www.youtube.com/@EasyUnfold">Easy Unfold</a>
+<h1>Black hole <span>calculator</span></h1>
+<p class="lead">Pick a black hole. You'll see how wide it is, whether you'd cross the edge in one piece, and how long you'd have after that.</p>
+
+<div class="toc"><a href="#calc">Calculator</a><a href="#compare">Three black holes</a><a href="#waves">Your waves</a><a href="#myths">Myths</a><a href="easy-unfold-black-hole-fall-guide.pdf" download>Download PDF</a></div>
+<figure class="hero"><img src="hero.jpg" width="1600" height="900" alt="Computer image of a black hole with a bright ring of gas"><figcaption>Computer image. The calculator leaves out the glowing gas.</figcaption></figure>
+<h2 id="calc">Choose <span>your black hole</span></h2>
+<div class="box">
+<div class="keuze"><button data-m="10">Small one<small>10 suns</small></button><button data-m="4300000">Sagittarius A*<small>4.3 million suns</small></button><button data-m="6500000000">M87*<small>6.5 billion suns</small></button></div>
+<div class="eigen"><label>Or type a weight in suns<input id="massa" type="text" autocomplete="off" aria-describedby="fout"></label><label>Or slide from 3 to 100 billion suns<input id="schuif" type="range" min="0" max="1" step="0.001"></label></div>
+<p id="fout" role="alert"></p>
+<div id="uit" aria-live="polite"><div class="oordeel" id="oordeel"></div>
+<div class="uitk"><div><h3>Width, edge to edge</h3><b id="w"></b><p id="w2"></p></div><div><h3>Pull difference at the edge</h3><b id="p"></b><p id="p2"></p></div><div><h3>From the edge to the center</h3><b id="t"></b><p id="t2"></p></div></div></div>
+</div>
+<p><small>Pull difference = how much harder your feet are pulled than your head, for a person 5 ft 11 in (1.8 m) tall falling feet first. 1 g = the pull you feel on Earth. Worked out for a black hole that does not spin and has no hot gas around it. Real ones can have both.</small></p>
+<h2 id="compare">Three black holes <span>side by side</span></h2>
+<div class="box"><table class="gaten"><thead><tr><th>Black hole</th><th>Width</th><th>Pull difference at the edge</th><th>Edge to center</th><th>What happens</th></tr></thead><tbody><tr><td data-l="Black hole"><b>Small black hole</b><small>10 suns</small></td><td data-l="Width"><b>37 miles</b><small>59 km</small></td><td data-l="Pull difference at the edge"><b>19 million g</b><small>Deadly long before the edge</small></td><td data-l="Edge to center"><b>Less than 0.0002 seconds</b></td><td data-l="What happens"><span class="v bad">Stretched before the edge</span></td></tr><tr><td data-l="Black hole"><b>Sagittarius A*</b><small>4.3 million suns, in the middle of our galaxy</small></td><td data-l="Width"><b>15.8 million miles</b><small>25.4 million km</small></td><td data-l="Pull difference at the edge"><b>0.0001 g</b><small>Far too little to feel</small></td><td data-l="Edge to center"><b>28 seconds</b><small>67 seconds at most</small></td><td data-l="What happens"><span class="v ok">You cross in one piece</span></td></tr><tr><td data-l="Black hole"><b>M87*</b><small>6.5 billion suns, in the galaxy M87</small></td><td data-l="Width"><b>23.9 billion miles</b><small>38.4 billion km</small></td><td data-l="Pull difference at the edge"><b>Almost zero</b><small>Less than a billionth of a g</small></td><td data-l="Edge to center"><b>12 hours</b><small>28 hours at most</small></td><td data-l="What happens"><span class="v ok">You cross in one piece</span></td></tr></tbody></table></div>
+<h2 id="waves">When your friend <span>sees you wave</span></h2>
+<p>You fall in and wave once every second. A friend far away sees the waves arrive later and later.</p>
+<div class="box"><table class="zwaai"><thead><tr><th>Your distance to the edge</th><th>Your friend sees one wave every</th></tr></thead><tbody id="zw"></tbody></table></div>
+<p>Close to the edge, the wait between waves doubles every <b id="dbl"></b>. For your friend it never quite ends, but the light soon gets too red and too dim to see.</p>
+<p id="tekort" hidden>This black hole is so small that you would fall in before you could finish one wave. So read the table as how much longer each moment looks to your friend.</p>
+<p><small>The distances belong to the black hole you picked above, for someone falling in from far away without engines.</small></p>
+<h2>Two stories, <span>both true</span></h2>
+<div class="twee"><div class="box"><h3>What your friend sees</h3><ul><li>Your waves arrive further and further apart.</li><li>You slow down, turn red and grow dim.</li><li>You fade away just outside the edge.</li><li>Your friend never sees you cross it.</li></ul></div><div class="box"><h3>What you see</h3><ul><li>Your own watch ticks as normal.</li><li>The stars slide aside and the Milky Way bends into an arc.</li><li>At a giant, you cross the edge without a bump or a flash.</li><li>Inside, every path ends at the center. The stretching only comes in the last second.</li></ul></div></div>
+<h2 id="myths">Myths <span>and facts</span></h2>
+<div class="mf"><div class="box"><div class="m">A black hole sucks everything in.</div><p>From far away it pulls like anything else of the same weight. Swap the sun for a black hole that weighs the same, and Earth would keep circling it.</p></div><div class="box"><div class="m">A bigger black hole is worse to fall into.</div><p>It&#x27;s the other way around for stretching. The edge of a giant is so far from its center that your head and feet get almost the same pull.</p></div><div class="box"><div class="m">You would hit something at the edge.</div><p>There&#x27;s no wall and no surface. The edge is only the line where light can no longer get out.</p></div></div>
+<footer><h3>Sources</h3><ul><li><a href="https://www.eso.org/public/news/eso2208/">ESO / Event Horizon Telescope: first image of the black hole at the heart of our galaxy (eso2208)</a></li><li><a href="https://www.eso.org/public/news/eso1907/">ESO / Event Horizon Telescope: the black hole in M87 (eso1907)</a></li><li><a href="https://arxiv.org/abs/gr-qc/0411060">Hamilton &amp; Lisle: The river model of black holes (arXiv gr-qc/0411060)</a></li><li><a href="https://arxiv.org/abs/0705.1029">Lewis &amp; Kwan: No Way Back, the longest time you can last inside (arXiv 0705.1029)</a></li><li><a href="https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-a-black-hole-grades-5-8/">NASA: What Is a Black Hole?</a></li></ul><p>Worked out for a black hole that does not spin and has no hot gas around it. Real ones can have both. <a href="https://www.youtube.com/@EasyUnfold">More explainers on YouTube</a></p></footer>
+</main>
+<section class="sheet"><div class="kopje"><div><a class="merk" href="https://www.youtube.com/@EasyUnfold">Easy Unfold</a><h1>What happens if you fall into a black hole?</h1><p class="in">It depends on the size. Here are three sizes.</p></div><img src="hero.jpg" alt=""></div>
+<table class="gaten"><thead><tr><th>Black hole</th><th>Width</th><th>Pull difference at the edge</th><th>Edge to center</th><th>What happens</th></tr></thead><tbody><tr><td data-l="Black hole"><b>Small black hole</b><small>10 suns</small></td><td data-l="Width"><b>37 miles</b><small>59 km</small></td><td data-l="Pull difference at the edge"><b>19 million g</b><small>Deadly long before the edge</small></td><td data-l="Edge to center"><b>Less than 0.0002 seconds</b></td><td data-l="What happens"><span class="v bad">Stretched before the edge</span></td></tr><tr><td data-l="Black hole"><b>Sagittarius A*</b><small>4.3 million suns, in the middle of our galaxy</small></td><td data-l="Width"><b>15.8 million miles</b><small>25.4 million km</small></td><td data-l="Pull difference at the edge"><b>0.0001 g</b><small>Far too little to feel</small></td><td data-l="Edge to center"><b>28 seconds</b><small>67 seconds at most</small></td><td data-l="What happens"><span class="v ok">You cross in one piece</span></td></tr><tr><td data-l="Black hole"><b>M87*</b><small>6.5 billion suns, in the galaxy M87</small></td><td data-l="Width"><b>23.9 billion miles</b><small>38.4 billion km</small></td><td data-l="Pull difference at the edge"><b>Almost zero</b><small>Less than a billionth of a g</small></td><td data-l="Edge to center"><b>12 hours</b><small>28 hours at most</small></td><td data-l="What happens"><span class="v ok">You cross in one piece</span></td></tr></tbody></table>
+<p class="noot">Pull difference = how much harder your feet are pulled than your head, for a person 5 ft 11 in (1.8 m) tall falling feet first. 1 g = the pull you feel on Earth.</p>
+<div class="twee"><div class="kol"><h2>What your friend sees</h2><ul><li>Your waves arrive further and further apart.</li><li>You slow down, turn red and grow dim.</li><li>You fade away just outside the edge.</li><li>Your friend never sees you cross it.</li></ul></div><div class="kol jij"><h2>What you see</h2><ul><li>Your own watch ticks as normal.</li><li>The stars slide aside and the Milky Way bends into an arc.</li><li>At a giant, you cross the edge without a bump or a flash.</li><li>Inside, every path ends at the center. The stretching only comes in the last second.</li></ul></div></div>
+<div class="voet"><p><b>Try any size:</b> easyunfold.github.io/black-hole-fall</p><p>Worked out for a black hole that does not spin and has no hot gas around it. Real ones can have both.</p><p>Sources: ESO/EHT eso2208 and eso1907 · Hamilton &amp; Lisle, arXiv gr-qc/0411060 · Lewis &amp; Kwan, arXiv 0705.1029 · NASA</p></div></section>
+<script>
+const GMS=1.32712440018e20,C=299792458,MI=1609.344,LEN=1.8,G0=9.81;
+function calc(M){const gm=GMS*M,rs=2*gm/(C*C),r10=Math.cbrt(2*gm*LEN/98.1);
+return{rs,widthMi:2*rs/MI,widthKm:2*rs/1000,edgeG:2*gm*LEN/(rs*rs*rs)/G0,r10,before:r10>=rs,r10EdgeMi:(r10-rs)/MI,r10CenterMi:r10/MI,
+fall:4/3*gm/(C*C*C),max:Math.PI*gm/(C*C*C),dbl:4*gm/(C*C*C)*Math.LN2}}
+function gap(x){return 1/(1-Math.sqrt(1/x))}
+function sig(x,n){return Number(x.toPrecision(n))}
+function num(x){if(x<0.001)return x<1e-9?'less than a billionth of 1':sig(x,1).toFixed(Math.max(0,-Math.floor(Math.log10(x))));
+for(const[v,w]of[[1e12,'trillion'],[1e9,'billion'],[1e6,'million']])if(x>=v*.9995)return sig(x/v,3).toLocaleString('en-US')+' '+w;
+return(x>=1000?sig(x,3):sig(x,2+(x>=100))).toLocaleString('en-US')}
+function pl(v,w){return v+' '+w+(v==='1'?'':'s')}
+function dur(s){if(s<1e-3)return pl(num(s*1e6),'millionth')+' of a second';if(s<.095)return pl(num(s*1e3),'thousandth')+' of a second';
+if(s<90)return pl(num(sig(s,2)),'second');if(s<5400)return pl(num(s/60),'minute');if(s<172800)return pl(num(s/3600),'hour');return pl(num(s/86400),'day')}
+function versus(mi){if(mi<60)return'That would fit over one big city.';
+const R=[[277,'as long as the Grand Canyon'],[2159,'as wide as the Moon'],[7918,'as wide as Earth'],[864900,'as wide as the sun'],[1.859e8,"as wide as Earth's path around the sun"],[5.59e9,"as wide as Neptune's path around the sun"]];
+let r=R[0];for(const q of R)if(mi>=q[0])r=q;const k=mi/r[0];
+return k<1?'Shorter than the Grand Canyon.':k<1.15?'About '+r[1]+'.':'About '+num(k)+' times '+r[1]+'.'}
+function parseM(t){const m=String(t).toLowerCase().replace(/[, ]/g,'').match(/^(\d*\.?\d+(?:e\d+)?)(thousand|million|billion|k|m|b|bn)?(?:suns?)?$/);
+if(!m)return NaN;return +m[1]*({thousand:1e3,k:1e3,million:1e6,m:1e6,billion:1e9,b:1e9,bn:1e9}[m[2]]||1)}
+
+const $=i=>document.getElementById(i),MIN=3,MAX=1e11,L=Math.log(MAX/MIN);
+function toon(M,bron){
+ if(!(M>=MIN&&M<=MAX)){$('fout').textContent='Type a number from 3 to 100 billion, like 50 or 2 million.';return}
+ $('fout').textContent='';const r=calc(M);
+ if(bron!=='tekst')$('massa').value=num(M);if(bron!=='schuif')$('schuif').value=Math.log(M/MIN)/L;$('schuif').setAttribute('aria-valuetext',num(M)+' suns');
+ document.querySelectorAll('.keuze button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.m===M));
+ const o=$('oordeel');o.className='oordeel'+(r.before?' bad':'');
+ o.innerHTML=r.before?'Stretched before the edge<span>'+(r.r10EdgeMi<1?'Right at the edge':'Already '+num(r.r10EdgeMi)+' miles before the edge')+', your feet are pulled 10 g harder than your head.</span>'
+  :'You cross in one piece<span>The stretch only reaches 10 g inside, '+num(r.r10CenterMi)+' miles from the center. That is the last tenth of a second of your fall.</span>';
+ $('w').textContent=num(r.widthMi)+' miles';$('w2').textContent=num(r.widthKm)+' km. '+versus(r.widthMi);
+ $('p').textContent=r.edgeG<1e-9?'Almost zero':num(r.edgeG)+' g';$('p2').textContent=r.edgeG>=10?'Far more than a body can take.':r.edgeG>=1?'A hard tug, but you would hold together.':r.edgeG>=.05?'A light tug.':r.edgeG<1e-9?'Less than a billionth of a g.':'Far too little to feel.';
+ $('t').textContent=dur(r.fall);$('t2').textContent='If you just fall. No path takes longer than '+dur(r.max)+'.';
+ $('zw').innerHTML=[4, 2, 1.23, 1.05].map(x=>'<tr><td>'+num((x-1)*r.rs/MI)+' miles</td><td><b>'+Math.round(gap(x))+' seconds</b></td></tr>').join('');
+ $('tekort').hidden=r.fall>=1;$('dbl').textContent=dur(r.dbl)}
+document.querySelectorAll('.keuze button').forEach(b=>b.onclick=()=>toon(+b.dataset.m));
+$('schuif').oninput=()=>toon(sig(MIN*Math.exp(L*$('schuif').value),2),'schuif');$('massa').oninput=()=>toon(parseM($('massa').value),'tekst');toon(4300000);
+</script></body></html>
