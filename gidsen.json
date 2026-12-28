@@ -1,6 +1,6 @@
 {
  "_uitleg": "Mappen die gidsen.mjs beheert (gidsen, /guides/, aliassen). Niet met de hand aanpassen.",
- "bijgewerkt": "2026-12-28T19:33:34.246Z",
+ "bijgewerkt": "2026-12-28T19:37:51.550Z",
  "mappen": [
   "2x2",
   "3d-printer",
@@ -206,6 +206,8 @@
   "why-we-dream",
   "wrinkly-fingers",
   "year-book",
+  "yellowstone",
+  "yellowstone-supervolcano",
   "zealandia",
   "zone-2",
   "zone-2-calculator",
