@@ -1,6 +1,6 @@
 {
  "_uitleg": "Mappen die gidsen.mjs beheert (gidsen, /guides/, aliassen). Niet met de hand aanpassen.",
- "bijgewerkt": "2026-12-28T11:45:54.411Z",
+ "bijgewerkt": "2026-12-28T12:21:56.868Z",
  "mappen": [
   "2x2",
   "3d-printer",
@@ -101,6 +101,7 @@
   "iceland",
   "iceland-splitting",
   "install-wall-light",
+  "internet-ocean",
   "is-glass-a-liquid",
   "jump",
   "jump-start",
@@ -179,6 +180,7 @@
   "unclog",
   "unclog-drain",
   "under-greenland",
+  "undersea-cables",
   "vagus",
   "vagus-nerve",
   "vagus-nerve-guide",
