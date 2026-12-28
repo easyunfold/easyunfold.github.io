@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How Anesthesia Works: One-Page Guide and Questions to Ask Before · Easy Unfold</title>
+<meta name="description" content="From going under to waking up: how anesthesia works on one page, sleep vs anesthesia, a small experiment, a list for the talk with your anesthesiologist, myths and sources.">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0A0A0A;--paper:#F2F2EE;--volt:#D4FF00;--red:#FF5A4E;--card:#141414;--line:#2a2a2a;--mute:#b9bab0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink);color:var(--paper);font-family:Inter,system-ui,sans-serif;line-height:1.55}
+main{max-width:880px;margin:0 auto;padding:28px 16px 64px}
+a{color:var(--volt)}
+.top{display:flex;align-items:center;gap:10px;font:700 13px 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--volt);text-decoration:none}
+h1,h2{font-family:Archivo,sans-serif;font-weight:900;line-height:.98;letter-spacing:-.01em}
+h1{font-size:clamp(36px,8vw,64px);margin:22px 0 14px}
+h1 span,h2 span{color:var(--volt)}
+h2{font-size:clamp(28px,5vw,40px);margin:56px 0 14px}
+h3{font-family:Archivo,sans-serif;font-weight:900;font-size:24px;margin:0 0 8px;line-height:1.05}
+.lead{font-size:19px;color:#d9dad2;max-width:680px}
+.video{position:relative;padding-top:56.25%;margin:26px 0 8px;border-radius:14px;overflow:hidden;background:#111;border:1px solid var(--line)}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.toc a{font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;padding:8px 12px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--paper)}
+.answer{margin:30px 0 0;padding:22px 24px;border-left:4px solid var(--volt);background:var(--card);border-radius:0 14px 14px 0}
+.box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;margin-top:16px;min-width:0}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end}
+.row label{display:flex;flex-direction:column;gap:6px;font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);flex:1 1 150px;min-width:0}
+input[type=number],select{min-width:0;width:100%;font:600 18px Inter,sans-serif;padding:10px 12px;border-radius:10px;border:1px solid #444;background:#0d0d0d;color:var(--paper)}
+.out{margin-top:16px;padding:16px;border-radius:12px;background:#0d0d0d;border:1px solid #333;min-height:70px}
+.big{font:900 54px Archivo,sans-serif;color:var(--volt);line-height:1}
+.scale{position:relative;height:16px;border-radius:9px;background:#2a2f28;margin:26px 0 30px}
+.scale i{position:absolute;top:0;height:100%;border-radius:9px;background:var(--volt);opacity:.55}
+.scale b{position:absolute;top:-10px;width:4px;height:36px;background:var(--paper);border-radius:2px}
+.scale span{position:absolute;top:24px;font:700 11px 'JetBrains Mono',monospace;color:var(--mute);transform:translateX(-50%)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:16px}
+.grid .box{margin:0}
+.blocks{display:flex;align-items:flex-end;gap:4px;height:120px;margin-top:14px}
+.blocks div{border-radius:6px 6px 0 0;font:700 11px 'JetBrains Mono',monospace;color:var(--ink);display:flex;align-items:flex-start;justify-content:center;padding-top:4px;min-width:0}
+.weeks{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-top:14px}
+.weeks label{display:flex;gap:10px;align-items:center;background:#0d0d0d;border:1px solid var(--line);border-radius:10px;padding:10px 12px;cursor:pointer;font-size:15px}
+.weeks input{width:22px;height:22px;accent-color:var(--volt);flex:0 0 22px}
+.weeks input:checked+span{opacity:.5;text-decoration:line-through}
+.bar{height:8px;background:#222;border-radius:9px;margin-top:12px;overflow:hidden}.bar i{display:block;height:100%;background:var(--volt);width:0}
+button{font:700 13px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;background:transparent;color:var(--paper);border:1px solid #444;border-radius:999px;padding:10px 14px;cursor:pointer;margin:6px 6px 0 0}
+button:hover{border-color:var(--volt);color:var(--volt)}
+.warn{border:2px solid var(--red);border-radius:14px;padding:16px 18px;margin-top:16px;background:#1d0e0d}
+.warn b{color:var(--red)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+.tw{overflow-x:auto}
+td,th{text-align:left;padding:10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+svg.tr{width:100%;height:auto;margin-top:12px;border-radius:12px;background:#0d0d0d;border:1px solid #333}
+footer{margin-top:60px;color:var(--mute);font-size:14px}
+footer li{margin-bottom:6px;overflow-wrap:anywhere}
+@media print{
+  body{background:#fff;color:#000} .video,.toc,button,.noprint{display:none!important}
+  .box,.answer,.weeks label{background:#fff;border-color:#999;color:#000} .lead{color:#333}
+  h1 span,h2 span,a,.big{color:#000} .warn{background:#fff} .out{background:#fff;color:#000;border-color:#999}
+  input[type=number],select{background:#fff;color:#000} h2{margin-top:28px} .box{page-break-inside:avoid} footer,footer a{color:#222!important}
+  .blocks div{border:1px solid #000}
+}
+
+.row input,.row select{min-width:0;width:100%;box-sizing:border-box}
+.grid .box,.mf .box{min-width:0}
+.big{font:900 56px Archivo,sans-serif;color:var(--volt);line-height:1}
+.steps{padding-left:0}
+.steps li{list-style:none;margin:10px 0;display:flex;gap:12px;align-items:flex-start}
+.steps input{transform:scale(1.4);margin-top:5px;flex:0 0 auto}
+.steps b{color:var(--volt)}
+.steps .done{opacity:.55;text-decoration:line-through}
+.mf{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:16px}
+.mf .box{margin:0}.mf .m{color:var(--red);font-weight:700}
+.starwrap{display:flex;gap:20px;flex-wrap:wrap;align-items:center}
+.starwrap svg{width:260px;max-width:100%;height:auto}
+.card{border:2px dashed #8E9B88;border-radius:14px;padding:18px;margin-top:16px}
+.card ol{margin:8px 0 0 18px;padding:0}.card li{margin:4px 0}
+.printonly{display:none}
+@media print{.noprint,.video{display:none!important}.printonly{display:block!important}.card{border-color:#444;break-inside:avoid}.box{break-inside:avoid}.steps input{transform:none}.big{color:#222!important}}
+
+.aps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:8px;margin-top:10px}
+.ap{display:flex;gap:10px;align-items:center;border:1px solid #3c4a36;border-radius:10px;padding:10px 12px;min-width:0}
+.ap i{margin-left:auto;font-style:normal;color:#8E9B88;font-family:'JetBrains Mono',monospace;font-size:12px;white-space:nowrap}
+.bar{height:26px;border-radius:8px;background:#141a12;border:1px solid #3c4a36;position:relative;overflow:hidden;margin-top:14px}
+.bar b{position:absolute;left:0;top:0;bottom:0;background:var(--volt)}
+.bar s{position:absolute;top:-4px;bottom:-4px;width:3px;background:#F2F2EE}
+.q{margin:10px 0}.q button{margin:4px 6px 4px 0}
+@media print{.bar b{background:#888!important}}
+
+.ck{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.ck input{width:22px;height:22px;accent-color:#D4FF00;flex:0 0 auto;margin-top:2px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center} .row input,.row select{min-width:0;width:170px;padding:10px;border-radius:8px;border:2px solid #2a2a2a;background:#141414;color:inherit;font:600 18px Inter,sans-serif}
+.out{margin-top:12px;font-size:18px;line-height:1.5} .out b{color:#D4FF00}
+table{width:100%;border-collapse:collapse} td{padding:10px;border-bottom:1px solid var(--line);vertical-align:top} th{text-align:left;padding:10px;font:700 13px 'JetBrains Mono',monospace;letter-spacing:1px;color:#D4FF00;border-bottom:2px solid #2a2a2a}
+.tw{overflow-x:auto} small{opacity:.75}
+.cheat{border:2px solid #D4FF00;border-radius:14px;padding:16px}
+@media print{body{background:#fff;color:#000} .box,.answer,.out,.cheat{background:#fff;color:#000;border-color:#999} .out b,th{color:#000} a{color:#000} .video,.toc,button{display:none} h1 span,h2 span{color:#000} input,select{background:#fff!important;color:#000!important;border:1px solid #999!important} .cheat,tr{break-inside:avoid}}
+ h1{text-wrap:balance} li,p{overflow-wrap:anywhere} html,body{max-width:100%} .my tr:last-child td{border-bottom:none}
+.reis{counter-reset:k;list-style:none;padding:0;margin:0} .reis li{counter-increment:k;position:relative;padding:12px 0 12px 58px;border-bottom:1px solid var(--line)} .reis li:last-child{border:none}
+.reis li:before{content:counter(k);position:absolute;left:0;top:14px;font:900 38px Archivo,sans-serif;color:#D4FF00;line-height:1}
+.plek{display:block;font:700 13px 'JetBrains Mono',monospace;letter-spacing:1px;text-transform:uppercase;color:#D4FF00;opacity:1}
+.uit{font:700 22px 'JetBrains Mono',monospace;line-height:1.6;margin-top:14px} .uit b{color:#D4FF00}
+.pp{display:none}
+@media print{@page{size:A4;margin:11mm 13mm} .noprint{display:none!important} .pp{display:block} main{padding:0 2px!important;max-width:none!important;zoom:.87} h1{font-size:34px!important;margin:4px 0 6px!important} .lead{font-size:14px!important;margin:0 0 6px!important}
+h2{font-size:21px!important;margin:13px 0 6px!important;break-after:avoid} .box{padding:4px 14px!important;margin:0!important;break-inside:auto!important} .reis li{padding:7px 0 7px 46px;font-size:14px;line-height:1.35;break-inside:avoid} .reis li:before{color:#000!important;font-size:30px;top:9px}
+.plek{color:#000!important;font-size:11px} td,th{padding:5px 8px!important;font-size:13.5px} .top{color:#000!important} p{font-size:13px;margin:6px 0}}
+.pak{list-style:none;padding:0;margin:0} .ck{break-inside:avoid} #sim{width:100%;height:auto;display:block} #sl{width:100%;accent-color:#D4FF00;margin:14px 0} .knop{background:#D4FF00;color:#0A0A0A;border:0;border-radius:10px;padding:12px 20px;font:800 18px Archivo,sans-serif;cursor:pointer}
+@media print{.ck:last-child{border:none} .ck{padding:4px 0!important;font-size:13px;line-height:1.3} .ck input{width:15px!important;height:15px!important;margin-top:1px!important}}
+</style></head><body><main>
+<a class="top" href="https://www.youtube.com/@EasyUnfold">EASY UNFOLD · HOW IT WORKS</a>
+<h1>From going under <span>to waking up</span></h1>
+<p class="lead">Anesthesia doesn't switch your brain off. It stops the parts of your brain from talking to each other. This is the whole journey.</p>
+
+<div class="toc"><a href="#reis">The journey</a><a href="#sleep">Sleep vs anesthesia</a><a href="#try">Try it</a><a href="#ask">Questions to ask</a><a href="#myths">Myths</a><a href="easy-unfold-anesthesia-guide.pdf" download>Download PDF</a></div>
+<h2 id="reis">The whole <span>journey</span></h2>
+<div class="box"><ol class="reis"><li><small class="plek">The drug goes in</small><b>A white liquid, straight to the brain.</b> Many people get propofol. Your blood carries it to the brain, and usually in less than a minute you are gone.</li><li><small class="plek">In the cells</small><b>The brake gets stronger.</b> Your brain has a natural calming signal (GABA) that opens tiny gates in a nerve cell. Propofol keeps those gates open longer, so the cell hardly fires.</li><li><small class="plek">Between the areas</small><b>The parts lose touch.</b> Cells fire in short bursts and then fall silent, and each area does it at its own moment. A sound still arrives, but most of the message fades on the way.</li><li><small class="plek">While you are under</small><b>Someone watches you the whole time.</b> Heart rate, blood pressure and breathing are tracked. Other drugs can block pain and relax the muscles.</li><li><small class="plek">The drug stops</small><b>It drifts out of your brain.</b> Much of it moves into muscle and fat first. The brake lets go, and the areas start to talk again.</li><li><small class="plek">You are back</small><b>It feels like no time has passed.</b> Skills return one by one. In a study with 30 volunteers, solving puzzles came back surprisingly early.</li></ol></div>
+<h2 id="sleep">Sleep <span>vs anesthesia</span></h2>
+<div class="box tw my"><table><tr><th></th><th>SLEEP</th><th>ANESTHESIA</th></tr><tr><td><b>Can a loud noise wake you?</b></td><td>Yes</td><td>No, not while the drug is working</td></tr><tr><td><b>Does the brain go through stages?</b></td><td>Yes, about every 90 minutes</td><td>No natural sleep cycle</td></tr><tr><td><b>Do brain areas talk to each other?</b></td><td>Less in deep sleep, but they can be alerted</td><td>Much less: most messages fade</td></tr><tr><td><b>Does time seem to pass?</b></td><td>Usually a bit</td><td>Usually not</td></tr><tr><td><b>What ends it?</b></td><td>Your body clock, or a noise</td><td>The drug wearing off</td></tr></table></div>
+<div class="noprint">
+<h2 id="try">Try it: <span>ring the alarm</span></h2>
+<div class="box"><p>Every circle is an area of the brain. An area can only pass on the message while it is lit. Ring the alarm, then add some of the drug and ring again.</p>
+<svg id="sim" viewBox="0 0 640 210" role="img" aria-label="Five brain areas passing on a message"></svg>
+<label for="sl"><b>Drug:</b> <span id="lv">none</span></label><input id="sl" type="range" min="0" max="100" value="0">
+<button class="knop" onclick="bel()">Ring the alarm</button><p class="uit" id="uit">&nbsp;</p><p><small>A simple model to show the idea, not a real brain.</small></p></div></div>
+<h2 id="ask">Before an operation: <span>tell and ask</span></h2>
+<div class="box"><p>Take this list to the talk with your anesthesiologist. Tick what you have covered.</p><label class="ck"><input type="checkbox" data-k="c0"><span><b>My medicines.</b> Everything you take, also vitamins, herbs and things without a prescription.</span></label><label class="ck"><input type="checkbox" data-k="c1"><span><b>My allergies.</b> Also reactions to food, latex or adhesive tape.</span></label><label class="ck"><input type="checkbox" data-k="c2"><span><b>Earlier anesthesia.</b> How did it go? Were you sick, or slow to wake up? Did anyone in your family have a serious reaction?</span></label><label class="ck"><input type="checkbox" data-k="c3"><span><b>Teeth.</b> Loose teeth, crowns, braces or dentures.</span></label><label class="ck"><input type="checkbox" data-k="c4"><span><b>Sleep apnea, snoring, smoking, alcohol.</b> Say it honestly: it helps them plan.</span></label><label class="ck"><input type="checkbox" data-k="c5"><span><b>Ask: when do I stop eating and drinking?</b> Write down the exact times they give you.</span></label><label class="ck"><input type="checkbox" data-k="c6"><span><b>Ask: which medicines do I take that morning?</b> Never decide this on your own.</span></label><label class="ck"><input type="checkbox" data-k="c7"><span><b>Ask: who takes me home?</b> And how long should somebody stay with me?</span></label></div>
+<div class="noprint">
+<h2 id="myths">Myths <span>and facts</span></h2>
+<div class="box tw my"><table><tr><td><b>Anesthesia is a deep sleep.</b></td><td>Doctors describe it as a reversible, drug-induced coma. A loud noise wakes a sleeper, but not a person under anesthesia.</td></tr><tr><td><b>Your brain is switched off.</b></td><td>Cells keep firing, in slow waves. What disappears is most of the conversation between the areas.</td></tr><tr><td><b>Your ears stop working.</b></td><td>Sound still reaches the brain&#x27;s first hearing area. Beyond that, most of the response fades.</td></tr><tr><td><b>Nobody has any idea how it works.</b></td><td>Much is known about what the drugs do to cells and networks. The missing step is how that makes awareness disappear.</td></tr><tr><td><b>It only works on things with a brain.</b></td><td>Ether also stops a Venus flytrap from closing. The touched hair still notices, but the signal does not spread.</td></tr></table></div>
+<h2>Sources</h2><ul><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3162622/">Brown, Lydic and Schiff: General Anesthesia, Sleep, and Coma (2010)</a></li><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3523833/">Lewis et al.: slow waves and loss of consciousness under propofol, PNAS (2012)</a></li><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7261054/">Krom et al.: sound in the brain under propofol, PNAS (2020)</a></li><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2823915/">Ferrarelli et al.: the magnetic pulse study, with midazolam (2010)</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/26752078/">Sarasso et al.: the pulse with propofol, xenon and ketamine (2015)</a></li><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8163502/">Mashour et al.: 30 volunteers, three hours, eLife (2021)</a></li><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8857258/">Scherzer et al.: ether and the Venus flytrap (2022)</a></li><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6215046/">Yokawa et al.: anesthetics stop plant movements (2018)</a></li><li><a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e3105799-a4b6-f3f4-e6e2-b2b29bbdb538">DailyMed: Diprivan (propofol) label</a></li></ul>
+<p><small>Brain and head in the video: BodyParts3D, © The Database Center for Life Science, licensed under CC Attribution 4.0 International.</small></p>
+<p><a href="https://www.youtube.com/@EasyUnfold">More explainers on YouTube</a>.</p></div>
+<p><small>General information, not medical advice. Your own doctor's instructions always come first. Interactive version and sources: easyunfold.github.io/anesthesia</small></p>
+</main><script>
+const K='eu-anesthesia';let s=JSON.parse(localStorage.getItem(K)||'{}');
+document.querySelectorAll('.ck input').forEach(c=>{c.checked=!!s[c.dataset.k];c.onchange=()=>{s[c.dataset.k]=c.checked;localStorage.setItem(K,JSON.stringify(s))}});
+const N=['HEARING','WHAT IS IT?','MEMORY','DECIDE','GET UP'],P=[1.9,2.6,2.2,2.9,2.4],F=[0,.55,.2,.75,.4],sim=document.getElementById('sim'),sl=document.getElementById('sl'),uit=document.getElementById('uit');let msg=null;
+sim.innerHTML=N.map((n,i)=>{const x=64+i*128;return (i<4?`<line id="l${i}" x1="${x+42}" y1="90" x2="${x+86}" y2="90" stroke="#444" stroke-width="5"/>`:'')+`<circle id="a${i}" cx="${x}" cy="90" r="40" fill="#26303c" stroke="#5b6877" stroke-width="3"/><text x="${x}" y="162" text-anchor="middle" fill="currentColor" font-size="15" font-weight="700" font-family="Inter,sans-serif">${n}</text>`}).join('')+'<circle id="m" r="13" fill="#D4FF00" cx="-50" cy="90"/>';
+const d=()=>sl.value/100,aan=(i,t)=>d()<.15||((t/P[i]+F[i])%1)<1.02-.86*d();
+sl.oninput=()=>document.getElementById('lv').textContent=d()<.15?'none':d()<.6?'a little':'enough to be under';
+function bel(){msg={i:0,t:performance.now()/1000,w:0};uit.textContent='The sound arrives...'}
+function stap(){const t=performance.now()/1000;for(let i=0;i<5;i++)document.getElementById('a'+i).setAttribute('fill',(aan(i,t)||(msg&&msg.i==0&&i==0))?'#FFA02E':'#26303c');
+const m=document.getElementById('m');if(msg){const u=(t-msg.t)/.7;m.setAttribute('cx',msg.i==0&&u<1?20+44*u:64+msg.i*128);m.setAttribute('opacity',1);
+if(u>=1){if(msg.i==4){uit.innerHTML='<b>You wake up.</b> The news reached every area.';msg=null}else if(aan(msg.i,t)&&aan(msg.i+1,t)){msg.i++;msg.t=t}else if(u>1.35){uit.innerHTML='The message fades after <b>'+N[msg.i].toLowerCase()+'</b>. You never hear it.';msg=null}}}else m.setAttribute('opacity',0);requestAnimationFrame(stap)}stap();
+</script></body></html>

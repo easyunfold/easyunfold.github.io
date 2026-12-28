@@ -1,6 +1,6 @@
 {
  "_uitleg": "Mappen die gidsen.mjs beheert (gidsen, /guides/, aliassen). Niet met de hand aanpassen.",
- "bijgewerkt": "2026-12-28T20:10:24.076Z",
+ "bijgewerkt": "2026-12-28T21:49:15.073Z",
  "mappen": [
   "2x2",
   "3d-printer",
@@ -9,6 +9,7 @@
   "agents",
   "ai-agents",
   "am-i-left-handed",
+  "anesthesia",
   "atlantis",
   "atlantis-real",
   "bats",
