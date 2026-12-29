@@ -1,6 +1,6 @@
 {
  "_uitleg": "Mappen die gidsen.mjs beheert (gidsen, /guides/, aliassen). Niet met de hand aanpassen.",
- "bijgewerkt": "2026-12-29T02:05:15.141Z",
+ "bijgewerkt": "2026-12-29T06:07:21.584Z",
  "mappen": [
   "2x2",
   "3d-printer",
@@ -112,6 +112,7 @@
   "last-layer-corners",
   "left-handed",
   "lefty",
+  "lightning-plane",
   "losing-pressure",
   "magnetic-field",
   "magnetic-field-flip",
