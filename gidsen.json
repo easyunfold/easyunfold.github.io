@@ -1,6 +1,6 @@
 {
  "_uitleg": "Mappen die gidsen.mjs beheert (gidsen, /guides/, aliassen). Niet met de hand aanpassen.",
- "bijgewerkt": "2026-12-29T06:07:21.584Z",
+ "bijgewerkt": "2026-12-29T07:17:55.049Z",
  "mappen": [
   "2x2",
   "3d-printer",
@@ -123,6 +123,8 @@
   "megaminx",
   "mirror",
   "mirror-cube",
+  "moon",
+  "moon-disappeared",
   "no-finger-whistle",
   "one-eyebrow",
   "phone-sales",

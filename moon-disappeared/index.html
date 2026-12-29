@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What If the Moon Disappeared? One-Page Timeline and Season Calculator · Easy Unfold</title>
+<meta name="description" content="What happens if the Moon disappeared: the whole timeline on one page, from the first second to the first million years. With a calculator for your own tide and seasons, myths and sources.">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0A0A0A;--paper:#F2F2EE;--volt:#D4FF00;--red:#FF5A4E;--card:#141414;--line:#2a2a2a;--mute:#b9bab0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink);color:var(--paper);font-family:Inter,system-ui,sans-serif;line-height:1.55}
+main{max-width:880px;margin:0 auto;padding:28px 16px 64px}
+a{color:var(--volt)}
+.top{display:flex;align-items:center;gap:10px;font:700 13px 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--volt);text-decoration:none}
+h1,h2{font-family:Archivo,sans-serif;font-weight:900;line-height:.98;letter-spacing:-.01em}
+h1{font-size:clamp(36px,8vw,64px);margin:22px 0 14px}
+h1 span,h2 span{color:var(--volt)}
+h2{font-size:clamp(28px,5vw,40px);margin:56px 0 14px}
+h3{font-family:Archivo,sans-serif;font-weight:900;font-size:24px;margin:0 0 8px;line-height:1.05}
+.lead{font-size:19px;color:#d9dad2;max-width:680px}
+.video{position:relative;padding-top:56.25%;margin:26px 0 8px;border-radius:14px;overflow:hidden;background:#111;border:1px solid var(--line)}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.toc a{font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;padding:8px 12px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--paper)}
+.answer{margin:30px 0 0;padding:22px 24px;border-left:4px solid var(--volt);background:var(--card);border-radius:0 14px 14px 0}
+.box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;margin-top:16px;min-width:0}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end}
+.row label{display:flex;flex-direction:column;gap:6px;font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);flex:1 1 150px;min-width:0}
+input[type=number],select{min-width:0;width:100%;font:600 18px Inter,sans-serif;padding:10px 12px;border-radius:10px;border:1px solid #444;background:#0d0d0d;color:var(--paper)}
+.out{margin-top:16px;padding:16px;border-radius:12px;background:#0d0d0d;border:1px solid #333;min-height:70px}
+.big{font:900 54px Archivo,sans-serif;color:var(--volt);line-height:1}
+.scale{position:relative;height:16px;border-radius:9px;background:#2a2f28;margin:26px 0 30px}
+.scale i{position:absolute;top:0;height:100%;border-radius:9px;background:var(--volt);opacity:.55}
+.scale b{position:absolute;top:-10px;width:4px;height:36px;background:var(--paper);border-radius:2px}
+.scale span{position:absolute;top:24px;font:700 11px 'JetBrains Mono',monospace;color:var(--mute);transform:translateX(-50%)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:16px}
+.grid .box{margin:0}
+.blocks{display:flex;align-items:flex-end;gap:4px;height:120px;margin-top:14px}
+.blocks div{border-radius:6px 6px 0 0;font:700 11px 'JetBrains Mono',monospace;color:var(--ink);display:flex;align-items:flex-start;justify-content:center;padding-top:4px;min-width:0}
+.weeks{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-top:14px}
+.weeks label{display:flex;gap:10px;align-items:center;background:#0d0d0d;border:1px solid var(--line);border-radius:10px;padding:10px 12px;cursor:pointer;font-size:15px}
+.weeks input{width:22px;height:22px;accent-color:var(--volt);flex:0 0 22px}
+.weeks input:checked+span{opacity:.5;text-decoration:line-through}
+.bar{height:8px;background:#222;border-radius:9px;margin-top:12px;overflow:hidden}.bar i{display:block;height:100%;background:var(--volt);width:0}
+button{font:700 13px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;background:transparent;color:var(--paper);border:1px solid #444;border-radius:999px;padding:10px 14px;cursor:pointer;margin:6px 6px 0 0}
+button:hover{border-color:var(--volt);color:var(--volt)}
+.warn{border:2px solid var(--red);border-radius:14px;padding:16px 18px;margin-top:16px;background:#1d0e0d}
+.warn b{color:var(--red)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+.tw{overflow-x:auto}
+td,th{text-align:left;padding:10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+svg.tr{width:100%;height:auto;margin-top:12px;border-radius:12px;background:#0d0d0d;border:1px solid #333}
+footer{margin-top:60px;color:var(--mute);font-size:14px}
+footer li{margin-bottom:6px;overflow-wrap:anywhere}
+@media print{
+  body{background:#fff;color:#000} .video,.toc,button,.noprint{display:none!important}
+  .box,.answer,.weeks label{background:#fff;border-color:#999;color:#000} .lead{color:#333}
+  h1 span,h2 span,a,.big{color:#000} .warn{background:#fff} .out{background:#fff;color:#000;border-color:#999}
+  input[type=number],select{background:#fff;color:#000} h2{margin-top:28px} .box{page-break-inside:avoid} footer,footer a{color:#222!important}
+  .blocks div{border:1px solid #000}
+}
+
+.row input,.row select{min-width:0;width:100%;box-sizing:border-box}
+.grid .box,.mf .box{min-width:0}
+.big{font:900 56px Archivo,sans-serif;color:var(--volt);line-height:1}
+.steps{padding-left:0}
+.steps li{list-style:none;margin:10px 0;display:flex;gap:12px;align-items:flex-start}
+.steps input{transform:scale(1.4);margin-top:5px;flex:0 0 auto}
+.steps b{color:var(--volt)}
+.steps .done{opacity:.55;text-decoration:line-through}
+.mf{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:16px}
+.mf .box{margin:0}.mf .m{color:var(--red);font-weight:700}
+.starwrap{display:flex;gap:20px;flex-wrap:wrap;align-items:center}
+.starwrap svg{width:260px;max-width:100%;height:auto}
+.card{border:2px dashed #8E9B88;border-radius:14px;padding:18px;margin-top:16px}
+.card ol{margin:8px 0 0 18px;padding:0}.card li{margin:4px 0}
+.printonly{display:none}
+@media print{.noprint,.video{display:none!important}.printonly{display:block!important}.card{border-color:#444;break-inside:avoid}.box{break-inside:avoid}.steps input{transform:none}.big{color:#222!important}}
+
+.aps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:8px;margin-top:10px}
+.ap{display:flex;gap:10px;align-items:center;border:1px solid #3c4a36;border-radius:10px;padding:10px 12px;min-width:0}
+.ap i{margin-left:auto;font-style:normal;color:#8E9B88;font-family:'JetBrains Mono',monospace;font-size:12px;white-space:nowrap}
+.bar{height:26px;border-radius:8px;background:#141a12;border:1px solid #3c4a36;position:relative;overflow:hidden;margin-top:14px}
+.bar b{position:absolute;left:0;top:0;bottom:0;background:var(--volt)}
+.bar s{position:absolute;top:-4px;bottom:-4px;width:3px;background:#F2F2EE}
+.q{margin:10px 0}.q button{margin:4px 6px 4px 0}
+@media print{.bar b{background:#888!important}}
+
+.ck{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.ck input{width:22px;height:22px;accent-color:#D4FF00;flex:0 0 auto;margin-top:2px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center} .row input,.row select{min-width:0;width:170px;padding:10px;border-radius:8px;border:2px solid #2a2a2a;background:#141414;color:inherit;font:600 18px Inter,sans-serif}
+.out{margin-top:12px;font-size:18px;line-height:1.5} .out b{color:#D4FF00}
+table{width:100%;border-collapse:collapse} td{padding:10px;border-bottom:1px solid var(--line);vertical-align:top} th{text-align:left;padding:10px;font:700 13px 'JetBrains Mono',monospace;letter-spacing:1px;color:#D4FF00;border-bottom:2px solid #2a2a2a}
+.tw{overflow-x:auto} small{opacity:.75}
+.cheat{border:2px solid #D4FF00;border-radius:14px;padding:16px}
+@media print{body{background:#fff;color:#000} .box,.answer,.out,.cheat{background:#fff;color:#000;border-color:#999} .out b,th{color:#000} a{color:#000} .video,.toc,button{display:none} h1 span,h2 span{color:#000} input,select{background:#fff!important;color:#000!important;border:1px solid #999!important} .cheat,tr{break-inside:avoid}}
+ h1{text-wrap:balance} li,p{overflow-wrap:anywhere} html,body{max-width:100%} .my tr:last-child td{border-bottom:none}
+.reis{counter-reset:k;list-style:none;padding:0;margin:0} .reis li{counter-increment:k;position:relative;padding:12px 0 12px 58px;border-bottom:1px solid var(--line)} .reis li:last-child{border:none}
+.reis li:before{content:counter(k);position:absolute;left:0;top:14px;font:900 38px Archivo,sans-serif;color:#D4FF00;line-height:1}
+.plek{display:block;font:700 13px 'JetBrains Mono',monospace;letter-spacing:1px;text-transform:uppercase;color:#D4FF00;opacity:1}
+.uit{font:700 22px 'JetBrains Mono',monospace;line-height:1.6;margin-top:14px} .uit b{color:#D4FF00}
+.pp{display:none}
+@media print{@page{size:A4;margin:11mm 13mm} .noprint{display:none!important} .pp{display:block} main{padding:0 2px!important;max-width:none!important;zoom:.87} h1{font-size:34px!important;margin:4px 0 6px!important} .lead{font-size:14px!important;margin:0 0 6px!important}
+h2{font-size:21px!important;margin:13px 0 6px!important;break-after:avoid} .box{padding:4px 14px!important;margin:0!important;break-inside:auto!important} .reis li{padding:7px 0 7px 46px;font-size:14px;line-height:1.35;break-inside:avoid} .reis li:before{color:#000!important;font-size:30px;top:9px}
+.plek{color:#000!important;font-size:11px} td,th{padding:5px 8px!important;font-size:13.5px} .top{color:#000!important} p{font-size:13px;margin:6px 0}}
+.pak{list-style:none;padding:0;margin:0} .ck{break-inside:avoid} #sim{width:100%;height:auto;display:block} .rg{width:100%;accent-color:#D4FF00;margin:14px 0} .knop{background:#D4FF00;color:#0A0A0A;border:0;border-radius:10px;padding:12px 20px;font:800 18px Archivo,sans-serif;cursor:pointer}
+@media print{.ck:last-child{border:none} .ck{padding:4px 0!important;font-size:13px;line-height:1.3} .ck input{width:15px!important;height:15px!important;margin-top:1px!important}}
+</style></head><body><main>
+<a class="top" href="https://www.youtube.com/@EasyUnfold">EASY UNFOLD · HOW IT WORKS</a>
+<h1>If the Moon <span>disappeared tonight</span></h1>
+<p class="lead">The light goes in a second. Most of the tide goes tomorrow. And very slowly, the seasons you know slip away. This is the whole timeline.</p>
+
+<div class="toc"><a href="#reis">Timeline</a><a href="#sleep">With and without</a><a href="#try">Your seasons</a><a href="#ask">See it while it's here</a><a href="#myths">Myths</a><a href="easy-unfold-moon-disappeared-guide.pdf" download>Download PDF</a></div>
+<h2 id="reis">The whole <span>timeline</span></h2>
+<div class="box"><ol class="reis"><li><small class="plek">The first second</small><b>The last moonlight is still on its way.</b> It takes about 1.3 seconds to reach Earth. After that, the Moon is gone from the sky.</li><li><small class="plek">Tonight</small><b>The darkest night you have ever seen.</b> A full Moon is more than a thousand times brighter than Venus. Away from city lights, the Milky Way could show on any clear night.</li><li><small class="plek">Tomorrow</small><b>The tide still comes in, just not as far.</b> The Sun pulls on the ocean too. When Sun and Moon line up, about one third of the tide is the Sun&#x27;s. That third stays.</li><li><small class="plek">The first months</small><b>Shore life and coral lose a signal.</b> The strip of shore that floods and dries gets narrower. Corals that spawn around the full Moon lose one of the cues that keep them together.</li><li><small class="plek">Hundreds of thousands of years</small><b>Earth&#x27;s lean starts to wander.</b> The Moon speeds up the slow sway of our axis. Without it, small tugs from the other planets can build up.</li><li><small class="plek">The first million years</small><b>Other summers, other winters.</b> More lean means hotter summers and colder winters. Hardly any lean means hardly any seasons.</li></ol></div>
+<h2 id="sleep">With <span>and without the Moon</span></h2>
+<div class="box tw my"><table><tr><th></th><th>WITH THE MOON</th><th>WITHOUT</th></tr><tr><td><b>Brightest thing at night</b></td><td>The full Moon</td><td>Venus</td></tr><tr><td><b>High tides a day, on most coasts</b></td><td>Two</td><td>Still two, but lower</td></tr><tr><td><b>Total solar eclipses</b></td><td>Yes</td><td>Never again</td></tr><tr><td><b>Earth&#x27;s path around the Sun</b></td><td>With a small monthly loop</td><td>Almost the same, no loop</td></tr><tr><td><b>How much the lean moves</b></td><td>About 2 degrees</td><td>Usually more than 20, over a very long time</td></tr><tr><td><b>How fast days get longer</b></td><td>Very slowly</td><td>Far more slowly</td></tr></table></div>
+<div class="noprint">
+<h2 id="try">Tip the Earth: <span>your own seasons</span></h2>
+<div class="box"><p>Pick where you live and how far Earth leans. You see how much daylight you get on the longest and the shortest day. Today, the lean is about 23 degrees.</p>
+<label for="lat"><b>Your distance from the equator:</b> <span id="latv"></span></label><input class="rg" id="lat" type="range" min="0" max="70" value="40">
+<label for="sl"><b>Earth's lean:</b> <span id="lv"></span></label><input class="rg" id="sl" type="range" min="0" max="85" value="23">
+<svg id="sim" viewBox="0 0 640 230" role="img" aria-label="Earth leaning, with daylight on the longest and shortest day"></svg>
+<p class="uit" id="uit">&nbsp;</p></div>
+<h2>Your tide <span>without the Moon</span></h2>
+<div class="box"><p>Look up the difference between high and low water at your beach around a full Moon, and fill it in.</p>
+<p><input id="ti" type="number" min="0" step="0.1" value="3" style="width:110px;min-width:0;font:700 20px Inter;padding:8px"> feet or meters, whatever you use</p><p class="uit" id="tu">&nbsp;</p><p><small>A rough estimate: about one third is left. Bays and coastlines can change that.</small></p></div></div>
+<h2 id="ask">See it <span>while it's here</span></h2>
+<div class="box"><p>Things you can only see because we have a Moon, or because it is briefly out of the way.</p><label class="ck"><input type="checkbox" data-k="c0"><span><b>A total solar eclipse.</b> Only possible because the Moon can just cover the Sun. Next ones: 2 August 2027 (southern Spain, North Africa, Middle East) and 22 July 2028 (Australia, New Zealand). Use certified eclipse glasses.</span></label><label class="ck"><input type="checkbox" data-k="c1"><span><b>A spring tide.</b> Go to the coast around a full or a new Moon, when the tides of Sun and Moon stack.</span></label><label class="ck"><input type="checkbox" data-k="c2"><span><b>The dark side, lit by Earth.</b> Look at a thin crescent Moon: the faint glow on the rest is sunlight that bounced off Earth.</span></label><label class="ck"><input type="checkbox" data-k="c3"><span><b>A moonless night.</b> Pick a night around new Moon, far from city lights, and look for the Milky Way. That is every clear night without a Moon.</span></label><label class="ck"><input type="checkbox" data-k="c4"><span><b>Moonrise at full Moon.</b> It comes up around sunset, on the opposite side of the sky.</span></label></div>
+<div class="noprint">
+<h2 id="myths">Myths <span>and facts</span></h2>
+<div class="box tw my"><table><tr><td><b>Without the Moon, Earth would drift away.</b></td><td>Earth circles the Sun, not the Moon. The Moon only swings us around in a small monthly loop.</td></tr><tr><td><b>There would be no more tides.</b></td><td>The Sun makes tides too, a bit less than half as big as the Moon&#x27;s.</td></tr><tr><td><b>Earth would tumble over.</b></td><td>A 1993 study found that a very wide range is possible. Longer simulations in 2012 showed that the lean usually stays within just a part of that range.</td></tr><tr><td><b>The Moon causes the seasons.</b></td><td>The lean of Earth causes the seasons. The Moon helps to keep that lean steady.</td></tr></table></div>
+<h2>Sources</h2><ul><li><a href="https://science.nasa.gov/moon/facts/">NASA: Moon facts</a></li><li><a href="https://oceanservice.noaa.gov/education/tutorial_tides/tides02_cause.html">NOAA: tides and water levels, the role of the Sun</a></li><li><a href="https://flowergarden.noaa.gov/education/coralspawning.html">NOAA Flower Garden Banks: coral spawning</a></li><li><a href="https://www.nature.com/articles/361615a0">Laskar, Joutel and Robutel: Stabilization of the Earth&#x27;s obliquity by the Moon, Nature (1993)</a></li><li><a href="https://arxiv.org/abs/1110.3335">Lissauer, Barnes and Chambers: Obliquity variations of a moonless Earth, Icarus (2012)</a></li><li><a href="https://www.pnas.org/doi/10.1073/pnas.1717689115">Meyers and Malinverno: the length of the day 1.4 billion years ago, PNAS (2018)</a></li></ul>
+<p><small>Images in the video: Moon and stars by NASA's Scientific Visualization Studio, Jupiter by NASA/JPL, Earth textures by NASA and Solar System Scope (CC BY 4.0).</small></p>
+<p><a href="https://www.youtube.com/@EasyUnfold">More explainers on YouTube</a>.</p></div>
+<p><small>Interactive version and sources: easyunfold.github.io/moon-disappeared</small></p>
+</main><script>
+const K='eu-moon-disappeared';let s=JSON.parse(localStorage.getItem(K)||'{}');
+document.querySelectorAll('.ck input').forEach(c=>{c.checked=!!s[c.dataset.k];c.onchange=()=>{s[c.dataset.k]=c.checked;localStorage.setItem(K,JSON.stringify(s))}});
+const G=x=>document.getElementById(x),R=Math.PI/180;
+function uren(la,l){const c=Math.tan(la*R)*Math.tan(l*R);return c>=1?24:24*Math.acos(-c)/Math.PI}
+const u=h=>h>=23.99?'24 hours':h<=.01?'no daylight':Math.floor(h)+' h '+String(Math.round(h%1*60)%60).padStart(2,'0')+' min';
+function teken(){const la=+G('lat').value,l=+G('sl').value,z=uren(la,l),w=24-z;G('latv').textContent=la+' degrees'+(la<5?' (Ecuador, Kenya)':la<20?' (the tropics)':la<33?' (Florida, North India)':la<45?' (New York, Madrid, Tokyo)':la<58?' (London, Amsterdam)':' (Alaska, Scandinavia)');G('lv').textContent=l+' degrees'+(l>21&&l<25?' (today)':'');
+const b=(y,h,n)=>`<text x="250" y="${y-10}" fill="currentColor" font-size="16" font-weight="700" font-family="Inter,sans-serif">${n}</text><rect x="250" y="${y}" width="370" height="34" fill="#26303c"/><rect x="${250+185-370*h/48}" y="${y}" width="${370*h/24}" height="34" fill="#D4FF00"/>`;
+G('sim').innerHTML=`<circle cx="115" cy="115" r="66" fill="#1D4E6B" stroke="#5b6877" stroke-width="3"/><g transform="rotate(${l} 115 115)"><line x1="115" y1="14" x2="115" y2="216" stroke="#D4FF00" stroke-width="6"/><line x1="49" y1="115" x2="181" y2="115" stroke="#fff" stroke-opacity=".5" stroke-width="2"/></g>`+b(50,z,'LONGEST DAY: '+u(z))+b(145,w,'SHORTEST DAY: '+u(w));
+G('uit').innerHTML=l<4?'Hardly any lean: <b>hardly any seasons.</b>':z>=23.99?'<b>Summer without a sunset</b>, winter without a sunrise.':'Difference between summer and winter: <b>'+u(z-w)+'</b> of daylight.'}
+G('lat').oninput=G('sl').oninput=teken;teken();
+G('ti').oninput=()=>{const v=+G('ti').value;G('tu').innerHTML=v>0?'Now: '+v+' &nbsp; Without the Moon: <b>about '+(v/3).toFixed(1)+'</b>':'&nbsp;'};G('ti').oninput();
+</script></body></html>
