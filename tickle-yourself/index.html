@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Why Can't You Tickle Yourself? Three Small Tests to Try at Home · Easy Unfold</title>
+<meta name="description" content="Three small tests that show why you can't tickle yourself: the feather test, the taking-turns test and the tickle-back test. With score boxes, a delay test, myths and sources.">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0A0A0A;--paper:#F2F2EE;--volt:#D4FF00;--red:#FF5A4E;--card:#141414;--line:#2a2a2a;--mute:#b9bab0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink);color:var(--paper);font-family:Inter,system-ui,sans-serif;line-height:1.55}
+main{max-width:880px;margin:0 auto;padding:28px 16px 64px}
+a{color:var(--volt)}
+.top{display:flex;align-items:center;gap:10px;font:700 13px 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--volt);text-decoration:none}
+h1,h2{font-family:Archivo,sans-serif;font-weight:900;line-height:.98;letter-spacing:-.01em}
+h1{font-size:clamp(36px,8vw,64px);margin:22px 0 14px}
+h1 span,h2 span{color:var(--volt)}
+h2{font-size:clamp(28px,5vw,40px);margin:56px 0 14px}
+h3{font-family:Archivo,sans-serif;font-weight:900;font-size:24px;margin:0 0 8px;line-height:1.05}
+.lead{font-size:19px;color:#d9dad2;max-width:680px}
+.video{position:relative;padding-top:56.25%;margin:26px 0 8px;border-radius:14px;overflow:hidden;background:#111;border:1px solid var(--line)}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.toc a{font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;padding:8px 12px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--paper)}
+.answer{margin:30px 0 0;padding:22px 24px;border-left:4px solid var(--volt);background:var(--card);border-radius:0 14px 14px 0}
+.box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;margin-top:16px;min-width:0}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end}
+.row label{display:flex;flex-direction:column;gap:6px;font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);flex:1 1 150px;min-width:0}
+input[type=number],select{min-width:0;width:100%;font:600 18px Inter,sans-serif;padding:10px 12px;border-radius:10px;border:1px solid #444;background:#0d0d0d;color:var(--paper)}
+.out{margin-top:16px;padding:16px;border-radius:12px;background:#0d0d0d;border:1px solid #333;min-height:70px}
+.big{font:900 54px Archivo,sans-serif;color:var(--volt);line-height:1}
+.scale{position:relative;height:16px;border-radius:9px;background:#2a2f28;margin:26px 0 30px}
+.scale i{position:absolute;top:0;height:100%;border-radius:9px;background:var(--volt);opacity:.55}
+.scale b{position:absolute;top:-10px;width:4px;height:36px;background:var(--paper);border-radius:2px}
+.scale span{position:absolute;top:24px;font:700 11px 'JetBrains Mono',monospace;color:var(--mute);transform:translateX(-50%)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:16px}
+.grid .box{margin:0}
+.blocks{display:flex;align-items:flex-end;gap:4px;height:120px;margin-top:14px}
+.blocks div{border-radius:6px 6px 0 0;font:700 11px 'JetBrains Mono',monospace;color:var(--ink);display:flex;align-items:flex-start;justify-content:center;padding-top:4px;min-width:0}
+.weeks{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-top:14px}
+.weeks label{display:flex;gap:10px;align-items:center;background:#0d0d0d;border:1px solid var(--line);border-radius:10px;padding:10px 12px;cursor:pointer;font-size:15px}
+.weeks input{width:22px;height:22px;accent-color:var(--volt);flex:0 0 22px}
+.weeks input:checked+span{opacity:.5;text-decoration:line-through}
+.bar{height:8px;background:#222;border-radius:9px;margin-top:12px;overflow:hidden}.bar i{display:block;height:100%;background:var(--volt);width:0}
+button{font:700 13px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;background:transparent;color:var(--paper);border:1px solid #444;border-radius:999px;padding:10px 14px;cursor:pointer;margin:6px 6px 0 0}
+button:hover{border-color:var(--volt);color:var(--volt)}
+.warn{border:2px solid var(--red);border-radius:14px;padding:16px 18px;margin-top:16px;background:#1d0e0d}
+.warn b{color:var(--red)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+.tw{overflow-x:auto}
+td,th{text-align:left;padding:10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+svg.tr{width:100%;height:auto;margin-top:12px;border-radius:12px;background:#0d0d0d;border:1px solid #333}
+footer{margin-top:60px;color:var(--mute);font-size:14px}
+footer li{margin-bottom:6px;overflow-wrap:anywhere}
+@media print{
+  body{background:#fff;color:#000} .video,.toc,button,.noprint{display:none!important}
+  .box,.answer,.weeks label{background:#fff;border-color:#999;color:#000} .lead{color:#333}
+  h1 span,h2 span,a,.big{color:#000} .warn{background:#fff} .out{background:#fff;color:#000;border-color:#999}
+  input[type=number],select{background:#fff;color:#000} h2{margin-top:28px} .box{page-break-inside:avoid} footer,footer a{color:#222!important}
+  .blocks div{border:1px solid #000}
+}
+
+.row input,.row select{min-width:0;width:100%;box-sizing:border-box}
+.grid .box,.mf .box{min-width:0}
+.big{font:900 56px Archivo,sans-serif;color:var(--volt);line-height:1}
+.steps{padding-left:0}
+.steps li{list-style:none;margin:10px 0;display:flex;gap:12px;align-items:flex-start}
+.steps input{transform:scale(1.4);margin-top:5px;flex:0 0 auto}
+.steps b{color:var(--volt)}
+.steps .done{opacity:.55;text-decoration:line-through}
+.mf{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:16px}
+.mf .box{margin:0}.mf .m{color:var(--red);font-weight:700}
+.starwrap{display:flex;gap:20px;flex-wrap:wrap;align-items:center}
+.starwrap svg{width:260px;max-width:100%;height:auto}
+.card{border:2px dashed #8E9B88;border-radius:14px;padding:18px;margin-top:16px}
+.card ol{margin:8px 0 0 18px;padding:0}.card li{margin:4px 0}
+.printonly{display:none}
+@media print{.noprint,.video{display:none!important}.printonly{display:block!important}.card{border-color:#444;break-inside:avoid}.box{break-inside:avoid}.steps input{transform:none}.big{color:#222!important}}
+
+.aps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:8px;margin-top:10px}
+.ap{display:flex;gap:10px;align-items:center;border:1px solid #3c4a36;border-radius:10px;padding:10px 12px;min-width:0}
+.ap i{margin-left:auto;font-style:normal;color:#8E9B88;font-family:'JetBrains Mono',monospace;font-size:12px;white-space:nowrap}
+.bar{height:26px;border-radius:8px;background:#141a12;border:1px solid #3c4a36;position:relative;overflow:hidden;margin-top:14px}
+.bar b{position:absolute;left:0;top:0;bottom:0;background:var(--volt)}
+.bar s{position:absolute;top:-4px;bottom:-4px;width:3px;background:#F2F2EE}
+.q{margin:10px 0}.q button{margin:4px 6px 4px 0}
+@media print{.bar b{background:#888!important}}
+
+.ck{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.ck input{width:22px;height:22px;accent-color:#D4FF00;flex:0 0 auto;margin-top:2px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center} .row input,.row select{min-width:0;width:170px;padding:10px;border-radius:8px;border:2px solid #2a2a2a;background:#141414;color:inherit;font:600 18px Inter,sans-serif}
+.out{margin-top:12px;font-size:18px;line-height:1.5} .out b{color:#D4FF00}
+table{width:100%;border-collapse:collapse} td{padding:10px;border-bottom:1px solid var(--line);vertical-align:top} th{text-align:left;padding:10px;font:700 13px 'JetBrains Mono',monospace;letter-spacing:1px;color:#D4FF00;border-bottom:2px solid #2a2a2a}
+.tw{overflow-x:auto} small{opacity:.75}
+.cheat{border:2px solid #D4FF00;border-radius:14px;padding:16px}
+@media print{body{background:#fff;color:#000} .box,.answer,.out,.cheat{background:#fff;color:#000;border-color:#999} .out b,th{color:#000} a{color:#000} .video,.toc,button{display:none} h1 span,h2 span{color:#000} input,select{background:#fff!important;color:#000!important;border:1px solid #999!important} .cheat,tr{break-inside:avoid}}
+ h1{text-wrap:balance} li,p{overflow-wrap:anywhere} html,body{max-width:100%} .my tr:last-child td{border-bottom:none}
+#tests{margin-top:22px} .t{margin:0 0 18px} .t h3{font:900 28px Archivo,sans-serif;margin:4px 0 8px} .t ol{margin:0 0 12px;padding-left:22px} .t li{margin:4px 0}
+.plek{display:block;font:700 13px 'JetBrains Mono',monospace;letter-spacing:1px;text-transform:uppercase;color:#D4FF00;opacity:1}
+.vak{display:flex;flex-wrap:wrap;gap:10px} .vak label{flex:1 1 84px;min-width:0;font:700 13px 'JetBrains Mono',monospace} .vak input{display:block;box-sizing:border-box;width:100%;min-width:0;height:48px;margin-top:4px;border:2px solid #6b7280;border-radius:8px;background:transparent;color:inherit;font:800 22px Archivo,sans-serif;text-align:center}
+.uit{font:700 18px 'JetBrains Mono',monospace;color:#D4FF00;margin:10px 0 0} .uit:empty{display:none} .kijk{margin:10px 0 0}
+#vlak{width:100%;height:150px;border:0;border-radius:14px;background:#26303c;color:#fff;font:900 26px Archivo,sans-serif;cursor:pointer;touch-action:manipulation} #vlak.aan{background:#FF8A1E;color:#0A0A0A}
+.knop{background:#D4FF00;color:#0A0A0A;border:0;border-radius:10px;padding:12px 20px;margin:12px 10px 0 0;font:800 18px Archivo,sans-serif;cursor:pointer}
+@media print{@page{size:A4;margin:11mm 13mm} .noprint{display:none!important} #tests{margin-top:0} main{padding:0 2px!important;max-width:none!important;zoom:.87} h1{font-size:36px!important;margin:4px 0 6px!important} .lead{font-size:14.5px!important;margin:0 0 10px!important}
+.box{padding:12px 16px!important;margin:0 0 12px!important;break-inside:avoid} .t h3{font-size:23px!important;margin:2px 0 6px} .t li{font-size:14.5px;line-height:1.4} .plek{color:#000!important;font-size:11.5px} .vak input{height:44px;border-color:#000!important} .uit{display:none} .top{color:#000!important} p{font-size:13.5px;margin:6px 0}}
+</style></head><body><main>
+<a class="top" href="https://www.youtube.com/@EasyUnfold">EASY UNFOLD · HOW IT WORKS</a>
+<h1>Fool your own brain: <span>three small tests</span></h1>
+<p class="lead">You can't tickle yourself, because your brain predicts every touch you make and turns it down. These tests let you feel that happen. Only do them with someone who thinks it's fun too.</p>
+
+<div class="toc"><a href="#tests">The tests</a><a href="#delay">Delay test</a><a href="#myths">Myths</a><a href="#src">Sources</a><a href="easy-unfold-tickle-yourself-guide.pdf" download>Download PDF</a></div>
+<div id="tests"><section class="box t"><small class="plek">Test 1 · 2 people · 2 minutes</small><h3>The feather test</h3><ol><li>Use a feather, a soft brush or a strip of tissue.</li><li>Close your eyes. Stroke the inside of your own forearm for ten seconds.</li><li>Now let the other person do it: same spot, same speed.</li><li>Give both a score from 0 (nothing) to 10 (unbearable).</li></ol><div class="vak"><label>Myself<input inputmode="numeric" data-k="t10" aria-label="The feather test: Myself"></label><label>Somebody else<input inputmode="numeric" data-k="t11" aria-label="The feather test: Somebody else"></label></div><p class="uit" id="u1"></p><p class="kijk">What to look for: your own strokes usually score lower, although the touch is the same.</p></section><section class="box t"><small class="plek">Test 2 · 2 people · a kitchen scale · 3 minutes</small><h3>The taking-turns test</h3><ol><li>Person 1 puts a finger on the scale. Set it to zero.</li><li>Person 2 presses on that finger, up to about 50 grams. Only person 2 looks at the scale.</li><li>Swap. Person 1 presses back exactly as hard as it felt, without looking. Person 2 reads the scale.</li><li>Keep swapping. Write down every number, and only look at the list at the end.</li></ol><div class="vak"><label>Turn 1<input inputmode="numeric" data-k="t20" aria-label="The taking-turns test: Turn 1"></label><label>2<input inputmode="numeric" data-k="t21" aria-label="The taking-turns test: 2"></label><label>3<input inputmode="numeric" data-k="t22" aria-label="The taking-turns test: 3"></label><label>4<input inputmode="numeric" data-k="t23" aria-label="The taking-turns test: 4"></label><label>5<input inputmode="numeric" data-k="t24" aria-label="The taking-turns test: 5"></label><label>6<input inputmode="numeric" data-k="t25" aria-label="The taking-turns test: 6"></label></div><p class="uit" id="u2"></p><p class="kijk">What to look for: in the study from 2003, the force went up by 38% per turn on average.</p></section><section class="box t"><small class="plek">Test 3 · 2 people · 1 minute</small><h3>The tickle-back test</h3><ol><li>Agree on a stop word first. Stop means stop.</li><li>Let the other person tickle your side for five seconds.</li><li>Do it again, but now tickle your own other side at the same moment.</li><li>Score both from 0 to 10.</li></ol><div class="vak"><label>Only them<input inputmode="numeric" data-k="t30" aria-label="The tickle-back test: Only them"></label><label>Both of us<input inputmode="numeric" data-k="t31" aria-label="The tickle-back test: Both of us"></label></div><p class="uit" id="u3"></p><p class="kijk">What to look for: in a small study in Berlin (12 people), it felt about a quarter less ticklish.</p></section></div>
+<div class="noprint">
+<h2 id="delay">Bonus: <span>do you notice the delay?</span></h2>
+<div class="box"><p>In the robot study, the touch came up to 0.3 seconds late, and most people never noticed. Tap the block. It lights up right away, or a little late. Can you tell?</p>
+<button id="vlak">Tap here</button><div><button class="knop" onclick="gok(0)">Right away</button><button class="knop" onclick="gok(1)">It was late</button></div><p class="uit" id="ud"></p>
+<p><small>This tests if you notice a delay. It doesn't make anything tickle, and your screen adds a tiny delay of its own.</small></p></div>
+<h2 id="myths">Myths <span>and facts</span></h2>
+<div class="box tw my"><table><tr><td><b>Nobody can ever tickle themselves.</b></td><td>With a robot that adds a delay of 0.2 seconds, your own touch gets almost as ticklish as a touch from outside.</td></tr><tr><td><b>You need a real person to laugh.</b></td><td>In one experiment people laughed just as much when they believed a machine did it. The machine was fake: somebody was hiding under the table.</td></tr><tr><td><b>Laughing means you enjoy it.</b></td><td>Many people laugh while they want it to stop. Always listen to the word stop.</td></tr><tr><td><b>Scientists know why we laugh.</b></td><td>They have ideas, but that part is still an open question.</td></tr></table></div>
+<h2 id="src">Sources</h2><ul><li><a href="https://gwern.net/doc/psychology/neuroscience/1999-blakemore.pdf">Blakemore, Frith and Wolpert: the two-robot tickle study (1999)</a></li><li><a href="https://web.math.princeton.edu/~sswang/autism/blakemore_frith98_NN.pdf">Blakemore, Wolpert and Frith: the brain scan study (1998)</a></li><li><a href="https://wolpertlab.neuroscience.columbia.edu/sites/default/files/content/papers/SheBayFri03.pdf">Shergill et al.: Two eyes for an eye, the taking-turns study (2003)</a></li><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9489287">Proelss et al.: tickling yourself while being tickled (2022)</a></li><li><a href="https://carta.anthropogeny.org/node/156637">Harris and Christenfeld: can a machine tickle? (1999)</a></li><li><a href="https://bionumbers.hms.harvard.edu/bionumber.aspx?id=106322">Azevedo et al.: number of nerve cells in the human brain (2009)</a></li></ul>
+<p><small>Models in the video: brain by BodyParts3D, © The Database Center for Life Science, CC Attribution 4.0 International. Hands and body: MakeHuman (CC0). Photo: MRI machine with patient, National Institutes of Health (public domain).</small></p>
+<p><a href="https://www.youtube.com/@EasyUnfold">More explainers on YouTube</a>.</p></div>
+<p><small>These are games for home, not science: two people is far too few to prove anything. Video, delay test and sources: easyunfold.github.io/tickle-yourself</small></p>
+</main><script>
+const K='eu-tickle';let s=JSON.parse(localStorage.getItem(K)||'{}');const $=i=>document.getElementById(i),g=k=>parseFloat((s[k]||'').replace(',','.'));
+function reken(){const paar=(i,a,b)=>{const x=g('t'+i+'0'),y=g('t'+i+'1');$('u'+i).textContent=isNaN(x)||isNaN(y)?'':(i==1?(y>x?'The other person wins by '+(y-x)+'. Your brain saw your own hand coming.':y<x?'You tickled yourself better. That is rare: try it again.':'A draw. Try a softer touch.'):(x>0&&y<x?Math.round((x-y)/x*100)+'% less ticklish when you join in.':'No difference this time.'))};paar(1);paar(3);
+const v=[0,1,2,3,4,5].map(j=>g('t2'+j)).filter(x=>x>0);$('u2').textContent=v.length<3?'':'From '+v[0]+' to '+v[v.length-1]+' grams: '+Math.round((Math.pow(v[v.length-1]/v[0],1/(v.length-1))-1)*100)+'% per turn on average.'}
+document.querySelectorAll('.vak input').forEach(c=>{c.value=s[c.dataset.k]||'';c.oninput=()=>{s[c.dataset.k]=c.value;localStorage.setItem(K,JSON.stringify(s));reken()}});reken();
+const D=[0,50,100,150,200,250,300];let d=null,klaar=false,n=0,goed=0;const vl=$('vlak');
+vl.onclick=()=>{if(d===null)d=Math.random()<.4?0:D[1+Math.floor(Math.random()*6)];klaar=true;setTimeout(()=>{vl.className='aan';setTimeout(()=>vl.className='',160)},d)};
+function gok(x){if(!klaar)return;n++;const ok=(d>0)==(x>0);if(ok)goed++;$('ud').textContent=(ok?'Right. ':'Wrong. ')+(d?'It was '+(d/1000)+' seconds late.':'There was no delay.')+' Score: '+goed+' of '+n+'.';d=null;klaar=false}
+</script></body></html>

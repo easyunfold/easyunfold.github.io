@@ -1,6 +1,6 @@
 {
  "_uitleg": "Mappen die gidsen.mjs beheert (gidsen, /guides/, aliassen). Niet met de hand aanpassen.",
- "bijgewerkt": "2026-12-29T16:51:26.118Z",
+ "bijgewerkt": "2026-12-29T16:54:44.765Z",
  "mappen": [
   "2x2",
   "3d-printer",
@@ -173,6 +173,7 @@
   "stuck-trv",
   "swallow-gum",
   "tap-to-pay",
+  "tickle-yourself",
   "tie",
   "tie-a-bow-tie",
   "tie-a-tie",
