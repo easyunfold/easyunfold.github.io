@@ -9,8 +9,12 @@ https://easyunfold.github.io/ : zoekbare bibliotheek van alle video's, Shorts en
 | `gidsen.mjs` | kopieert de gidsen en maakt doorstuurpagina's voor korte links |
 | `bouw.mjs` | bouwt `/`, `/guides/`, `/t/<onderwerp>/`, de balk in elke gids, sitemap |
 | `bieb/app.js`, `bieb/app.css` | de pagina zelf |
+| `bieb/podium.js` | tekeningen van het podium (huis, lichaam, lucht tot zee) op een raster van 96 × 80, met labelposities |
 | `links.json` | socials en voorbeeld-zoekwoorden |
 | `publiceer.sh` | alles hierboven, pushen en nameten (draait mee met elke gids-deploy); met `--als-nieuw` alleen als er iets veranderd is. launchd `nl.max.easyunfold-bibliotheek` doet dat om 09:20, 13:20, 15:20 en 21:20 |
 
-Deelbare links: `/t/cubes/`, `/?view=guides&tool=calc`, `/?view=shorts&topic=skills`, `/?kind=myth`, `/?q=lava`, `/?v=<video-ID>`.
+Podium: plekken per scène staan in `bieb.config.json` onder `podium` (regex op titel), het spel onder `quiz` (uitleg altijd uit de video zelf).
+Video aanvragen: de bezoeker plaatst "Unfold this: ..." als reactie; `_gedeeld/youtube-kanalen/verzoeken.mjs` filtert en zet hem als kandidaat in de planning.
+
+Deelbare links: `/?scene=house` (ook `body`, `dive`, `quiz`), `/t/cubes/`, `/?view=guides&tool=calc`, `/?view=shorts&topic=skills`, `/?kind=myth`, `/?q=lava`, `/?v=<video-ID>`.
 Onderwerpen: cubes, games, animals, fitness, space, history, earth, home, tech, mind, skills, body.

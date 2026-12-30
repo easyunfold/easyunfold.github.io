@@ -132,7 +132,13 @@ for (const v of videos) {
 
 // ---------- wegschrijven
 for (const v of videos) { delete v.v; delete v._lang; if (v.embed) delete v.embed; else v.e = 0; delete v.embed; if (!v.h.length) delete v.h; if (!v.g) delete v.g; }
-const data = { onderwerpen: cfg.onderwerpen.map(({ id, naam, kop }) => ({ id, naam, kop })), plekken: cfg.plekken.map(([n, , la, lo]) => [n, la, lo]), uitgelicht: cfg.uitgelicht.filter((i) => pubId.has(i)), videos, gidsen };
+// podium: per plek de lange video's (nieuwste eerst), anders Shorts; lege plekken vallen weg
+const podium = Object.fromEntries(Object.entries(cfg.podium).map(([scene, plekken]) => [scene, plekken.map(([k, naam, regel, sub]) => { const m = videos.filter((v) => new RegExp(regel, 'i').test(v.t)), l = m.filter((v) => !v.s); return [k, naam, (l.length ? l : m.slice(0, 3)).map((v) => v.id), sub]; }).filter((q) => q[2].length)]));
+const quiz = cfg.quiz.filter(([id]) => pubId.has(id)).map(([id, s, w, u]) => [id, s, w ? 1 : 0, u]);
+// verzoeken van kijkers die de drempel haalden, met hun stand (gefilterde vraag, nooit een naam)
+const planning = Object.fromEntries((lees(path.join(os.homedir(), 'Documents/02-YouTube/easy-unfold/03-ideeen/planning.json'), {}).onderwerpen || []).map((o) => [o.slug, o.status]));
+const verzoeken = Object.values(lees(path.join(os.homedir(), 'Documents/02-YouTube/_gedeeld/youtube-kanalen/data/verzoeken.json'), {})).filter((e) => e.status === 'planning' && ['open', 'bezig', 'klaar'].includes(planning[e.slug])).sort((a, b) => b.tijd.localeCompare(a.tijd)).slice(0, 8).map((e) => [e.vraag, planning[e.slug]]);
+const data = { podium, quiz, verzoeken, onderwerpen: cfg.onderwerpen.map(({ id, naam, kop }) => ({ id, naam, kop })), plekken: cfg.plekken.map(([n, , la, lo]) => [n, la, lo]), uitgelicht: cfg.uitgelicht.filter((i) => pubId.has(i)), videos, gidsen };
 const a = schrijf(path.join(BIEB, 'data.js'), 'window.EU=' + JSON.stringify(data).replace(/</g, '\\u003c') + ';\n');
 const b = schrijf(path.join(BIEB, 'zoek.json'), JSON.stringify(zoek));
 const lang = videos.filter((v) => !v.s);

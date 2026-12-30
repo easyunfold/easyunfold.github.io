@@ -49,9 +49,10 @@ ${FONT}
 <header class="top w"><a class="logo" href="/">${LOGO}<span>Easy <b>Unfold</b></span></a><nav class="soc" aria-label="Social">${soc}</nav><a class="btn" href="${esc(href('youtube'))}" rel="noopener">Subscribe</a></header>
 <main>
 <section class="hero w"><div><h1>${esc(h1)}</h1>
-<form class="zoek" id="zf" role="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg><label class="vh" for="q">Search every video and guide</label><input id="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="Search any question"><button type="button" id="leegq" aria-label="Clear search" hidden>×</button></form>
-<p class="hint">Finds the exact second we say it. Try ${c.voorbeelden.map((q) => `<button data-q="${esc(q)}">${esc(q)}</button>`).join('')}<button id="verras">or surprise me</button></p></div>
-<div class="bol"><canvas id="bol" tabindex="0" role="img" aria-label="Globe with every place we made a video about. Use the arrow keys to move between places and Enter to play."></canvas><button id="volgende" class="vh">Next place on the globe</button><button class="plek" id="plek"></button></div></section>
+<form class="zoek" id="zf" role="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg><label class="vh" for="q">Search every video and guide</label><input id="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="Search any question"><button type="button" id="leegq" aria-label="Clear search" hidden>×</button><div class="tips" id="tips" hidden></div></form>
+<p class="hint">Finds the exact second we say it. Try ${c.voorbeelden.map((q) => `<button data-q="${esc(q)}">${esc(q)}</button>`).join('')}<button id="verras">or surprise me</button><button id="vraagaan">Ask for a video</button></p><button class="verder" id="verder" hidden></button></div>
+<div class="podium"><div class="scenes" role="tablist" aria-label="Ways to explore"><button role="tab" data-scene="world" aria-selected="true">World</button><button role="tab" data-scene="house">House</button><button role="tab" data-scene="body">Body</button><button role="tab" data-scene="dive">Sky to sea</button><button role="tab" data-scene="quiz">True or false</button></div>
+<div class="bol"><canvas id="bol" tabindex="0" role="img" aria-label="Globe with every place we made a video about"></canvas><div class="labels" id="labels"></div></div><p class="vraag" id="vraag"></p><div class="paneel" id="paneel"></div></div></section>
 <section class="tijd"><div class="w"><div class="tr"><h2><label for="min">I have <output id="minuit" for="min">15</output> minutes</label></h2><input type="range" id="min" min="1" max="45" value="15"><label class="vh" for="tijdtopic">Topic</label><select id="tijdtopic"></select></div>
 <div class="rol" id="rol"></div><div class="tr"><p id="tijdzin"></p><button class="btn stil" id="husselen">Shuffle</button><a class="btn" id="speelrol" target="_blank" rel="noopener" href="${esc(href('video'))}">Play all on YouTube</a></div></div></section>
 <div id="lib"><div class="balk"><div class="w"><div class="tabs" role="tablist" aria-label="What to show"><button role="tab" data-view="videos">Videos<sup>${lang.length}</sup></button><button role="tab" data-view="shorts">Shorts<sup>${shorts.length}</sup></button><button role="tab" data-view="guides">Guides &amp; tools<sup>${D.gidsen.length}</sup></button><button role="tab" data-view="saved">Saved<sup id="nsaved">0</sup></button></div>
@@ -63,12 +64,15 @@ ${FONT}
 <label class="vh" for="f-sort">Order</label><select id="f-sort"><option value="new">Newest first</option><option value="popular">Most watched</option><option value="short">Shortest first</option><option value="old">Oldest first</option></select>
 <button class="wis" id="wis" hidden>Clear</button><button class="wis" id="deelview">Copy link to this list</button><p id="telling" role="status"></p></div>
 <section class="gezegd" id="gezegd" hidden></section><div class="rooster" id="rooster"></div><div class="leeg" id="leeg" hidden></div><button class="btn stil meer" id="meer" hidden></button></div></div>
+<section class="aanvraag" id="ask"><div class="w"><div><h2>Ask for a video</h2><p>Type your question. If we already made it, you can watch it right now. If not, it goes on our list.</p></div>
+<div><form id="af"><label class="vh" for="aq">Your question</label><input id="aq" type="text" maxlength="80" autocomplete="off" placeholder="How do magnets work?"><button class="btn">Ask for it</button></form><div id="auit" role="status"></div><div id="averz"></div></div></div></section>
 </main>
 <section class="index"><div class="w"><h2>${view === 'guides' ? 'Every guide' : 'Everything, unfolded'}</h2><div class="ko">${secties}</div></div></section>
-<footer class="w"><p>What you watched and saved stays on this device. Videos play through YouTube.</p><a href="/">Library</a><a href="/guides/">Guides</a><a href="${esc(href('instagram'))}" rel="noopener">Instagram</a><a href="${esc(href('tiktok'))}" rel="noopener">TikTok</a><a class="btn" href="${esc(href('youtube'))}" rel="noopener">Subscribe on YouTube</a></footer>
+<footer class="w"><p>What you watched and saved stays on this device. Videos play through YouTube.</p><a href="/">Library</a><a href="/guides/">Guides</a><a href="/#ask">Ask for a video</a><a href="${esc(href('instagram'))}" rel="noopener">Instagram</a><a href="${esc(href('tiktok'))}" rel="noopener">TikTok</a><a class="btn" href="${esc(href('youtube'))}" rel="noopener">Subscribe on YouTube</a></footer>
 <dialog id="speler" aria-labelledby="stitel"><div class="blad" id="blad"></div></dialog>
 <div class="toast" id="toast" role="status" hidden></div>
 <script src="${v('bieb/data.js')}"></script>
+<script src="${v('bieb/podium.js')}"></script>
 <script src="${v('bieb/app.js')}"></script>
 </body>
 </html>

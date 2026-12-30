@@ -356,5 +356,359 @@
   "JAhdLX7VXcU": "repressurise-boiler",
   "ZPy18d3sBe8": "reset-breaker",
   "-SnuPx8J2yQ": "toilet-running"
- }
+ },
+ "_podium": "Podium bovenaan de pagina: per scène een plek [sleutel, label, regex op de titel, bijschrift]. De tekening per sleutel staat in bieb/podium.js. Plek zonder openbare video verdwijnt vanzelf; nieuwe video's komen er vanzelf bij.",
+ "podium": {
+  "house": [
+   [
+    "solar",
+    "Solar panels",
+    "solar panel",
+    ""
+   ],
+   [
+    "wifi",
+    "Wi-Fi",
+    "\\bwifi\\b",
+    ""
+   ],
+   [
+    "alarm",
+    "Alarm",
+    "smoke alarm",
+    ""
+   ],
+   [
+    "window",
+    "Window",
+    "condensation|mirror fogging",
+    ""
+   ],
+   [
+    "bed",
+    "Sheets",
+    "fitted sheet",
+    ""
+   ],
+   [
+    "toilet",
+    "Toilet",
+    "toilet",
+    ""
+   ],
+   [
+    "drain",
+    "Drain",
+    "unclog a drain",
+    ""
+   ],
+   [
+    "wall",
+    "Walls",
+    "drywall|hang a picture|wall light|wall hole",
+    ""
+   ],
+   [
+    "radiator",
+    "Radiator",
+    "radiator",
+    ""
+   ],
+   [
+    "microwave",
+    "Microwave",
+    "microwave",
+    ""
+   ],
+   [
+    "washer",
+    "Washer",
+    "washing machine",
+    ""
+   ],
+   [
+    "heatpump",
+    "Heat pump",
+    "heat pump",
+    ""
+   ],
+   [
+    "boiler",
+    "Boiler",
+    "boiler",
+    ""
+   ],
+   [
+    "breaker",
+    "Breaker",
+    "breaker",
+    ""
+   ],
+   [
+    "car",
+    "Car",
+    "\\btire\\b|jump start",
+    ""
+   ]
+  ],
+  "body": [
+   [
+    "brain",
+    "Brain",
+    "dream|time go faster|overthink|compare ourselves|guilty|hyperarousal|fall asleep|meditate|programmed to think",
+    ""
+   ],
+   [
+    "brow",
+    "Eyebrow",
+    "eyebrow",
+    ""
+   ],
+   [
+    "nose",
+    "Nose",
+    "cold weather",
+    ""
+   ],
+   [
+    "mouth",
+    "Mouth",
+    "whistle|click your tongue|roll your r",
+    ""
+   ],
+   [
+    "lungs",
+    "Lungs",
+    "hiccup|yawn|vo2",
+    ""
+   ],
+   [
+    "skin",
+    "Skin",
+    "goosebumps",
+    ""
+   ],
+   [
+    "stomach",
+    "Stomach",
+    "swallow gum",
+    ""
+   ],
+   [
+    "nerve",
+    "Vagus nerve",
+    "vagus|anesthesia",
+    ""
+   ],
+   [
+    "heart",
+    "Heart",
+    "heart rate|hrv|blood pressure|zone 2",
+    ""
+   ],
+   [
+    "blood",
+    "Blood",
+    "blood blue",
+    ""
+   ],
+   [
+    "muscle",
+    "Muscles",
+    "pull-?up|muscle up",
+    ""
+   ],
+   [
+    "hand",
+    "Hands",
+    "knuckles|fingers wrinkle|left-handed|snap your fingers",
+    ""
+   ]
+  ],
+  "dive": [
+   [
+    "hole",
+    "Black hole",
+    "black hole",
+    "light-years away"
+   ],
+   [
+    "gps",
+    "GPS satellites",
+    "\\bgps\\b",
+    "20,200 km up"
+   ],
+   [
+    "vortex",
+    "Polar vortex",
+    "polar vortex",
+    "about 30 km up"
+   ],
+   [
+    "sky",
+    "Blue sky",
+    "sky blue",
+    ""
+   ],
+   [
+    "plane",
+    "Jet plane",
+    "jet engine|strikes a plane",
+    "about 11 km up"
+   ],
+   [
+    "everest",
+    "Mount Everest",
+    "everest",
+    "8.8 km up"
+   ],
+   [
+    "canyon",
+    "Grand Canyon",
+    "grand canyon",
+    ""
+   ],
+   [
+    "magma",
+    "Yellowstone",
+    "yellowstone",
+    "magma below"
+   ],
+   [
+    "ice",
+    "Under ice",
+    "greenland's ice|beneath antarctica",
+    ""
+   ],
+   [
+    "zealandia",
+    "Zealandia",
+    "zealandia",
+    "hidden continent"
+   ],
+   [
+    "fall",
+    "Underwater waterfall",
+    "waterfall",
+    ""
+   ],
+   [
+    "cable",
+    "Internet cable",
+    "cross the ocean",
+    "on the seabed"
+   ],
+   [
+    "trench",
+    "Mariana Trench",
+    "mariana",
+    "10.9 km down"
+   ]
+  ]
+ },
+ "_quiz": "Waar of niet waar: [video-ID, stelling, klopt het, uitleg]. Uitleg altijd uit de video zelf halen.",
+ "quiz": [
+  [
+   "tHfTNAiGVp0",
+   "Bats are blind.",
+   false,
+   "Not one of the 1,400-plus kinds is. Their small eyes work well in dim light."
+  ],
+  [
+   "CttfPk9G1A8",
+   "A goldfish forgets everything after three seconds.",
+   false,
+   "In experiments, goldfish still knew what they had learned days later."
+  ],
+  [
+   "xxZZL5xcLjo",
+   "The glass in old windows slowly flows down.",
+   false,
+   "Glass is a solid. Old panes were uneven from the day they were made."
+  ],
+  [
+   "fUkafGPedJ0",
+   "Blood is blue until it touches air.",
+   false,
+   "It is always red. The blue is light bouncing off your skin."
+  ],
+  [
+   "8MmOztKoioE",
+   "Cracking your knuckles gives you arthritis.",
+   false,
+   "One doctor cracked the knuckles of one hand for sixty years. Neither hand got arthritis."
+  ],
+  [
+   "9Na583GJC3A",
+   "The Sahara used to be green.",
+   true,
+   "Until about 5,000 years ago it had lakes, hippos and fishing villages."
+  ],
+  [
+   "DWefJEUOxMM",
+   "Mount Everest is still growing.",
+   true,
+   "By about two millimetres a year."
+  ],
+  [
+   "q7_KQz8pfzY",
+   "A giant lake of lava sits under Yellowstone.",
+   false,
+   "It is hot rock, mostly solid, with a little melted rock in the gaps."
+  ],
+  [
+   "yfNffAKyPPM",
+   "One dog year equals seven human years.",
+   false,
+   "The first year is more like fifteen. Later on it is four or five."
+  ],
+  [
+   "bUf_RRoEIdM",
+   "Messages between continents mostly travel by satellite.",
+   false,
+   "More than 99 percent goes through cables on the seabed."
+  ],
+  [
+   "OTt9u6-MlX0",
+   "Swallowed gum stays inside you for seven years.",
+   false,
+   "It is usually gone within a few days."
+  ],
+  [
+   "cv5cjj-vl3U",
+   "Iceland gets wider every year.",
+   true,
+   "By about two centimetres, on average."
+  ],
+  [
+   "Qx5ZtixQfO0",
+   "The Taj Mahal is made of solid marble.",
+   false,
+   "The marble is a skin on a brick building."
+  ],
+  [
+   "83uRvsBZK4o",
+   "Much of the Great Wall of China is built with dirt.",
+   true,
+   "Packed earth, reeds and, in some places, sticky rice."
+  ],
+  [
+   "pbl87xyDqKs",
+   "Your phone sends a signal to GPS satellites.",
+   false,
+   "It only listens, and works out its own position."
+  ],
+  [
+   "t1tega12DHY",
+   "Someone has survived a falling elevator.",
+   true,
+   "One woman did. The video shows how."
+  ],
+  [
+   "JUXBKooqS0o",
+   "Scientists found leaves under Greenland's ice.",
+   true,
+   "The ice has not always been there."
+  ]
+ ]
 }
