@@ -351,5 +351,7 @@ $('#tijdtopic').innerHTML = '<option value="">about anything</option>' + D.onder
 if (S.topic) $('#tijdtopic').value = S.topic;
 teken(); vulTijd(); verder();
 const wens = new URLSearchParams(location.search).get('scene'); podium = maakPodium(); podium?.toon(wens || { home: 'house', body: 'body', fitness: 'body', mind: 'body', space: 'dive', animals: 'quiz' }[START.topic] || 'world', true); if (S.q) laadSpraak().then(teken);
-if (eerste && V[eerste]) { history.replaceState(null, '', maakUrl()); open(eerste); } else if (location.search && !START.topic && !wens) $('#lib').scrollIntoView();
+if (eerste && V[eerste]) { history.replaceState(null, '', maakUrl()); open(eerste); }
+// een link opent altijd helemaal bovenaan (Instagram plakt ?fbclid= achter de link); alleen terug/vooruit houdt zijn plek, en #ask gaat naar het aanvraagvak
+if (performance.getEntriesByType('navigation')[0]?.type !== 'back_forward' && !location.hash) { history.scrollRestoration = 'manual'; scrollTo(0, 0); addEventListener('load', () => { scrollTo(0, 0); history.scrollRestoration = 'auto'; }, { once: true }); }
 })();
