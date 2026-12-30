@@ -10,7 +10,7 @@ https://easyunfold.github.io/ : zoekbare bibliotheek van alle video's, Shorts en
 | `bouw.mjs` | bouwt `/`, `/guides/`, `/t/<onderwerp>/`, de balk in elke gids, sitemap |
 | `bieb/app.js`, `bieb/app.css` | de pagina zelf |
 | `links.json` | socials en voorbeeld-zoekwoorden |
-| `publiceer.sh` | gidsen en pagina's bouwen, pushen en nameten (draait mee met elke gids-deploy); `bibliotheek.mjs` draai je vooraf zelf |
+| `publiceer.sh` | alles hierboven, pushen en nameten (draait mee met elke gids-deploy); met `--als-nieuw` alleen als er iets veranderd is. launchd `nl.max.easyunfold-bibliotheek` doet dat om 09:20, 13:20, 15:20 en 21:20 |
 
 Deelbare links: `/t/cubes/`, `/?view=guides&tool=calc`, `/?view=shorts&topic=skills`, `/?kind=myth`, `/?q=lava`, `/?v=<video-ID>`.
 Onderwerpen: cubes, games, animals, fitness, space, history, earth, home, tech, mind, skills, body.

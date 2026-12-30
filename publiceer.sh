@@ -1,10 +1,20 @@
 #!/bin/bash
 # Bouwt de linkpagina, pusht naar GitHub en meet de live pagina na.
-# Gebruik: ./publiceer.sh   (links aanpassen in links.json)
+# Gebruik: ./publiceer.sh [--als-nieuw]   (--als-nieuw: alleen publiceren als er iets veranderd is)
 set -euo pipefail
 cd "$(dirname "$0")"
+SLOT=.git/publiceer.slot
+for i in $(seq 1 30); do
+  mkdir "$SLOT" 2>/dev/null && break
+  [ -n "$(find "$SLOT" -maxdepth 0 -mmin +20 2>/dev/null)" ] && rmdir "$SLOT" 2>/dev/null && continue
+  [ "$i" = 30 ] && { echo "FOUT: er loopt al een publicatie"; exit 1; }
+  sleep 10
+done
+trap 'rmdir "$SLOT" 2>/dev/null || true' EXIT
+node bibliotheek.mjs || echo "LET OP: bibliotheek niet ververst, de vorige gegevens blijven staan"
 node gidsen.mjs
 node bouw.mjs
+if [ "${1:-}" = "--als-nieuw" ] && [ -z "$(git status --porcelain)" ]; then echo "$(date '+%F %T') niets nieuws"; exit 0; fi
 EIG=$(python3 -c 'import json;print(json.load(open("links.json"))["eigenaar"])')
 REPO=$(python3 -c 'import json;print(json.load(open("links.json"))["repo"])')
 URL=$(python3 -c 'import json;print(json.load(open("links.json"))["url"])')
