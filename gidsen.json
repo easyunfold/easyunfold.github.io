@@ -1,6 +1,6 @@
 {
  "_uitleg": "Mappen die gidsen.mjs beheert (gidsen, /guides/, aliassen). Niet met de hand aanpassen.",
- "bijgewerkt": "2026-12-29T16:54:44.765Z",
+ "bijgewerkt": "2026-12-30T02:10:48.292Z",
  "mappen": [
   "2x2",
   "3d-printer",
@@ -28,6 +28,8 @@
   "breathing",
   "breathing-timer",
   "burrito",
+  "catan",
+  "catan-cheat-sheet",
   "change-a-tire",
   "chess",
   "chess-beginners",
@@ -211,6 +213,7 @@
   "why-are-people-left-handed",
   "why-do-we-hiccup",
   "why-we-dream",
+  "win-catan",
   "wrinkly-fingers",
   "year-book",
   "yellowstone",
