@@ -17,6 +17,8 @@ const yt = (v, t) => (v.s ? `https://www.youtube.com/shorts/${v.id}` : `https://
 const op = { lees(k) { try { return new Set(JSON.parse(localStorage.getItem(k)) || []); } catch { return new Set(); } }, zet(k, s) { try { localStorage.setItem(k, JSON.stringify([...s])); } catch {} } };
 const gezien = op.lees('eu-seen'), bewaard = op.lees('eu-saved');
 const I = {
+  pdf: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg>',
+  speel: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z"/></svg>',
   bew: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 3h12v18l-6-5-6 5z"/></svg>',
   play: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg>',
 };
@@ -91,10 +93,19 @@ function kaart(v, groot) {
   return `<article class="k${groot ? ' groot' : ''}${v.s ? ' sh' : ''}"><div class="beeld">${vel ? `<img class="vel" src="/bieb/gids/${g.s}.webp" alt="" loading="lazy">` : ''}<img src="${duim(v, groot)}" alt="" loading="${groot ? 'eager' : 'lazy'}"><span class="duur">${tijd(v.d)}</span>${gezien.has(v.id) ? `<span class="gezien">${C.gezien}</span>` : ''}</div>
 <h3><a class="open" href="${yt(v)}" data-v="${v.id}">${esc(v.t)}</a></h3><p class="meta">${esc(O[v.o].naam)}</p>${groot ? `<p class="intro">${esc(v.i.split('\n')[0])}</p>` : ''}${vel ? `<p class="gl">+ free ${esc(WAT1[g.w[0]].toLowerCase())}</p>` : ''}${bewKnop(v)}</article>`;
 }
+// omslag: korte naam groot, het onderwerp in beeld en het echte PDF-blad dat erachter uitsteekt
+const hoofd = (g) => ['calc', 'play', 'track'].find((w) => g.w.includes(w)) || g.w[0];
+function boek(g) {
+  const live = !['check', 'sheet'].includes(hoofd(g)), regels = [[]];
+  for (const w of g.n.split(' ')) { const r = regels[regels.length - 1]; if (r.length && (r.join(' ') + ' ' + w).length > Math.max(9, ...g.n.split(' ').map((x) => x.length))) regels.push([w]); else r.push(w); }
+  const lang = Math.max(...regels.map((r) => r.join(' ').length));
+  return `<div class="boek${live ? ' live' : ''}" aria-hidden="true">${g.c ? `<img class="blad" src="/bieb/gids/${g.s}.webp" alt="" loading="lazy">` : ''}<div class="omslag"><p style="--n:${lang};--r:${regels.length}">${regels.map((r) => esc(r.join(' '))).join('<br>')}</p><div class="foto">${g.k ? `<img src="/bieb/kaart/${g.s}.webp" alt="" loading="lazy">` : ''}<span>${esc(WAT1[hoofd(g)])}</span></div></div></div>`;
+}
+const kortT = (t) => (/^(.{12,}?)(?:: | · |(?<=\?) | \+ | \()/.exec(t)?.[1] || t);
 function gidsKaart(g) {
-  const v = V[g.v], b = g.c ? `/bieb/gids/${g.s}.webp` : '';
-  return `<article class="k"><div class="beeld">${b ? `<img class="a" src="${b}" alt="" loading="lazy"><img class="b" src="${b}" alt="" loading="lazy">` : ''}</div>
-<h3><a class="open" href="/${g.s}/">${esc(g.t)}</a></h3><p class="meta">${g.w.map((w) => esc(WAT1[w])).join(', ')}</p><div class="acties">${g.f ? `<a href="/${g.s}/${esc(g.f)}" download>PDF</a>` : ''}${v ? `<button data-v="${v.id}">Watch the video</button>` : '<span class="meta">Video coming soon</span>'}</div></article>`;
+  const v = V[g.v], over = g.w.filter((w) => w !== hoofd(g));
+  return `<article class="k">${boek(g)}
+<h3><a class="open" href="/${g.s}/">${esc(kortT(g.t))}</a></h3>${over.length ? `<p class="meta">+ ${over.map((w) => esc(WAT1[w].toLowerCase())).join(', ')}</p>` : ''}<div class="acties">${g.f ? `<a href="/${g.s}/${esc(g.f)}" download aria-label="Download the PDF: ${esc(g.n)}">${I.pdf}PDF</a>` : ''}${v ? `<button data-v="${v.id}" aria-label="Watch the video: ${esc(g.n)}">${I.speel}Video</button>` : ''}</div></article>`;
 }
 function teken() {
   const sch = S.view === '' ? 'home' : S.view === 'ask' ? 'ask' : 'lib', menu = [...document.querySelectorAll('.menu [data-ga]')];
@@ -157,7 +168,7 @@ function open(id, t = 0, duw = true) {
   $('#blad').innerHTML = `<div class="speler${v.s ? ' st' : ''}"><button class="dicht" id="dicht" aria-label="Close">×</button><div class="vak">${v.e === 0 ? `<a class="uit" href="${yt(v)}" rel="noopener"><span class="btn">Watch on YouTube</span></a>` : `<iframe src="${src}" title="${esc(v.t)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`}</div></div>
 <div class="in"><div><h2 id="stitel" tabindex="-1">${esc(v.t)}</h2><div class="knop"><a class="btn" id="opyt" href="${yt(v, t)}" target="_blank" rel="noopener">${I.play}Watch on YouTube</a><button class="btn stil" data-bew="${v.id}" aria-pressed="${bewaard.has(v.id)}">${bewaard.has(v.id) ? 'Saved' : 'Save'}</button><button class="btn stil" id="deel">${DEEL ? 'Share' : 'Copy link'}</button>${verder[0] ? `<button class="btn stil" data-v="${verder[0].id}">Next one</button>` : ''}</div><p class="tk">${esc(v.i)}</p>
 ${v.h ? `<h3 style="margin-top:30px">Jump to</h3><ol class="hfd">${v.h.map((h) => `<li><button data-sec="${h[0]}"><span>${tijd(h[0])}</span>${esc(h[1])}</button></li>`).join('')}</ol>` : ''}</div>
-<div>${g ? `<div class="gk">${g.c ? `<img src="/bieb/gids/${g.s}.webp" alt="">` : '<span></span>'}<div><h3>${esc(g.t)}</h3><p>${esc(g.w.map((w) => WAT1[w]).join(', '))}. Free, no sign-up.</p><a class="btn" href="/${g.s}/">Open the guide</a>${g.f ? `<a class="btn stil" href="/${g.s}/${esc(g.f)}" download>PDF</a>` : ''}</div></div>` : ''}
+<div>${g ? `<div class="gk">${g.k ? `<img src="/bieb/kaart/${g.s}.webp" alt="">` : g.c ? `<img src="/bieb/gids/${g.s}.webp" alt="">` : '<span></span>'}<div><h3>${esc(kortT(g.t))}</h3><p>${esc(g.w.map((w) => WAT1[w]).join(', '))}. Free, no sign-up.</p><a class="btn" href="/${g.s}/">Open the guide</a>${g.f ? `<a class="btn stil" href="/${g.s}/${esc(g.f)}" download>PDF</a>` : ''}</div></div>` : ''}
 ${anders.length ? `<h3>${v.s ? 'The full story' : 'The short version'}</h3><ul class="vv">${anders.map((x) => rij(x)).join('')}</ul>` : ''}
 ${verder.length ? `<h3>More ${esc(O[v.o].naam.toLowerCase())}</h3><ul class="vv">${verder.map((x) => rij(x)).join('')}</ul>` : ''}</div></div>`;
   if (!dlg.open) { dlg.showModal(); document.documentElement.style.overflow = 'hidden'; }

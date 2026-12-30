@@ -102,12 +102,27 @@ gidsen.sort((a, b) => (b.p || '9').localeCompare(a.p || '9') || a.s.localeCompar
 // ---------- beelden (alleen wat ontbreekt of veranderd is)
 const oudBeeld = lees(path.join(REPO, '.beeldcache.json'), {}), beeld = {};
 const nieuwBeeld = async (bron, doel, maak) => { const k = path.relative(REPO, doel), m = `${fs.statSync(bron).size}-${Math.round(fs.statSync(bron).mtimeMs)}`; beeld[k] = m; if (oudBeeld[k] === m && fs.existsSync(doel)) return; await maak(); };
-for (const d of ['gids', 'shorts']) fs.mkdirSync(path.join(BIEB, d), { recursive: true });
+for (const d of ['gids', 'kaart', 'shorts']) fs.mkdirSync(path.join(BIEB, d), { recursive: true });
 await pool(gidsen, async (g) => {
   if (!g.f) return;
   const bron = path.join(SITE, g.s, g.f), doel = path.join(BIEB, 'gids', `${g.s}.webp`);
   try { await nieuwBeeld(bron, doel, async () => { const t = path.join(os.tmpdir(), `eu-${g.s}.png`); await draai('sips', ['-s', 'format', 'png', '--resampleWidth', '900', bron, '--out', t]); await draai('cwebp', ['-quiet', '-q', '78', '-resize', '480', '0', t, '-o', doel]); fs.unlinkSync(t); }); } catch (e) { console.error(`geen omslag voor gids ${g.s}: ${e.message.slice(0, 120)}`); }
   if (fs.existsSync(doel)) g.c = 1;
+});
+// omslag per gids: vierkante uitsnede uit thumbnail A van de video (cfg.kaarten), of de lokale thumbnail als de video nog niet live is
+const PROD = path.join(os.homedir(), 'Documents/02-YouTube/easy-unfold/05-productie');
+const prod = fs.existsSync(PROD) ? fs.readdirSync(PROD) : [];
+await pool(gidsen, async (g) => {
+  const [naam, x, y, b, bron] = cfg.kaarten?.[g.s] || [g.t.split(/:| [·+(]|\?/)[0].replace(/^(how to|how|what is|why do|why) /i, ''), 760, 100, 520];
+  g.n = naam;
+  const doel = path.join(BIEB, 'kaart', `${g.s}.webp`), k = path.relative(REPO, doel), m = [bron || g.v || 'lokaal', x, y, b].join();
+  beeld[k] = m;
+  if (oudBeeld[k] !== m || !fs.existsSync(doel)) try {
+    const t = path.join(os.tmpdir(), `eu-kaart-${g.s}.jpg`), map = prod.find((d) => d.replace(/^\d+-/, '') === g.s), lokaal = bron ? path.join(PROD, bron) : map && path.join(PROD, map, 'export/thumb-A.jpg');
+    if (g.v && !bron) await draai('curl', ['-sf', '-m', '30', '-o', t, `https://i.ytimg.com/vi/${g.v}/maxresdefault.jpg`]); else if (lokaal && fs.existsSync(lokaal)) await draai('sips', ['-s', 'format', 'jpeg', '-z', '720', '1280', lokaal, '--out', t]); else throw new Error('geen thumbnail');
+    await draai('cwebp', ['-quiet', '-q', '80', '-crop', x, y, b, b, '-resize', '480', '480', t, '-o', doel].map(String)); fs.unlinkSync(t);
+  } catch (e) { delete beeld[k]; console.error(`geen kaart voor gids ${g.s}: ${e.message.slice(0, 120)}`); }
+  if (fs.existsSync(doel)) g.k = 1;
 });
 await pool(videos.filter((x) => x.s), async (v) => {
   const bron = path.join(REPO, 'covers', `${v.id}.jpg`); if (!fs.existsSync(bron)) return;
