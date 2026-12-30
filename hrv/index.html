@@ -77,7 +77,7 @@ input[type=date]{min-width:0;width:100%;font:600 18px Inter,sans-serif;padding:9
 @media print{.printonly{display:block!important} .printonly td{height:26px} #tracker+p+.box{display:none} .pacer{display:none} input[type=date]{background:#fff;color:#000}}
 </style>
 </head>
-<body>
+<body><style>.eub{all:initial;display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;justify-content:space-between;background:#141414;padding:8px 16px;font:600 15px Inter,system-ui,sans-serif;color:#F2F2EE}.eub a,.eum a{color:#F2F2EE;text-decoration:none;font:600 15px/1.35 Inter,system-ui,sans-serif;display:inline-flex;align-items:center;min-height:44px}.eub a:hover{color:#D4FF00}.eub a.eup{background:#D4FF00;color:#0A0A0A;padding:0 16px;border-radius:4px}.eum{all:initial;display:block;background:#141414;padding:28px 16px 36px}.eum>div{max-width:880px;margin:0 auto}.eum strong{display:block;color:#F2F2EE;font:900 28px/1 Archivo,sans-serif;margin:0 0 16px}.eum ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}.eum li a{display:grid;grid-template-columns:64px 1fr;gap:12px}.eum img{width:64px;height:84px;object-fit:cover;object-position:top;border-radius:2px}.eum a:hover{color:#D4FF00}@media print{.eub,.eum{display:none!important}}</style><nav class="eub" aria-label="Easy Unfold"><a href="/guides/">← All free guides</a><a class="eup" href="/?v=HsnIMF0WvAI">Watch the video (4:22)</a></nav>
 <main>
 <a class="top" href="https://www.youtube.com/@EasyUnfold"><svg width="26" height="26" viewBox="0 0 26 26"><rect x="2" y="2" width="8" height="22" fill="#F2F2EE"/><rect x="2" y="16" width="22" height="8" fill="#F2F2EE"/><path d="M14 13 L24 3 L24 11 Z" fill="#D4FF00"/></svg>Easy Unfold</a>
 <h1>HRV <span>Tracker</span> + Breathing Timer</h1>
@@ -217,5 +217,5 @@ $('go').onclick=function(){clearInterval(timer);clearInterval(tick);var end=Date
  tick=setInterval(function(){var l=Math.max(0,end-Date.now());$('left').textContent=Math.floor(l/60000)+':'+('0'+Math.floor(l%60000/1000)).slice(-2)+' left';if(!l){$('stop').onclick()}},250)};
 $('stop').onclick=function(){clearInterval(timer);clearInterval(tick);$('dot').classList.remove('big');$('dot').textContent='IN';$('left').textContent='Done. Nice.'};
 </script>
-</body>
+<aside class="eum"><div><strong>More heart &amp; fitness</strong><ul><li><a href="/blood-pressure-numbers/"><img src="/bieb/gids/blood-pressure-numbers.webp" alt="" loading="lazy">Blood Pressure Numbers Explained: Ranges Chart, Reading Checker and 7-Day Log</a></li><li><a href="/heart-rate-zones/"><img src="/bieb/gids/heart-rate-zones.webp" alt="" loading="lazy">Heart Rate Zones Calculator &amp; Cheat Sheet</a></li><li><a href="/resting-heart-rate/"><img src="/bieb/gids/resting-heart-rate.webp" alt="" loading="lazy">Resting Heart Rate Calculator + Tracker: What Is a Good Resting Heart Rate?</a></li></ul></div></aside></body>
 </html>

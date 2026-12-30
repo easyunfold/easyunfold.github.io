@@ -37,5 +37,10 @@
     }
   ],
   "eigenaar": "easyunfold",
-  "repo": "easyunfold.github.io"
+  "repo": "easyunfold.github.io",
+  "voorbeelden": [
+    "lava",
+    "NASA",
+    "suction"
+  ]
 }

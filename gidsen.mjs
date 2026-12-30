@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Zet de Easy Unfold-gidsen uit 06-publicatie/site op easyunfold.github.io (sinds 5 dec 2026, Netlify-tegoed op).
-//   node gidsen.mjs          kopieert elke gidsmap naar <repo>/<slug>/, het overzicht naar /guides/,
+//   node gidsen.mjs          kopieert elke gidsmap naar <repo>/<slug>/, 
 //                            en maakt van elke interne regel in site/_redirects een doorstuurpagina (/tire → /change-a-tire/).
 // Daarna ./publiceer.sh (doet deploy-gids.sh in de easy-unfold-skill vanzelf).
 // Wat dit script maakt staat in gidsen.json, zodat het alleen zijn eigen mappen vervangt of weghaalt.
@@ -12,7 +12,7 @@ import { fileURLToPath } from 'node:url';
 const REPO = path.dirname(fileURLToPath(import.meta.url));
 const SITE = path.join(os.homedir(), 'Documents/02-YouTube/easy-unfold/06-publicatie/site');
 const REG = path.join(REPO, 'gidsen.json');
-const EIGEN = new Set(['.git', 'index.html', 'logo.png', 'README.md', '.nojekyll', 'links.json', 'bouw.mjs', 'publiceer.sh', 'gidsen.mjs', 'gidsen.json', 'covers']); // covers/ = Instagram-omslagen (omslag-host.mjs, 8 dec 2026)
+const EIGEN = new Set(['.git', 'index.html', 'logo.png', 'README.md', '.nojekyll', 'links.json', 'bouw.mjs', 'publiceer.sh', 'gidsen.mjs', 'gidsen.json', 'covers', 'bieb', 't', 'guides', 'bibliotheek.mjs', 'bieb.config.json', 'sitemap.xml', 'robots.txt']); // bieb/ t/ en guides/ maakt bouw.mjs; covers/ = Instagram-omslagen (omslag-host.mjs, 8 dec 2026)
 const OVERSLAAN = new Set(['links']); // oude Netlify-linkpagina: de root is nu de linkpagina
 
 const oud = fs.existsSync(REG) ? JSON.parse(fs.readFileSync(REG, 'utf8')) : { mappen: [] };
@@ -31,14 +31,7 @@ for (const g of gidsen) {
   nieuw.push(g);
 }
 
-// 2. overzicht van alle gidsen op /guides/
-if (fs.existsSync(path.join(SITE, 'index.html'))) {
-  const doel = path.join(REPO, 'guides');
-  fs.rmSync(doel, { recursive: true, force: true });
-  fs.mkdirSync(doel, { recursive: true });
-  fs.copyFileSync(path.join(SITE, 'index.html'), path.join(doel, 'index.html'));
-  nieuw.push('guides');
-}
+// 2. het overzicht /guides/ maakt bouw.mjs sinds 30 dec 2026 zelf uit bieb/data.js
 
 // 3. aliassen uit _redirects (alleen interne doelen; GitHub Pages kent geen _redirects)
 let aliassen = 0;
@@ -65,5 +58,7 @@ if (fs.existsSync(red)) {
 
 // 4. mappen die vorige keer van dit script waren en nu niet meer: weg (alleen eigen registratie)
 for (const m of oud.mappen) if (!nieuw.includes(m) && veilig(m)) fs.rmSync(path.join(REPO, m), { recursive: true, force: true });
-fs.writeFileSync(REG, JSON.stringify({ _uitleg: 'Mappen die gidsen.mjs beheert (gidsen, /guides/, aliassen). Niet met de hand aanpassen.', bijgewerkt: new Date().toISOString(), mappen: nieuw.sort() }, null, 1) + '\n');
-console.log(`gidsen: ${gidsen.length} · aliassen: ${aliassen} · overzicht: /guides/`);
+const mappen = nieuw.sort();
+// alleen schrijven als er iets verandert, anders levert elke ronde een lege commit op
+if (JSON.stringify(mappen) !== JSON.stringify(oud.mappen)) fs.writeFileSync(REG, JSON.stringify({ _uitleg: 'Mappen die gidsen.mjs beheert (gidsen, /guides/, aliassen). Niet met de hand aanpassen.', bijgewerkt: new Date().toISOString(), mappen }, null, 1) + '\n');
+console.log(`gidsen: ${gidsen.length} · aliassen: ${aliassen}`);

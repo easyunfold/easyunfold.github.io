@@ -1,0 +1,360 @@
+{
+ "_uitleg": "Instellingen van de bibliotheek op easyunfold.github.io. Onderwerpen: de eerste regel (regex op de titel) die past wint; 'vast' gaat voor alles (video-ID of gids-slug). Plekken: regex op titel → speld op de wereldbol [lat, lon].",
+ "onderwerpen": [
+  {
+   "id": "cubes",
+   "naam": "Cubes & puzzles",
+   "kop": "Cubes & puzzles, unfolded",
+   "regel": "rubik|2x2|megaminx|pyraminx|skewb|mirror cube|iq test|test your iq|memory test"
+  },
+  {
+   "id": "games",
+   "naam": "Cards & games",
+   "kop": "Cards & games, unfolded",
+   "regel": "poker|chess|checkers|solitaire|mahjong|domino|catan|monopoly|rock paper|shuffle|deck of cards|console|board game|pawn"
+  },
+  {
+   "id": "animals",
+   "naam": "Animals",
+   "kop": "Animals, unfolded",
+   "regel": "\\bdogs?\\b|\\bcats?\\b|goldfish|\\bbats?\\b|octopus|flamingo|wombat|ostrich|chameleon|\\bbulls?\\b|bird|purr"
+  },
+  {
+   "id": "fitness",
+   "naam": "Heart & fitness",
+   "kop": "Heart & fitness, unfolded",
+   "regel": "heart rate|hrv|vo2|zone 2|vagus|pull-?up|muscle up|blood pressure|your heart|125/85"
+  },
+  {
+   "id": "space",
+   "naam": "Space & sky",
+   "kop": "Space & sky, unfolded",
+   "regel": "black hole|\\bsun\\b|\\bmoon\\b|venus|astronaut|north star|\\bsky\\b|lightning|polar vortex|cloud weigh|gold is in"
+  },
+  {
+   "id": "history",
+   "naam": "Wonders & history",
+   "kop": "Wonders & history, unfolded",
+   "regel": "pyramid|stonehenge|pompeii|atlantis|colosseum|petra|taj mahal|great wall|machu|chich|christ the redeemer|egyptian|eiffel"
+  },
+  {
+   "id": "earth",
+   "naam": "Our planet",
+   "kop": "Our planet, unfolded",
+   "regel": "earth|iceland|everest|sahara|zealandia|greenland|antarctic|mediterranean|africa|tectonic|dead sea|grand canyon|yellowstone|mariana|deep sea|waterfall|ocean\\?|quicksand|continent"
+  },
+  {
+   "id": "home",
+   "naam": "Fix it: home & car",
+   "kop": "Fix it: home & car",
+   "regel": "boiler|radiator|toilet|drain|washing machine|breaker|smoke alarm|condensation|drywall|wall hole|hang a picture|wall light|tire|jump start|stripped screw|heat pump|mirror fogging"
+  },
+  {
+   "id": "tech",
+   "naam": "How tech works",
+   "kop": "How tech works, unfolded",
+   "regel": "wifi|gps|microwave|noise cancell|jet engine|solar panel|3d print|ai agent|contactless|bank card|internet|qr code|elevator|phone|computer|\\bplanes?\\b|battery"
+  },
+  {
+   "id": "mind",
+   "naam": "Your mind",
+   "kop": "Your mind, unfolded",
+   "regel": "overthink|guilty|compare|hyperarousal|relax|like your parents|personality|meditat|dream|time go faster|one year of your life|brain|silver or bronze"
+  },
+  {
+   "id": "skills",
+   "naam": "Skills & party tricks",
+   "kop": "Skills & party tricks",
+   "regel": "whistl|juggle|roll your r|paper airplane|snap your|click your tongue|eyebrow|tie a |tie shoes|shoelace|your tie|fitted sheet|fold a|burrito|knot|coil a cable|sharpen|spanish|north with a watch|jar lid|onion|egg|avocado|undoes a bow"
+  },
+  {
+   "id": "body",
+   "naam": "Your body",
+   "kop": "Your body, unfolded",
+   "regel": "."
+  }
+ ],
+ "vast": {
+  "BZqgbhJVL5s": "body",
+  "LEsF7DVy1I0": "body",
+  "PIEg8ss4FZg": "tech",
+  "heat-pump": "tech",
+  "left-handed": "body",
+  "NBKJHPGmmCM": "tech",
+  "xxZZL5xcLjo": "tech",
+  "glass": "tech",
+  "ZXNiEcAcEYQ": "space",
+  "PiBuNFGlkyg": "body",
+  "gqp7yZSIXgI": "body",
+  "I8pQwCzjDdM": "tech",
+  "4SaNAiBGhtI": "earth",
+  "9phHDvpjje0": "earth",
+  "hfEIFxf8cyQ": "history",
+  "21yD7KX3g1w": "space",
+  "iM75TKOuqV4": "mind",
+  "uVhXohrSbLw": "mind",
+  "GPoquYjdngg": "skills",
+  "IG6l46xg_3c": "tech",
+  "time-speeds-up": "mind",
+  "lightning-plane": "tech",
+  "26d3-dsj0Ig": "tech",
+  "ndfnA69unZU": "tech",
+  "5dK_1W86n3g": "tech",
+  "bUf_RRoEIdM": "tech",
+  "internet-ocean": "tech",
+  "P-L8AraV8TQ": "skills",
+  "gjmV3JxkxqU": "skills",
+  "G0HosHAWy_U": "home"
+ },
+ "uitgelicht": [
+  "MtIQeVJBAm8",
+  "2SCF2MkDbto",
+  "VM3AX1Bb8M4",
+  "cv5cjj-vl3U"
+ ],
+ "plekken": [
+  [
+   "Yellowstone, USA",
+   "yellowstone",
+   44.4,
+   -110.6
+  ],
+  [
+   "Grand Canyon, USA",
+   "grand canyon",
+   36.1,
+   -112.1
+  ],
+  [
+   "Mount Everest",
+   "everest",
+   27.99,
+   86.92
+  ],
+  [
+   "Iceland",
+   "iceland",
+   64.4,
+   -20.5
+  ],
+  [
+   "Greenland",
+   "greenland",
+   72.5,
+   -40
+  ],
+  [
+   "Sahara",
+   "sahara",
+   22,
+   8
+  ],
+  [
+   "Dead Sea",
+   "dead sea",
+   31.5,
+   35.48
+  ],
+  [
+   "Zealandia",
+   "zealandia|continent hiding",
+   -42,
+   172
+  ],
+  [
+   "East African Rift",
+   "africa is splitting",
+   4,
+   37.5
+  ],
+  [
+   "Antarctica",
+   "antarctic",
+   -80,
+   60
+  ],
+  [
+   "Mediterranean Sea",
+   "mediterranean",
+   36.5,
+   18
+  ],
+  [
+   "Denmark Strait",
+   "denmark strait|biggest waterfall",
+   66.5,
+   -27
+  ],
+  [
+   "Mariana Trench",
+   "mariana",
+   11.37,
+   142.6
+  ],
+  [
+   "Giza, Egypt",
+   "pyramids built|egyptians",
+   29.98,
+   31.13
+  ],
+  [
+   "Stonehenge, England",
+   "stonehenge",
+   51.18,
+   -1.83
+  ],
+  [
+   "Pompeii, Italy",
+   "pompeii",
+   40.75,
+   14.49
+  ],
+  [
+   "Rome, Italy",
+   "colosseum",
+   41.89,
+   12.49
+  ],
+  [
+   "Petra, Jordan",
+   "petra",
+   30.33,
+   35.44
+  ],
+  [
+   "Agra, India",
+   "taj mahal",
+   27.17,
+   78.04
+  ],
+  [
+   "Great Wall, China",
+   "great wall",
+   40.43,
+   116.57
+  ],
+  [
+   "Machu Picchu, Peru",
+   "machu",
+   -13.16,
+   -72.54
+  ],
+  [
+   "Chichén Itzá, Mexico",
+   "chich",
+   20.68,
+   -88.57
+  ],
+  [
+   "Rio de Janeiro, Brazil",
+   "christ the redeemer",
+   -22.95,
+   -43.21
+  ],
+  [
+   "Paris, France",
+   "eiffel",
+   48.86,
+   2.29
+  ],
+  [
+   "Santorini, Greece",
+   "was atlantis",
+   36.4,
+   25.4
+  ],
+  [
+   "Atlantic Ocean",
+   "undersea internet|internet cross",
+   45,
+   -38
+  ],
+  [
+   "Australia",
+   "australia|wombat",
+   -25,
+   134
+  ],
+  [
+   "Spain",
+   "spanish",
+   40.2,
+   -3.7
+  ],
+  [
+   "Mauritania",
+   "eye of the sahara",
+   21.12,
+   -11.4
+  ],
+  [
+   "Loch Ness, Scotland",
+   "loch ness",
+   57.3,
+   -4.45
+  ],
+  [
+   "Easter Island",
+   "easter island",
+   -27.12,
+   -109.36
+  ],
+  [
+   "Mount Vesuvius, Italy",
+   "vesuvius",
+   40.82,
+   14.43
+  ],
+  [
+   "Hawaii",
+   "hawaii",
+   19.6,
+   -155.5
+  ],
+  [
+   "Bermuda",
+   "bermuda",
+   32.3,
+   -64.8
+  ],
+  [
+   "Venice, Italy",
+   "venice",
+   45.44,
+   12.33
+  ],
+  [
+   "Panama Canal",
+   "panama canal",
+   9.1,
+   -79.7
+  ],
+  [
+   "Niagara Falls",
+   "niagara",
+   43.08,
+   -79.07
+  ],
+  [
+   "Amazon rainforest",
+   "amazon river|amazon rain",
+   -3.5,
+   -62
+  ],
+  [
+   "Mount Fuji, Japan",
+   "fuji",
+   35.36,
+   138.73
+  ]
+ ],
+ "gidsBijVideo": {
+  "xxZZL5xcLjo": "glass",
+  "CttfPk9G1A8": "goldfish",
+  "LEsF7DVy1I0": "left-handed",
+  "kTjThyzgtnA": "radiator-not-heating",
+  "JAhdLX7VXcU": "repressurise-boiler",
+  "ZPy18d3sBe8": "reset-breaker",
+  "-SnuPx8J2yQ": "toilet-running"
+ }
+}

@@ -1,7 +1,16 @@
-# Easy Unfold links
+# Easy Unfold library
 
-Linkpagina voor de bio van Instagram, TikTok en YouTube: https://easyunfold.github.io/
+https://easyunfold.github.io/ : zoekbare bibliotheek van alle video's, Shorts en gidsen (bio-link van Instagram, TikTok en YouTube).
 
-- Links aanpassen: `links.json` (per knop `type` youtube/video/instagram/tiktok/gids/link, `titel`, `sub`, `href`, optioneel `hoofd: true` of `uit: true`).
-- Publiceren: `./publiceer.sh` (bouwt `index.html`, pusht naar GitHub Pages en controleert de live pagina).
-- Huisstijl Easy Unfold v2: Acid Volt #D4FF00 op zwart, logo = avatar-800.png.
+| Bestand | Doet |
+|---|---|
+| `bibliotheek.mjs` | haalt openbare video's, hoofdstukken, gidsen, ondertitels en omslagen op: `bieb/data.js`, `bieb/zoek.json`, `bieb/gids/`, `bieb/shorts/` (`--toon` = indeling per video) |
+| `bieb.config.json` | onderwerpen (regex op titel), vaste indeling per video, plekken op de wereldbol, gids bij video als de beschrijving geen link heeft |
+| `gidsen.mjs` | kopieert de gidsen en maakt doorstuurpagina's voor korte links |
+| `bouw.mjs` | bouwt `/`, `/guides/`, `/t/<onderwerp>/`, de balk in elke gids, sitemap |
+| `bieb/app.js`, `bieb/app.css` | de pagina zelf |
+| `links.json` | socials en voorbeeld-zoekwoorden |
+| `publiceer.sh` | gidsen en pagina's bouwen, pushen en nameten (draait mee met elke gids-deploy); `bibliotheek.mjs` draai je vooraf zelf |
+
+Deelbare links: `/t/cubes/`, `/?view=guides&tool=calc`, `/?view=shorts&topic=skills`, `/?kind=myth`, `/?q=lava`, `/?v=<video-ID>`.
+Onderwerpen: cubes, games, animals, fitness, space, history, earth, home, tech, mind, skills, body.
