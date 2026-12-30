@@ -216,7 +216,7 @@ document.addEventListener('click', (e) => {
     case 'wis': $('#q').value = ''; zet({ ...leeg(), view: S.view }); break;
     case 'leegq': $('#q').value = ''; zet({ q: '' }); $('#q').focus(); tips(); break;
     case 'meer': aantal += 24; teken(); break;
-    case 'verras': { const p = bron0.filter((v) => !gezien.has(v.id)); open((p.length ? p : bron0)[Math.floor(Math.random() * (p.length || bron0.length))].id); break; }
+    case 'verras': { if (window.EUA.grabbel) { window.EUA.grabbel(); break; } const p = bron0.filter((v) => !gezien.has(v.id)); open((p.length ? p : bron0)[Math.floor(Math.random() * (p.length || bron0.length))].id); break; }
     case 'husselen': vulTijd(true); break;
     case 'f-guide': zet({ guide: S.guide ? '' : '1' }); break;
   }
@@ -384,6 +384,7 @@ function verder() {
   b.dataset.v = v.id; b.dataset.t = t; b.innerHTML = `<img src="${duim(v)}" alt=""><span><small>Keep watching, ${tijd(v.d - t)} left</small><b>${esc(v.t)}</b></span><i style="width:${t / v.d * 100}%"></i>`;
 }
 
+window.EUA = { D, V, O, esc, tijd, yt, boek, kortT, gezien }; // voor grabbel.js
 // ---------- start
 const eerste = leesUrl();
 $('#tijdtopic').innerHTML = '<option value="">about anything</option>' + D.onderwerpen.map((o) => `<option value="${o.id}">about ${esc(o.naam.toLowerCase())}</option>`).join('');

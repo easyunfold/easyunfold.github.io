@@ -19,7 +19,7 @@ const href = (t) => c.links.find((l) => l.type === t)?.href || '#';
 const LOGO = '<svg viewBox="128 200 741 600" aria-hidden="true"><path fill="#F2F2EE" d="M128 200h216v384h168V476h216v324H128z"/><path class="klep" style="transform-box:fill-box" fill="#D4FF00" d="M512 452h216l141-243H653z"/></svg>';
 const FONT = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..100,800;62..100,900&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">';
 const pagina = maakPagina({
-  c, D, v, logo: LOGO, naam: 'Easy <b>Unfold</b>', font: FONT, themaKleur: '#0A0A0A', css: ['bieb/app.css'], js: ['bieb/data.js', 'bieb/podium.js', 'bieb/app.js'],
+  c, D, v, logo: LOGO, naam: 'Easy <b>Unfold</b>', font: FONT, themaKleur: '#0A0A0A', css: ['bieb/app.css', 'bieb/grabbel.css'], js: ['bieb/data.js', 'bieb/podium.js', 'bieb/app.js', 'bieb/grabbel.js'], ton: 1,
   menu: [['', 'Explore'], ['videos', 'Videos'], ['ask', 'Ask'], ['guides', 'Guides'], ['saved', 'Saved']],
   scenes: [['world', 'World'], ['house', 'House'], ['body', 'Body'], ['dive', 'Depths'], ['quiz', 'Quiz']],
   kop: { home: 'What do you want unfolded?', videos: 'Every video', shorts: 'Every Short', guides: 'Free guides you can use', saved: 'Saved by you' },
