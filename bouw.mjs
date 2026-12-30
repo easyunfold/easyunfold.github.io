@@ -24,7 +24,7 @@ const pagina = maakPagina({
   scenes: [['world', 'World'], ['house', 'House'], ['body', 'Body'], ['dive', 'Depths'], ['quiz', 'Quiz']],
   kop: { home: 'What do you want unfolded?', videos: 'Every video', shorts: 'Every Short', guides: 'Free guides you can use', saved: 'Saved by you' },
   zoek: 'Search any question', tijd: [1, 45, 15], nieuw: 'Just unfolded', lijst: 'Everything, unfolded',
-  vraag: { kop: 'What should we unfold next?', uitleg: 'Ask us anything you have always wondered about. If we already made the video, you can watch it right now.', vb: 'How do magnets work?', begin: ['How does', 'Why do', 'What happens if', 'How to', 'Can you'], onder: 'Your question, as our next thumbnail.' },
+  vraag: { uitleg: 'Is there something you always wanted explained? Send us your question and we could make a video about it.', vb: 'How do magnets work?', begin: ['How does', 'Why do', 'What happens if', 'How to', 'Can you'] },
   voet: 'What you watched and saved stays on this device. Videos play through YouTube.',
 });
 const zetWeg = (rel, t) => { fs.mkdirSync(path.dirname(pad(rel)), { recursive: true }); fs.writeFileSync(pad(rel), t); };

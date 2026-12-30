@@ -88,7 +88,7 @@ function lijst() {
 const bewKnop = (v) => `<button class="bw" data-bew="${v.id}" aria-pressed="${bewaard.has(v.id)}" aria-label="Save ${esc(v.t)}">${I.bew}</button>`;
 function kaart(v, groot) {
   const g = G[v.g], vel = g && g.c && !v.s;
-  return `<article class="k${groot ? ' groot' : ''}"><div class="beeld">${vel ? `<img class="vel" src="/bieb/gids/${g.s}.webp" alt="" loading="lazy">` : ''}<img src="${duim(v, groot)}" alt="" loading="${groot ? 'eager' : 'lazy'}"><span class="duur">${tijd(v.d)}</span>${gezien.has(v.id) ? `<span class="gezien">${C.gezien}</span>` : ''}</div>
+  return `<article class="k${groot ? ' groot' : ''}${v.s ? ' sh' : ''}"><div class="beeld">${vel ? `<img class="vel" src="/bieb/gids/${g.s}.webp" alt="" loading="lazy">` : ''}<img src="${duim(v, groot)}" alt="" loading="${groot ? 'eager' : 'lazy'}"><span class="duur">${tijd(v.d)}</span>${gezien.has(v.id) ? `<span class="gezien">${C.gezien}</span>` : ''}</div>
 <h3><a class="open" href="${yt(v)}" data-v="${v.id}">${esc(v.t)}</a></h3><p class="meta">${esc(O[v.o].naam)}</p>${groot ? `<p class="intro">${esc(v.i.split('\n')[0])}</p>` : ''}${vel ? `<p class="gl">+ free ${esc(WAT1[g.w[0]].toLowerCase())}</p>` : ''}${bewKnop(v)}</article>`;
 }
 function gidsKaart(g) {
@@ -123,7 +123,7 @@ function teken() {
   const m = S.view === 'saved' ? [] : momenten(ws), gz = $('#gezegd'); gz.hidden = !m.length;
   if (m.length) gz.innerHTML = `<h2>Said in ${m.length === 1 ? 'one video' : `${m.length} videos`}</h2><ul>${m.slice(0, 8).map(([v, t, x]) => `<li><button data-v="${v.id}" data-t="${Math.max(0, t - 1)}"><span class="mb"><img src="${duim(v)}" alt="" loading="lazy"><span>${tijd(t)}</span></span><span><q>${kleur(x, ws)}</q><b>${esc(v.t)}</b></span></button></li>`).join('')}</ul>`;
   const lg = $('#leeg'); lg.hidden = l.length > 0 || m.length > 0;
-  if (!lg.hidden) lg.innerHTML = S.view === 'saved' && !bewaard.size ? '<h2>Your list is empty</h2><p>Tap the bookmark on any video and it will wait for you here, on this device.</p>' : `<h2>${C.leeg}</h2><p>Try a shorter word, or clear the filters. Or ask us to make it.</p><p><button class="btn" id="vraagaan">Ask for this video</button></p>`;
+  if (!lg.hidden) lg.innerHTML = S.view === 'saved' && !bewaard.size ? '<h2>Your list is empty</h2><p>Tap the bookmark on any video and it will wait for you here, on this device.</p>' : `<h2>${C.leeg}</h2><p>Try a shorter word, or clear the filters. Or request it.</p><p><button class="btn" id="vraagaan">Request this video</button></p>`;
 }
 
 // ---------- "ik heb x minuten"
@@ -230,7 +230,7 @@ function maakPodium() {
   const x = c.getContext('2d'), rust = matchMedia('(prefers-reduced-motion:reduce)').matches, R = Math.PI / 180, N = 3500, { B, H: HH } = P0;
   const P = bron0.filter((v) => v.w != null).map((v) => ({ v, n: D.plekken[v.w][0], la: D.plekken[v.w][1], lo: D.plekken[v.w][2] }));
   for (const [n, la, lo, vraag] of D.leeg || []) P.push({ n, la, lo, vraag }); // plek zonder video: aan te vragen
-  if (C.alles) { const per = {}; for (const p of P) { if (!p.v) continue; const e = per[p.n]; if (e) e.meer.push(p.v); else per[p.n] = Object.assign(p, { meer: [p.v] }); } P.splice(0, P.length, ...Object.values(per), ...P.filter((p) => !p.v)); }
+  if (C.alles) { const per = {}; for (const p of P) { if (!p.v) continue; const e = per[p.n]; if (e) e.meer.push(p.v); else per[p.n] = Object.assign(p, { meer: [p.v] }); } for (const p of Object.values(per)) { p.meer.sort((a, b) => a.s - b.s); p.v = p.meer[0]; } P.splice(0, P.length, ...Object.values(per), ...P.filter((p) => !p.v)); }
   let scene = 'world', land = [], W = 0, H = 0, k = 1, r = 0, px = 1, ox = 0, oy = 0, lon = 24, lat = 24, doelLon = null, doelLat = 24;
   let sleep = null, zicht = true, laatst = 0, wacht = 0, raf = 0, t0 = -1e9, vorm = null, plekken = [], sel = null, zweef = null;
   let wsel = P.find((p) => p.n === C.start) || [...P].sort((a, b) => Math.hypot(a.la - 40, a.lo + 10) - Math.hypot(b.la - 40, b.lo + 10))[0];
@@ -259,6 +259,7 @@ function maakPodium() {
     }
     if (bol) { x.globalAlpha = Math.max(0, m * 2 - 1); for (const p of P) { const [a, b, z] = proj(p.la, p.lo); p.x = a; p.y = b; p.z = z; if (z < .08) continue; const s = p === wsel ? 1.75 : 1, h = r * .075 * s, w = h * .62; // speld = de klep uit het logo
       x.fillStyle = x.strokeStyle = C.volt; x.beginPath(); if (C.speld === 'rond') x.arc(a, b, h * .42, 0, 7); else { x.moveTo(a, b); x.lineTo(a + w, b); x.lineTo(a + w + h * .577, b - h); x.lineTo(a + h * .577, b - h); x.closePath(); } if (p.v) x.fill(); else { x.fillStyle = C.bol; x.fill(); x.lineWidth = p === wsel ? 4 : 2; x.stroke(); } if (p === wsel && p.v) { x.strokeStyle = C.op; x.lineWidth = 2; x.stroke(); } } x.globalAlpha = 1; }
+    const rand = P0.RAND[scene]; if (rand && m === 1) { x.fillStyle = GRIJS[3]; x.textBaseline = 'middle'; for (const [t, a, b, wat] of rand) { x.textAlign = wat || 'center'; x.font = `600 ${Math.max(11, Math.min(15, px * 3))}px ${getComputedStyle(document.body).fontFamily}`; x.fillText(t, ox + a * px, oy + b * px); } }
     if (m === 1 && lab.dataset.toon !== scene) { lab.dataset.toon = scene; lab.classList.add('aan'); }
   }
   function stap(t) {
@@ -272,7 +273,7 @@ function maakPodium() {
   // labels op de tekening
   function zetLabels() { for (const b of lab.children) { const l = P0.LABEL[scene]?.[b.dataset.plek]; if (l) { b.style.left = `${ox + (l[0] + .5) * px}px`; b.style.top = `${oy + (l[1] + .5) * px}px`; } } }
   const merk = () => { for (const b of lab.children) b.setAttribute('aria-pressed', b.dataset.plek === sel?.k); };
-  const strook = (l) => { paneel.innerHTML = `<div class="strook">${l.map(([v, n, t]) => !v ? `<button class="vraagje" data-vraag="${esc(t)}"><span><small>${esc(n)}</small><b>${esc(t)}</b><em>Not made yet. Ask for it</em></span></button>` : `<button data-v="${v.id}"${t ? ` data-t="${t}"` : ''}${v.s && v.c ? ' class="s"' : ''}><img src="${duim(v)}" alt=""><span><small>${esc(n)}</small><b>${esc(v.t)}</b></span></button>`).join('')}</div>`; };
+  const strook = (l) => { paneel.innerHTML = `<div class="strook">${l.map(([v, n, t]) => !v ? `<button class="vraagje" data-vraag="${esc(t)}"><span><small>${esc(n)}</small><b>${esc(t)}</b><em>Not made yet. Tap to request it</em></span></button>` : `<button data-v="${v.id}"${t ? ` data-t="${t}"` : ''}${v.s && v.c ? ' class="s"' : ''}><img src="${duim(v)}" alt=""><span><small>${esc(n)}</small><b>${esc((t && v.h?.find((h) => h[0] === +t)?.[1]) || v.t)}</b></span></button>`).join('')}</div>`; };
   const kaartWereld = () => { const af = (p) => Math.hypot(p.la - wsel.la, ((p.lo - wsel.lo + 540) % 360 - 180) * Math.cos(wsel.la * R)); strook([...P].sort((a, b) => af(a) - af(b)).slice(0, 6).flatMap((p) => (p === wsel && p.meer ? p.meer.slice(0, 10).map((v) => [v, p.n]) : [[p.v, p.n, p.vraag]]))); };
   function kiesPlek(p) { if (!p) return; sel = p; merk(); strook(p.ids.length ? p.ids.map((i) => { const [id, t] = i.split('@'); return [V[id], p.sub ? `${p.n}, ${p.sub}` : p.n, t]; }) : [[null, p.sub ? `${p.n}, ${p.sub}` : p.n, p.vraag]]); if (rust) verf(performance.now()); }
   const kiesWereld = (p, draai) => { wsel = p; kaartWereld(); if (draai) { doelLon = -p.lo; doelLat = Math.max(-45, Math.min(45, p.la * .7)); } wacht = performance.now() + 9000; loop(); };
@@ -334,14 +335,14 @@ function tips() {
   else {
     const alle = lang.concat(shorts), l = alle.filter((v) => bev(v.t, ws)).concat(C.tekst ? alle.filter((v) => !bev(v.t, ws) && bev(v._z, ws)) : []), g = D.gidsen.filter((x) => bev(x.t, ws)).slice(0, 2), al = new Set(l.map((v) => v.id)), m = momenten(ws).filter(([v]) => !al.has(v.id)).slice(0, l.length > 2 ? 1 : 3);
     h = l.slice(0, 4).map((v) => rijtje(v, v.s ? `Short, ${tijd(v.d)}` : tijd(v.d))).join('') + m.map(([v, t, x]) => rijtje(v, `${tijd(t)} “${kleur(knip(x, ws), ws)}”`, Math.max(0, t - 1))).join('') + g.map((x) => `<a href="/${x.s}/">${x.c ? `<img class="g" src="/bieb/gids/${x.s}.webp" alt="">` : '<i></i>'}<span><b>${kleur(x.t, ws)}</b><small>Free ${esc(WAT1[x.w[0]].toLowerCase())}</small></span></a>`).join('');
-    h = h ? `${h}<button class="alles" id="alles">See everything for “${esc(q)}”</button>${l.length ? '' : '<button class="alles" id="vraagaan">Not it? Ask for this video</button>'}` : '<p>Nothing on that yet. Try one shorter word, or ask us to make it.</p><button class="alles" id="vraagaan">Ask for this video</button>';
+    h = h ? `${h}<button class="alles" id="alles">See everything for “${esc(q)}”</button>${l.length ? '' : '<button class="alles" id="vraagaan">Not it? Request this video</button>'}` : '<p>Nothing on that yet. Try one shorter word, or request it.</p><button class="alles" id="vraagaan">Request this video</button>';
   }
   u.innerHTML = h; u.hidden = false;
 }
 const tipsDicht = () => { $('#tips').hidden = true; };
 
 // ---------- video aanvragen: eerst kijken of hij er al is, anders als reactie op YouTube (die leest de planning, zie README)
-const VRAAGWOORD = /^(how|why|what|when|where|who|which|is|are|can|could|do|does|did|was|were|will|would)\b/i;
+const VRAAGWOORD = /^(should|how|why|what|when|where|who|which|is|are|can|could|do|does|did|was|were|will|would)\b/i;
 function lijktOp(q) { // minstens de helft van de woorden, zeldzame woorden wegen zwaarder
   const ws = woorden(q); if (!ws.length || ws.join('').length < 3) return [];
   const w = ws.map((x) => 1 / (1 + bron0.filter((v) => bev(v.t, [x])).length)), som = w.reduce((a, b) => a + b, 0);
@@ -354,13 +355,13 @@ function aanvraag(stuur) {
   if (stuur) {
     const kaal = q.replace(/[’‘]/g, "'").replace(/[?!. ]+$/, '');
     if (!VRAAGWOORD.test(kaal) || kaal.split(' ').length < 3 || kaal.length < 10 || !/^[a-z0-9' -]+$/i.test(kaal)) h = `<p>${C.voorbeeld}</p>`;
-    else { const t = `${C.prefix}: ${kaal[0].toUpperCase()}${kaal.slice(1)}?`; h += `<div class="stuur"><p>${l.length ? 'Not what you meant? Post this' : `${C.nog} Post this`} as a comment on YouTube:</p><p class="tk">${esc(t)}</p><a class="btn" id="stuur" data-tekst="${esc(t)}" href="${yt(bron0[0])}" target="_blank" rel="noopener">Copy it and open YouTube</a><p class="klein">${C.leesbelofte}</p></div>`; }
+    else { const t = `${C.prefix}: ${kaal[0].toUpperCase()}${kaal.slice(1)}?`; h += `<div class="stuur"><h3>${l.length ? 'Not what you meant?' : 'One step left'}</h3><p>${l.length ? '' : `${C.nog} `}Post this as a comment on YouTube and your request is in:</p><p class="tk">${esc(t)}</p><a class="btn" id="stuur" data-tekst="${esc(t)}" href="${yt(bron0[0])}" target="_blank" rel="noopener">Copy and open YouTube</a><p class="klein">${C.leesbelofte}</p></div>`; }
   }
   u.innerHTML = h;
 }
 $('#aq').addEventListener('input', () => { clearTimeout(aanvraag.t); aanvraag.t = setTimeout(aanvraag, 200); });
-$('#af').addEventListener('submit', (e) => { e.preventDefault(); clearTimeout(aanvraag.t); aanvraag(true); $('#aq').blur(); $('#auit').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth', block: 'start' }); });
-$('#auit').addEventListener('click', (e) => { const b = e.target.closest('#stuur'); if (b) navigator.clipboard?.writeText(b.dataset.tekst).then(() => meld('Copied. Paste it as a comment.'), () => {}); });
+$('#af').addEventListener('submit', (e) => { e.preventDefault(); clearTimeout(aanvraag.t); aanvraag(true); $('#aq').blur(); ($('#stuur')?.closest('.stuur') || $('#auit')).scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth', block: 'center' }); });
+$('#auit').addEventListener('click', (e) => { const b = e.target.closest('#stuur'); if (b) navigator.clipboard?.writeText(b.dataset.tekst).then(() => meld('Copied. Now paste it as a comment.'), () => {}); });
 if ($('#averz') && D.verzoeken?.length) $('#averz').innerHTML = `<h3>Asked by viewers</h3><ul>${D.verzoeken.map(([q, s]) => `<li>${esc(q[0].toUpperCase() + q.slice(1))}?<span>${s === 'open' ? 'On the list' : s === 'bezig' ? 'Being made' : 'Almost live'}</span></li>`).join('')}</ul>`;
 const vraagAan = (q) => ga('ask').then(() => { tipsDicht(); $('#aq').value = q; aanvraag(VRAAGWOORD.test(q)); if (!q || !matchMedia('(pointer:coarse)').matches) $('#aq').focus({ preventScroll: true }); });
 

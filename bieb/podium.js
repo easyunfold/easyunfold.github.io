@@ -100,12 +100,12 @@ const LABEL = {
 // letters en tekens (?, ✓, 5/7) uit het merklettertype naar stippen
 function tekst(t) {
   const c = document.createElement('canvas'); c.width = B; c.height = H0; const x = c.getContext('2d', { willReadFrequently: true });
-  x.fillStyle = '#fff'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.font = `900 ${t.length > 2 ? 62 : 84}px Archivo,"Arial Narrow",sans-serif`; try { x.fontStretch = 'condensed'; } catch {} x.fillText(t, B / 2, H0 / 2 + 4, 92);
+  x.fillStyle = '#fff'; x.textAlign = 'center'; x.textBaseline = 'middle'; const st = getComputedStyle(document.documentElement); x.font = `${st.getPropertyValue('--kg')} ${t.length > 2 ? 62 : 84}px ${st.getPropertyValue('--kop')}`; try { x.fontStretch = 'condensed'; } catch {} x.fillText(t, B / 2, H0 / 2 + 4, 92);
   const d = x.getImageData(0, 0, B, H0).data, uit = []; for (let i = 0; i < B * H0; i++) if (d[i * 4 + 3] > 120) uit.push([i % B, Math.floor(i / B), D3, 'teken']); return uit;
 }
 const TEKENS = {
   ja: raster((g) => { g.p('teken'); g.v([[20, 42], [28, 34], [41, 48], [69, 16], [77, 24], [41, 64]], D3); }),
   nee: raster((g) => { g.p('teken'); g.v([[26, 18], [34, 10], [48, 30], [62, 10], [70, 18], [56, 40], [70, 62], [62, 70], [48, 50], [34, 70], [26, 62], [40, 40]], D3); }),
 };
-return { B, H: H0, TEKEN, LABEL, TEKENS, tekst };
+return { B, H: H0, TEKEN, LABEL, TEKENS, RAND: {}, tekst, raster };
 })();

@@ -262,7 +262,7 @@ body[data-s=ask] .aanvraag{min-height:calc(100dvh - 69px)}
  .scenes{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);margin-inline:0;padding-inline:0;gap:3px}.scenes button{padding:0 2px;font-size:13px;text-align:center}
  .blok{padding-block:32px 4px}.nieuw{gap:12px}.nieuw button{flex-basis:70vw}.nieuw.staand button{flex-basis:40vw}
  .tegels{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 10px;padding-bottom:32px}.tegels span{font-size:18px;margin-top:8px}.tegels small{display:none}
- .aanvraag>.w{grid-template-columns:minmax(0,1fr);gap:24px}.kaartje{position:static;order:-1;grid-row:2}.aanvraag>.w>div:first-child{display:contents}.aanvraag .doen{grid-row:3}.aanvraag .uitleg{margin:12px 0 0;font-size:16px}
+ .aanvraag>.w{grid-template-columns:minmax(0,1fr);gap:20px}.aanvraag>.w>div:first-child{display:contents}.kaartje{position:static;order:2}.hoe{order:3}.aanvraag:not(:has(.vol)) .kaartje{display:none}.aanvraag .uitleg{margin:12px 0 0;font-size:17px}
  .begin{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:-20px;padding-inline:20px}.begin::-webkit-scrollbar{display:none}.begin button{flex:none}
  /* filters in een blad van onderaf */
  #filtknop{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:4px;background:var(--card2);font-weight:600}
@@ -281,3 +281,12 @@ body[data-s=ask] .aanvraag{min-height:calc(100dvh - 69px)}
 .voorb>svg path{fill:var(--op)}#auit{scroll-margin-top:90px}
 @media(max-width:820px){.k.groot .intro{display:none}.k.groot h3{font-size:30px}.hero h1{font-size:clamp(46px,13.6vw,110px)}#auit{scroll-margin-top:16px}}
 footer>a:not(.btn){display:inline-flex;align-items:center;min-height:44px}
+.in .tk{white-space:pre-line}
+.labels button::after{content:"";position:absolute;inset:-9px -4px}
+/* aanvragen: eerst invullen, dan zien hoe het werkt */
+#af{flex-wrap:wrap}#af label{flex:0 0 100%;font-weight:700;font-size:17px;margin-bottom:2px}#aq{min-width:240px}.begin{margin-block:12px 0}
+.hoe{margin-top:34px}.hoe h3{font-size:26px;margin-bottom:14px}.hoe ol{list-style:none;counter-reset:s;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.hoe li{counter-increment:s;font-size:15px;line-height:1.45;border-top:3px solid var(--ink);padding-top:12px}.hoe li::before{content:counter(s);display:block;font:var(--kg) 40px/1 var(--kop);font-stretch:62%;margin-bottom:8px}.hoe li b{display:block;font-size:17px;margin-bottom:3px}
+.stuur h3{font-size:30px;margin-bottom:8px}.hint .vraagknop{background:var(--volt);color:var(--op)}.hint .vraagknop:hover{background:var(--wit);color:var(--op)}
+.menu .askk b svg{display:block;width:26px;height:26px;color:inherit!important}
+@media(max-width:820px){.hoe{margin-top:8px}.hoe ol{grid-template-columns:minmax(0,1fr);gap:0}.hoe li{display:grid;grid-template-columns:44px 1fr;border-top-width:2px;padding:14px 0}.hoe li::before{grid-row:1/3;margin:0}.hoe li b{margin:0}#af{flex-wrap:nowrap}#af label{flex:none}#aq{min-width:0}}
